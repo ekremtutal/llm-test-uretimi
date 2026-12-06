@@ -1,0 +1,12 @@
+{
+  "gereksinim_id": "BM-01",
+  "yontem": "zero_shot",
+  "testler": [
+    {
+      "test_id": "BM-01-T01",
+      "on_kosul": "Firefox’ta bir web sayfası açıktır ve sayfanın adresi yer imlerinde kayıtlı değildir.",
+      "islem": "Kullanıcı açık sayfayı Firefox yer imlerine ekler.",
+      "beklenen_sonuc": "Firefox yer imlerinde, adresi açık sayfanın adresiyle eşleşen bir yer imi görünür."
+    }
+  ]
+}

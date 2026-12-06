@@ -3,5 +3,25 @@
     "id": "BM-01",
     "metin": "Kullanıcı, açık olan bir web sayfasını Firefox yer imlerine kaydedebilmelidir.",
     "kaynak": "https://support.mozilla.org/en-US/kb/bookmarks-firefox"
+  },
+  {
+    "id": "BM-02",
+    "metin": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+    "kaynak": "https://support.mozilla.org/en-US/kb/bookmarks-firefox"
+  },
+  {
+    "id": "BM-03",
+    "metin": "Kullanıcı bir yer imini mevcut başka bir klasöre taşıyabilmelidir.",
+    "kaynak": "https://support.mozilla.org/en-US/kb/bookmarks-firefox"
+  },
+  {
+    "id": "BM-04",
+    "metin": "Kullanıcı bir klasörü ada göre sıraladığında klasördeki yer imleri alfabetik sırada görünmelidir.",
+    "kaynak": "https://support.mozilla.org/en-US/kb/sort-bookmarks-quickly-find-ones-you-want"
+  },
+  {
+    "id": "BM-05",
+    "metin": "Kullanıcı seçtiği tek bir yer imini silebilmelidir.",
+    "kaynak": "https://support.mozilla.org/en-US/kb/how-do-i-delete-bookmark"
   }
 ]

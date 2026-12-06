@@ -1,0 +1,12 @@
+{
+  "gereksinim_id": "BM-01",
+  "yontem": "elle_yazilmis_ornek",
+  "testler": [
+    {
+      "test_id": "BM-01-ORNEK",
+      "on_kosul": "Firefox'ta açık olan sayfa henüz yer imlerinde kayıtlı değildir.",
+      "islem": "Kullanıcı açık sayfayı yer imlerine kaydeder.",
+      "beklenen_sonuc": "Sayfa, kullanıcının yer imleri listesinde görünür."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "gereksinim_id": "BM-01",
+  "baslangic_utc": "2026-12-06T18:11:38.978445+00:00",
+  "saglayici": "dosya",
+  "model": "OpenAI Codex (bağımsız GPT-6 oturumu)",
+  "yontem": "zero_shot",
+  "istem_sha256": "1a0364b3c0f7f6d8c76d96962c1bdcb426b80c5cdbea0093e0570fea64c67e23",
+  "durum": "basarili",
+  "sonuc_sha256": "14deadd237d6e5e8fb6bbd3d9803aa4434b90cdd3c66ee14ac15394dda00f756"
+}

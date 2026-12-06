@@ -1,0 +1,32 @@
+[
+  {
+    "gereksinim_id": "BM-01",
+    "on_kosul": "Firefox'ta https://example.org/ açıktır ve bu adres için kayıtlı yer imi yoktur.",
+    "islem": "Kullanıcı açık sayfayı yer imlerine kaydeder ve yer imleri arşivini açar.",
+    "beklenen_sonuc": "Arşivde adresi https://example.org/ olan bir yer imi görünür."
+  },
+  {
+    "gereksinim_id": "BM-02",
+    "on_kosul": "Yer imleri menüsünde https://example.org/ adresi Okuma adıyla kayıtlıdır.",
+    "islem": "Kullanıcı yer iminin adını Haftalık Okuma olarak değiştirip kaydeder ve yer imleri menüsünü açar.",
+    "beklenen_sonuc": "Aynı adresin menüde görünen adı Haftalık Okuma olur."
+  },
+  {
+    "gereksinim_id": "BM-03",
+    "on_kosul": "Yer imleri arşivinde Gelen ve Ders klasörleri vardır. Ders Notları yer imi yalnızca Gelen klasöründedir.",
+    "islem": "Kullanıcı Ders Notları yer imini Gelen klasöründen Ders klasörüne taşır.",
+    "beklenen_sonuc": "Ders Notları, Ders klasöründe görünür ve Gelen klasöründe artık listelenmez."
+  },
+  {
+    "gereksinim_id": "BM-04",
+    "on_kosul": "Okuma klasöründeki üç yer imi, Deniz, Atlas ve Bulut sırasıyla listelenmektedir.",
+    "islem": "Kullanıcı Okuma klasörünün menüsünden ada göre sıralama işlemini uygular.",
+    "beklenen_sonuc": "Okuma klasöründeki yer imleri Atlas, Bulut, Deniz sırasıyla görünür."
+  },
+  {
+    "gereksinim_id": "BM-05",
+    "on_kosul": "Aynı klasörde farklı adreslere ait Taslak ve Kılavuz adlı iki yer imi vardır.",
+    "islem": "Kullanıcı yalnızca Taslak yer imini seçerek siler ve klasörün içeriğini inceler.",
+    "beklenen_sonuc": "Taslak klasörde artık listelenmez. Kılavuz yer imi görünmeye devam eder."
+  }
+]

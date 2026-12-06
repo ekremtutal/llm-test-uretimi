@@ -1,0 +1,11 @@
+Bir yazılım test analisti olarak aşağıdaki tek Firefox masaüstü gereksinimi için Türkçe, yüksek seviyeli işlevsel test senaryoları üret. Yalnızca burada verilen gereksinimi kullan. Web araması yapma, dosya okuma, araç kullanma.
+
+Her senaryoda başlangıç durumunu, kullanıcının tek bir anlamlı eylemini ve eylemden sonra gözlenebilecek sonucu belirt. Birbirinden farklı davranışları sınayan senaryolar yaz. Test sayısını gereksinimin kapsamı belirlesin. Sayısal limit, hata mesajı veya ek iş kuralı uydurma. Gereksinim kimliğini olduğu gibi koru.
+
+Yalnızca bir JSON nesnesi döndür. Nesnenin alanları gereksinim_id, yontem ve testler olsun. yontem değeri zero_shot olmalıdır. testler, en az bir öğe içeren bir dizidir. Her öğe test_id, on_kosul, islem ve beklenen_sonuc metin alanlarını içermelidir. test_id için gereksinim kimliğinden sonra -T01, -T02 şeklinde sıra numarası kullan. Markdown işaretlemesi ekleme.
+
+Gereksinim
+{
+  "id": "BM-01",
+  "metin": "Kullanıcı, açık olan bir web sayfasını Firefox yer imlerine kaydedebilmelidir."
+}
