@@ -1,0 +1,19 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı, Firefox'ın yer imleci sayfasını açabilmelidir.",
+      "islem": "Kullanıcı, Firefox'ın yer imleci sayfasını açar.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'ın yer imleci sayfasını açar ve bu sayfayı kaydeder."
+    },
+    {
+      "on_kosul": "Kullanıcı, Firefox'ın yer imleci sayfasını açabilmelidir.",
+      "islem": "Kullanıcı, Firefox'ın yer imleci sayfasını açar.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'ın yer imleci sayfasını açar ve bu sayfayı kaydeder."
+    },
+    {
+      "on_kosul": "Kullanıcı, Firefox'ın yer imleci sayfasını açabilmelidir.",
+      "islem": "Kullanıcı, Firefox'ın yer imleci sayfasını açar.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'ın yer imleci sayfasını açar ve bu sayfayı kaydeder."
+    }
+  ]
+}

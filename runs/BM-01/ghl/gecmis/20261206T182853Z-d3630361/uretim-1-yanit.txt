@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi varsa",
+      "islem": "Kullanıcı Firefox'e bir web sayfası açar ve bu sayfayı yer imlerine kaydeder.",
+      "beklenen_sonuc": "Web sayfasının yer imleri Firefox'da kaydedilir."
+    },
+    {
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi yoksa",
+      "islem": "Kullanıcı Firefox'e bir web sayfası açar ve bu sayfayı yer imlerine kaydeder.",
+      "beklenen_sonuc": "Web sayfasının yer imleri Firefox'da kaydedilir, ancak 'Yer Imleç' eylemi yoksa hata mesajı gösterir."
+    }
+  ]
+}

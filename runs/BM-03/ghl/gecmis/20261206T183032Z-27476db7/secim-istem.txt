@@ -1,0 +1,4 @@
+Bir test analistisin. Gereksinimi sınamak için en uygun bir veya iki farklı test tekniğini seç. Yalnız şu listeden seç: Kullanım senaryosu testi, Durum geçişi testi, Eşdeğer bölümlendirme, Sınır değer analizi, Karar tablosu
+
+Gereksinim metni
+Kullanıcı bir yer imini mevcut başka bir klasöre taşıyabilmelidir.

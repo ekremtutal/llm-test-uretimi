@@ -1,0 +1,13 @@
+{
+  "gereksinim_id": "BM-03",
+  "gereksinim": "Kullanıcı bir yer imini mevcut başka bir klasöre taşıyabilmelidir.",
+  "yontem": "zero_shot",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "seed": 42,
+  "temperature": 0,
+  "motor": "llama.cpp b13032",
+  "cagrilar": [],
+  "durum": "hata",
+  "hata": "Model yanıtı tamamlanamadı.",
+  "saniye": 54.27
+}

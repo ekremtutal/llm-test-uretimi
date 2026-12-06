@@ -1,0 +1,25 @@
+{
+  "gereksinim_id": "BM-01",
+  "yontem": "zero_shot",
+  "testler": [
+    {
+      "test_id": "BM-01-T01",
+      "on_kosul": "Kullanıcı Firefox'ı açır.",
+      "islem": "Kullanıcı web sayfasını Firefox'ı açır.",
+      "beklenen_sonuc": "Kullanıcı Firefox'ı açır ve web sayfasını Firefox'ı yer imlerine kaydedir."
+    },
+    {
+      "test_id": "BM-01-T02",
+      "on_kosul": "Kullanıcı Firefox'ı açır.",
+      "islem": "Kullanıcı web sayfasını Firefox'ı açır.",
+      "beklenen_sonuc": "Kullanıcı Firefox'ı açır ve web sayfasını Firefox'ı yer imlerine kaydedir."
+    },
+    {
+      "test_id": "BM-01-T03",
+      "on_kosul": "Kullanıcı Firefox'ı açır.",
+      "islem": "Kullanıcı web sayfasını Firefox'ı açır.",
+      "beklenen_sonuc": "Kullanıcı Firefox'ı açır ve web sayfasını Firefox'ı yer imlerine kaydedir."
+    }
+  ],
+  "deneme": "20261206T182446Z-88ca03cb"
+}

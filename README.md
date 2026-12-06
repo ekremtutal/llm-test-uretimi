@@ -4,7 +4,30 @@ Yazılım gereksinimlerinden büyük dil modelleriyle test senaryoları üreten 
 
 İlk hafta uygulaması, Firefox masaüstü yer imleri için tek bir gereksinimi modele verir. Üretilen üst düzey testin önkoşulu, işlemi ve beklenen sonucu tarayıcıda okunabilir. Kaydedilmiş BM-01 örneğini açmak için Python yeterlidir. Uygulama Python 3.14 ile denenmiştir ve yalnızca standart kütüphaneyi kullanır.
 
-## Uygulamayı açma
+## İkinci hafta uygulaması
+
+Windows x64'te bu bilgisayara indirilmiş yerel modelle uygulamayı başlatın:
+
+```powershell
+.\.venv\Scripts\python.exe tools/baslat.py
+```
+
+İlk kez başka bir bilgisayara kurarken önce `py -m venv .venv` ve ardından `.\tools\model_indir.ps1` çalıştırın. İndirme betiği, sabitlenmiş llama.cpp CPU sürümünü ve yaklaşık 1,1 GB Qwen2.5-1.5B-Instruct Q4_K_M dosyasını proje içindeki `.yerel-model` dizinine indirir ve SHA-256 özetlerini karşılaştırır. Model ağırlıkları Git deposuna eklenmez. [Model kaynağı](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9) · [Çalıştırıcı](https://github.com/ggml-org/llama.cpp/releases/tag/b13032)
+
+Tarayıcıda bir gereksinim ve yöntem seçip **Göster** düğmesiyle kayıtlı sonuçları inceleyin. **Yeni test üret** bölümünde metni girebilir veya değiştirebilir, yöntemi seçip **Modelle üret** düğmesine basabilirsiniz. Özel metin ayrı kimlikle saklanır. Doğrudan istem tek çağrı yapar. GHL, yüksek seviyeli test tasarımında önce en uygun bir veya iki tekniği seçer ve her teknik için ayrı çağrı yapar. JSON dosyasında her GHL senaryosunun tekniği bulunur. **Tekrar kontrolü** aynı önkoşul, işlem ve sonuç üçlüsünü paylaşan testleri işaretler. **JSON indir** tüm özgün senaryoları verir. Üretimi durdurmadan önce açık terminalde Ctrl+C kullanın.
+
+Model sunucusunu ayrıca başlatmak ve komut satırından üretmek için:
+
+```powershell
+.\.venv\Scripts\python.exe tools/model_baslat.py
+# Ayrı bir PowerShell penceresinde
+.\.venv\Scripts\python.exe src/uret.py BM-01 --saglayici yerel --yontem zero_shot
+.\.venv\Scripts\python.exe src/uret.py BM-01 --saglayici yerel --yontem ghl
+```
+
+Her çalıştırma için istemler, ham yanıtlar, süre ve token sayıları kaydedilir. Sonuçlar doğrudan istem için `runs/<kimlik>/sonuc.json`, GHL için `runs/<kimlik>/ghl/sonuc.json` altındadır. **İkinci hafta karşılaştırması** ekranı kayıtlı deney özetini açar. [Deney verisi ve puanlama](deney/hafta2/)
+
+## Kayıtlı örnekleri model indirmeden açma
 
 Windows PowerShell'de depo klasöründen çalıştırın. İlk komut yalnızca sanal ortamı henüz oluşturmamış ekip üyeleri içindir.
 
@@ -13,7 +36,7 @@ py -m venv .venv
 .\.venv\Scripts\python.exe app/arayuz.py
 ```
 
-Yerel adres terminale yazılır ve tarayıcı açılır. BM-01'i seçip **Göster** düğmesine basın. **JSON indir** aynı testleri dosya olarak verir. BM-02'yi seçince henüz sonuç üretilmediğini görebilirsiniz. **Elle yazılmış örneği aç** bağlantısı, arayüz geliştirmesinde kullanılan örnek veriyi gösterir. Sunucuyu kapatmak için terminalde Ctrl+C kullanın.
+Yerel adres terminale yazılır ve tarayıcı açılır. BM-01'i seçip **Göster** düğmesine basın. **JSON indir** aynı testleri dosya olarak verir. BM-04'ü seçince henüz sonuç üretilmediğini görebilirsiniz. **Elle yazılmış örneği aç** bağlantısı, arayüz geliştirmesinde kullanılan örnek veriyi gösterir. Sunucuyu kapatmak için terminalde Ctrl+C kullanın.
 
 ## Yeni model çıktısı üretme
 
@@ -50,4 +73,4 @@ Eren'in veri bölümünde beş kaynak bağlantılı gereksinim ve ayrı bir dosy
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-İkinci haftada doğrudan istemle üretime karşılaştırma olarak GHL eklenecektir. Önce gereksinime uygun test tasarım tekniği seçilecek, ardından bu teknikle senaryo üretilecektir.
+İkinci hafta sonunda BM-01, BM-02 ve BM-03 her iki yöntemle çalıştırıldı. BM-04 ve BM-05 sonraki değerlendirme için ayrıldı.

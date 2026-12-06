@@ -1,0 +1,51 @@
+{
+  "gereksinim_id": "BM-03",
+  "gereksinim": "Kullanıcı bir yer imini mevcut başka bir klasöre taşıyabilmelidir.",
+  "yontem": "ghl",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "seed": 42,
+  "temperature": 0,
+  "max_tokens": 1400,
+  "repeat_penalty": 1.12,
+  "motor": "llama.cpp b13032",
+  "cagrilar": [
+    {
+      "ad": "secim",
+      "saniye": 3.079,
+      "token": {
+        "completion_tokens": 39,
+        "prompt_tokens": 140,
+        "total_tokens": 179,
+        "prompt_tokens_details": {
+          "cached_tokens": 114
+        }
+      }
+    },
+    {
+      "ad": "uretim-1",
+      "saniye": 16.605,
+      "token": {
+        "completion_tokens": 240,
+        "prompt_tokens": 182,
+        "total_tokens": 422,
+        "prompt_tokens_details": {
+          "cached_tokens": 156
+        }
+      }
+    },
+    {
+      "ad": "uretim-2",
+      "saniye": 14.261,
+      "token": {
+        "completion_tokens": 205,
+        "prompt_tokens": 179,
+        "total_tokens": 384,
+        "prompt_tokens_details": {
+          "cached_tokens": 135
+        }
+      }
+    }
+  ],
+  "durum": "basarili",
+  "saniye": 33.975
+}

@@ -1,0 +1,19 @@
+{
+  "gereksinim_id": "BM-03",
+  "yontem": "zero_shot",
+  "testler": [
+    {
+      "test_id": "BM-03-T01",
+      "on_kosul": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "islem": "Bu bilgileri kullanarak, Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "beklenen_sonuc": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturuldu."
+    },
+    {
+      "test_id": "BM-03-T02",
+      "on_kosul": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "islem": "Bu bilgileri kullanarak, Kullanici 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "beklenen_sonuc": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturuldu."
+    }
+  ],
+  "deneme": "20261206T183018Z-6db0b4f0"
+}

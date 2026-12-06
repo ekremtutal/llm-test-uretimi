@@ -1,0 +1,35 @@
+{
+  "gereksinim_id": "BM-02",
+  "yontem": "ghl",
+  "testler": [
+    {
+      "test_id": "BM-02-T01",
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yerimizin adını değiştirdi.",
+      "islem": "Kullanıcı adı değişikliği",
+      "beklenen_sonuc": "Yeni ad görünmelidir (örneğin, 'New Name')",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-02-T02",
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yerimizin adını değiştirdi.",
+      "islem": "Kullanıcı adı değişikliği",
+      "beklenen_sonuc": "Yeni ad görünmelidir (örneğin, 'New Name')",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-02-T03",
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yer iminin adını değiştirdiğinde",
+      "islem": "Gereksinim metni kontrol eden test",
+      "beklenen_sonuc": "Önkoşulda belirtilen gereksinimde bulunmayan özellik, hata mesajı veya sınır uydurma olmamalıdır. Normal ya da istisnai durumu yalnızca metin destekli",
+      "teknik": "Eşdeğer bölümlendirme"
+    },
+    {
+      "test_id": "BM-02-T04",
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yer iminin adını değiştirdiğinde",
+      "islem": "Gereksinim metni kontrol eden test",
+      "beklenen_sonuc": "Önkoşulda belirtilen gereksinimde bulunmayan özellik, hata mesajı veya sınır uydurma olmamalıdır. Normal ya da istisnai durumu yalnızca metin destekli",
+      "teknik": "Eşdeğer bölümlendirme"
+    }
+  ],
+  "deneme": "20261206T182944Z-fa6e8231"
+}

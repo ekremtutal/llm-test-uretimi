@@ -1,0 +1,29 @@
+{
+  "runs/BM-01/gecmis/20261206T182834Z-8ff4acb7": {
+    "eslesen_testler": [],
+    "gerekce": "T01 ve T02 aynı. Kaydetme dile getiriliyor, fakat açık sayfanın adresiyle eşleşen bir yer iminin oluştuğunu gözleme adımı veya eşdeğer bir sonuç yok."
+  },
+  "runs/BM-01/ghl/gecmis/20261206T182853Z-d3630361": {
+    "eslesen_testler": [],
+    "gerekce": "T01 genel bir kayıt sonucu veriyor. T02 gereksinimsiz bir hata mesajı ekliyor. T03 ve T04 yer imi kaydını sayfa kaydetmeden ayırmıyor. Hiçbiri açık adresin yer imleri içinde bulunmasını sınamıyor."
+  },
+  "runs/BM-02/gecmis/20261206T182931Z-aa282ec0": {
+    "eslesen_testler": [
+      "BM-02-T01",
+      "BM-02-T02"
+    ],
+    "gerekce": "İki özdeş senaryo, ad değişikliğini ve yeni adın yer imleri menüsünde görünmesini birlikte ifade ediyor. Eylem ile gözlem alanları karışmış. Davranış eşleşmesi var, iki satır tek referansı kapsıyor."
+  },
+  "runs/BM-02/ghl/gecmis/20261206T182944Z-fa6e8231": {
+    "eslesen_testler": [],
+    "gerekce": "T01 ve T02 yeni adın görünmesini söylüyor ancak yer imleri menüsünü tanımlamıyor; işlem kullanıcı adı değişikliği diye yazılmış. T03 ve T04 istem talimatını tekrarlıyor."
+  },
+  "runs/BM-03/gecmis/20261206T183018Z-6db0b4f0": {
+    "eslesen_testler": [],
+    "gerekce": "T01 ve T02 kullanıcı bilgisi oluşturuyor. Yer iminin kaynak klasörden hedef klasöre taşınmasını kontrol etmiyor."
+  },
+  "runs/BM-03/ghl/gecmis/20261206T183032Z-27476db7": {
+    "eslesen_testler": [],
+    "gerekce": "T01 ve T02 dosya taşıma ve izinleri, T03 ve T04 yeni klasör oluşmasını bekliyor. Yer iminin mevcut hedef klasörde görünüp kaynak klasörden kalkması koşulu eksik."
+  }
+}

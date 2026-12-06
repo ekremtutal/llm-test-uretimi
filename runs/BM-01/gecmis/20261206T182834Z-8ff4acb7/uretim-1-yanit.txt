@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi açılır.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydeder.",
+      "beklenen_sonuc": "Web sayfalarının yer imleri Firefox'da kaydedilir."
+    },
+    {
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi açılır.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydeder.",
+      "beklenen_sonuc": "Web sayfalarının yer imleri Firefox'da kaydedilir."
+    }
+  ]
+}

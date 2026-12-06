@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı bir dosya imini mevcut klasörüne taşıyabilir.",
+      "islem": "Kullanıcı belirli bir dosya imini mevcut klasörüne taşıyabilmelidir.",
+      "beklenen_sonuc": "Dosya başarıyla taşınmış ve yeni klasör oluşturulmuş."
+    },
+    {
+      "on_kosul": "Kullanıcı bir dosya imini mevcut başka bir klasöre taşıyabilmelidir.",
+      "islem": "Kullanıcı belirli bir dosya imini mevcut başka bir klasörüne taşıyabilmelidir.",
+      "beklenen_sonuc": "Dosya başarıyla taşınmış ve yeni klasör oluşturulmuş."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "islem": "Bu bilgileri kullanarak, Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "beklenen_sonuc": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturuldu."
+    },
+    {
+      "on_kosul": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "islem": "Bu bilgileri kullanarak, Kullanici 'siz' adlı bir kullanıcı bilgisi oluşturur.",
+      "beklenen_sonuc": "Kullanıcı 'siz' adlı bir kullanıcı bilgisi oluşturuldu."
+    }
+  ]
+}

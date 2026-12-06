@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı 'mevcut' bir yerimizin adını 'yeni' olarak değiştirdi.",
+      "islem": "Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Yeni adın yerimizin menüde görünmelidir."
+    },
+    {
+      "on_kosul": "Kullanıcı 'mevcut' bir yerimizin adını 'yeni' olarak değiştirdi.",
+      "islem": "Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Yeni adın yerimizin menüde görünmelidir."
+    }
+  ]
+}

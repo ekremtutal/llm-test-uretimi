@@ -1,0 +1,27 @@
+{
+  "gereksinim_id": "BM-03",
+  "gereksinim": "Kullanıcı bir yer imini mevcut başka bir klasöre taşıyabilmelidir.",
+  "yontem": "zero_shot",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "seed": 42,
+  "temperature": 0,
+  "max_tokens": 1400,
+  "repeat_penalty": 1.12,
+  "motor": "llama.cpp b13032",
+  "cagrilar": [
+    {
+      "ad": "uretim-1",
+      "saniye": 13.678,
+      "token": {
+        "completion_tokens": 194,
+        "prompt_tokens": 163,
+        "total_tokens": 357,
+        "prompt_tokens_details": {
+          "cached_tokens": 137
+        }
+      }
+    }
+  ],
+  "durum": "basarili",
+  "saniye": 13.68
+}

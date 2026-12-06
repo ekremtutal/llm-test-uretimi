@@ -1,0 +1,19 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı Firefox'ı açır.",
+      "islem": "Kullanıcı web sayfasını Firefox'ı açır.",
+      "beklenen_sonuc": "Kullanıcı Firefox'ı açır ve web sayfasını Firefox'ı yer imlerine kaydedir."
+    },
+    {
+      "on_kosul": "Kullanıcı Firefox'ı açır.",
+      "islem": "Kullanıcı web sayfasını Firefox'ı açır.",
+      "beklenen_sonuc": "Kullanıcı Firefox'ı açır ve web sayfasını Firefox'ı yer imlerine kaydedir."
+    },
+    {
+      "on_kosul": "Kullanıcı Firefox'ı açır.",
+      "islem": "Kullanıcı web sayfasını Firefox'ı açır.",
+      "beklenen_sonuc": "Kullanıcı Firefox'ı açır ve web sayfasını Firefox'ı yer imlerine kaydedir."
+    }
+  ]
+}

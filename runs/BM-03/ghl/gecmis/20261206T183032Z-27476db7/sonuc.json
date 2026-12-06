@@ -1,0 +1,35 @@
+{
+  "gereksinim_id": "BM-03",
+  "yontem": "ghl",
+  "testler": [
+    {
+      "test_id": "BM-03-T01",
+      "on_kosul": "Kullanıcı bir dosya mevcut klasörüne taşıyabilir.",
+      "islem": "Kullanıcı belirli bir dosya adını girer ve bu dosyanın mevcut klasörüne taşır.",
+      "beklenen_sonuc": "Dosya başarıyla mevcut klasörde taşımak için gerekli izinler sağlandı. Dosya adı: [dosya_adi]",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-03-T02",
+      "on_kosul": "Kullanıcı bir dosya mevcut klasörüne taşıyabilir.",
+      "islem": "Kullanıcı belirli bir dosya adını girer ve bu dosyanın mevcut klasörüne taşır.",
+      "beklenen_sonuc": "Dosya başarıyla mevcut klasörde taşımak için gerekli izinler sağlandı. Dosya adı: [dosya_adi]",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-03-T03",
+      "on_kosul": "Kullanıcı bir dosya imini mevcut klasörüne taşıyabilir.",
+      "islem": "Kullanıcı belirli bir dosya imini mevcut klasörüne taşıyabilmelidir.",
+      "beklenen_sonuc": "Dosya başarıyla taşınmış ve yeni klasör oluşturulmuş.",
+      "teknik": "Sınır değer analizi"
+    },
+    {
+      "test_id": "BM-03-T04",
+      "on_kosul": "Kullanıcı bir dosya imini mevcut başka bir klasöre taşıyabilmelidir.",
+      "islem": "Kullanıcı belirli bir dosya imini mevcut başka bir klasörüne taşıyabilmelidir.",
+      "beklenen_sonuc": "Dosya başarıyla taşınmış ve yeni klasör oluşturulmuş.",
+      "teknik": "Sınır değer analizi"
+    }
+  ],
+  "deneme": "20261206T183032Z-27476db7"
+}

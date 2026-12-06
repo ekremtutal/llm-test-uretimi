@@ -1,0 +1,35 @@
+{
+  "gereksinim_id": "BM-01",
+  "yontem": "ghl",
+  "testler": [
+    {
+      "test_id": "BM-01-T01",
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi varsa",
+      "islem": "Kullanıcı Firefox'e bir web sayfası açar ve bu sayfayı yer imlerine kaydeder.",
+      "beklenen_sonuc": "Web sayfasının yer imleri Firefox'da kaydedilir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-01-T02",
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi yoksa",
+      "islem": "Kullanıcı Firefox'e bir web sayfası açar ve bu sayfayı yer imlerine kaydeder.",
+      "beklenen_sonuc": "Web sayfasının yer imleri Firefox'da kaydedilir, ancak 'Yer Imleç' eylemi yoksa hata mesajı gösterir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-01-T03",
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların açık olan bir web sayfasını Firefox yer imlerine kaydedebilmesi kontrol edilir.",
+      "islem": "Kullanıcı, bir web sayfasını açar ve ardından Firefox'e yer imleci uygular. Bu durumda, Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların bu",
+      "beklenen_sonuc": "Web sayfalarının Firefox'da kaydedilmesi kontrol edilir.",
+      "teknik": "Eşdeğer bölümlendirme"
+    },
+    {
+      "test_id": "BM-01-T04",
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların açık olan bir web sayfasını Firefox'e yer imleci uygular.",
+      "islem": "Kullanıcı, bir web sayfasını açar ve ardından Firefox'e yer imleci uygular. Bu durumda, Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların bu",
+      "beklenen_sonuc": "Web sayfalarının Firefox'da kaydedilmesi kontrol edilir.",
+      "teknik": "Eşdeğer bölümlendirme"
+    }
+  ],
+  "deneme": "20261206T182853Z-d3630361"
+}

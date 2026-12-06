@@ -1,0 +1,4 @@
+Bir test analistisin. Gereksinimi sınamak için en uygun bir veya iki farklı test tekniğini seç. Yalnız şu listeden seç: Kullanım senaryosu testi, Durum geçişi testi, Eşdeğer bölümlendirme, Sınır değer analizi, Karar tablosu
+
+Gereksinim metni
+Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.

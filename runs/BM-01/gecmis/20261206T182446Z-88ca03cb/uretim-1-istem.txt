@@ -1,0 +1,4 @@
+Firefox masaüstünde aşağıdaki gereksinimi kontrol eden bir ila üç farklı üst düzey işlevsel test yaz. Türkçe yaz. Her testte önkoşulu, kullanıcının eylemini ve gözlenebilir beklenen sonucu belirt. Gereksinimde bulunmayan özellik, hata mesajı veya sınır uydurma. Normal ya da istisnai durumu yalnızca metin destekliyorsa ekle.
+
+Gereksinim metni
+Kullanıcı, açık olan bir web sayfasını Firefox yer imlerine kaydedebilmelidir.

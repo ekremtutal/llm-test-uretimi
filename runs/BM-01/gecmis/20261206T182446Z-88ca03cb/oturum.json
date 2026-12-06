@@ -1,0 +1,25 @@
+{
+  "gereksinim_id": "BM-01",
+  "gereksinim": "Kullanıcı, açık olan bir web sayfasını Firefox yer imlerine kaydedebilmelidir.",
+  "yontem": "zero_shot",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "seed": 42,
+  "temperature": 0,
+  "motor": "llama.cpp b13032",
+  "cagrilar": [
+    {
+      "ad": "uretim-1",
+      "saniye": 17.108,
+      "token": {
+        "completion_tokens": 241,
+        "prompt_tokens": 160,
+        "total_tokens": 401,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "durum": "basarili",
+  "saniye": 17.11
+}

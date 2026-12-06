@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yer iminin adını değiştirdiğinde",
+      "islem": "Gereksinim metni kontrol eden test",
+      "beklenen_sonuc": "Önkoşulda belirtilen gereksinimde bulunmayan özellik, hata mesajı veya sınır uydurma olmamalıdır. Normal ya da istisnai durumu yalnızca metin destekli"
+    },
+    {
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yer iminin adını değiştirdiğinde",
+      "islem": "Gereksinim metni kontrol eden test",
+      "beklenen_sonuc": "Önkoşulda belirtilen gereksinimde bulunmayan özellik, hata mesajı veya sınır uydurma olmamalıdır. Normal ya da istisnai durumu yalnızca metin destekli"
+    }
+  ]
+}

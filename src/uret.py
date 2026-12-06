@@ -112,7 +112,8 @@ def codex_yaniti(istem, model):
 def ayarlar(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("gereksinim", help="Örneğin BM-01")
-    cli.add_argument("--saglayici", choices=("ollama", "codex", "dosya"))
+    cli.add_argument("--saglayici", choices=("ollama", "codex", "dosya", "yerel"))
+    cli.add_argument("--yontem", choices=("zero_shot", "ghl"), default="zero_shot")
     cli.add_argument("--model", help="Model adı; dosya ile içe aktarımda zorunlu")
     cli.add_argument("--istem-yaz", type=Path, help="Modeli çağırmadan aynı istemi dosyaya yaz")
     cli.add_argument("--yanit-dosyasi", type=Path, help="Başka bir oturumda üretilmiş ham model yanıtı")
@@ -123,6 +124,15 @@ def ayarlar(argv=None):
 def calistir(secim, kok=KOK):
     kimlik = secim.gereksinim
     istem = istem_hazirla(kimlik, kok)
+    if secim.saglayici == "yerel" or secim.yontem == "ghl":
+        from hafta2 import uret
+        if secim.saglayici not in (None, "yerel") or any((secim.istem_yaz, secim.yanit_dosyasi, secim.kullanilan_istem, secim.model)):
+            raise ValueError("GHL ve yerel deney için --saglayici yerel kullanın. Model yerel sunucuda sabittir.")
+        kayitlar = json.loads((kok / "data/gereksinimler.json").read_text(encoding="utf-8-sig"))
+        girdi = next(k for k in kayitlar if k["id"] == kimlik)
+        uret(kok, girdi, secim.yontem)
+        ana = kok / "runs" / kimlik
+        return (ana / "ghl" if secim.yontem == "ghl" else ana) / "sonuc.json"
     if secim.istem_yaz:
         atomik_yaz(secim.istem_yaz, istem)
         return secim.istem_yaz

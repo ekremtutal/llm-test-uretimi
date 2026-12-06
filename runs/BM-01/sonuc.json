@@ -4,9 +4,16 @@
   "testler": [
     {
       "test_id": "BM-01-T01",
-      "on_kosul": "Firefox’ta bir web sayfası açıktır ve sayfanın adresi yer imlerinde kayıtlı değildir.",
-      "islem": "Kullanıcı açık sayfayı Firefox yer imlerine ekler.",
-      "beklenen_sonuc": "Firefox yer imlerinde, adresi açık sayfanın adresiyle eşleşen bir yer imi görünür."
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi açılır.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydeder.",
+      "beklenen_sonuc": "Web sayfalarının yer imleri Firefox'da kaydedilir."
+    },
+    {
+      "test_id": "BM-01-T02",
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi açılır.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydeder.",
+      "beklenen_sonuc": "Web sayfalarının yer imleri Firefox'da kaydedilir."
     }
-  ]
+  ],
+  "deneme": "20261206T182834Z-8ff4acb7"
 }

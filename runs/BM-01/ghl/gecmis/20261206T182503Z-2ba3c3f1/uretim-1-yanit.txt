@@ -1,0 +1,19 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir."
+    },
+    {
+      "on_kosul": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir."
+    },
+    {
+      "on_kosul": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir."
+    }
+  ]
+}

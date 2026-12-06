@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların açık olan bir web sayfasını Firefox yer imlerine kaydedebilmesi kontrol edilir.",
+      "islem": "Kullanıcı, bir web sayfasını açar ve ardından Firefox'e yer imleci uygular. Bu durumda, Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların bu",
+      "beklenen_sonuc": "Web sayfalarının Firefox'da kaydedilmesi kontrol edilir."
+    },
+    {
+      "on_kosul": "Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların açık olan bir web sayfasını Firefox'e yer imleci uygular.",
+      "islem": "Kullanıcı, bir web sayfasını açar ve ardından Firefox'e yer imleci uygular. Bu durumda, Firefox'nin 'Yer Imleç' eylemi kullanılarak, kullanıcıların bu",
+      "beklenen_sonuc": "Web sayfalarının Firefox'da kaydedilmesi kontrol edilir."
+    }
+  ]
+}

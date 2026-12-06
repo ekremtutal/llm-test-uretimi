@@ -1,0 +1,19 @@
+{
+  "gereksinim_id": "BM-02",
+  "yontem": "zero_shot",
+  "testler": [
+    {
+      "test_id": "BM-02-T01",
+      "on_kosul": "Kullanıcı 'mevcut' bir yerimizin adını 'yeni' olarak değiştirdi.",
+      "islem": "Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Yeni adın yerimizin menüde görünmelidir."
+    },
+    {
+      "test_id": "BM-02-T02",
+      "on_kosul": "Kullanıcı 'mevcut' bir yerimizin adını 'yeni' olarak değiştirdi.",
+      "islem": "Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Yeni adın yerimizin menüde görünmelidir."
+    }
+  ],
+  "deneme": "20261206T182931Z-aa282ec0"
+}

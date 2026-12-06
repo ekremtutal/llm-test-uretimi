@@ -1,0 +1,6 @@
+{
+  "teknikler": [
+    "Kullanım senaryosu testi",
+    "Sınır değer analizi"
+  ]
+}

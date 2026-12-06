@@ -1,0 +1,49 @@
+{
+  "gereksinim_id": "BM-02",
+  "gereksinim": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+  "yontem": "ghl",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "seed": 42,
+  "temperature": 0,
+  "motor": "llama.cpp b13032",
+  "cagrilar": [
+    {
+      "ad": "secim",
+      "saniye": 3.112,
+      "token": {
+        "completion_tokens": 41,
+        "prompt_tokens": 148,
+        "total_tokens": 189,
+        "prompt_tokens_details": {
+          "cached_tokens": 114
+        }
+      }
+    },
+    {
+      "ad": "uretim-1",
+      "saniye": 22.458,
+      "token": {
+        "completion_tokens": 337,
+        "prompt_tokens": 187,
+        "total_tokens": 524,
+        "prompt_tokens_details": {
+          "cached_tokens": 153
+        }
+      }
+    },
+    {
+      "ad": "uretim-2",
+      "saniye": 26.644,
+      "token": {
+        "completion_tokens": 390,
+        "prompt_tokens": 187,
+        "total_tokens": 577,
+        "prompt_tokens_details": {
+          "cached_tokens": 153
+        }
+      }
+    }
+  ],
+  "durum": "basarili",
+  "saniye": 52.219
+}

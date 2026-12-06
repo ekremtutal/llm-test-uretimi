@@ -1,0 +1,4 @@
+Firefox masaüstünde aşağıdaki gereksinimi kontrol eden bir veya iki kısa ve farklı üst düzey işlevsel test yaz. Türkçe yaz. Her testte önkoşulu, kullanıcının eylemini ve gözlenebilir beklenen sonucu belirt. Gereksinimde bulunmayan özellik, hata mesajı veya sınır uydurma. Normal ya da istisnai durumu yalnızca metin destekliyorsa ekle. Şu test tekniğini uygula: Sınır değer analizi
+
+Gereksinim metni
+Kullanıcı bir yer imini mevcut başka bir klasöre taşıyabilmelidir.

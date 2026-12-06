@@ -1,0 +1,37 @@
+{
+  "zero_shot": {
+    "test": 6,
+    "referans": 3,
+    "kapsanan": 1,
+    "eslesen": 2,
+    "tam_tekrar": 2,
+    "cagri": 3,
+    "token": 1039,
+    "saniye": 45.12,
+    "kacirilan": [
+      "BM-01",
+      "BM-03"
+    ],
+    "precision": 0.333,
+    "recall": 0.333,
+    "f1": 0.333
+  },
+  "ghl": {
+    "test": 12,
+    "referans": 3,
+    "kapsanan": 0,
+    "eslesen": 0,
+    "tam_tekrar": 3,
+    "cagri": 9,
+    "token": 3041,
+    "saniye": 106.09,
+    "kacirilan": [
+      "BM-01",
+      "BM-02",
+      "BM-03"
+    ],
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0
+  }
+}

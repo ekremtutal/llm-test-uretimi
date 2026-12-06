@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yerimizin adını değiştirdi.",
+      "islem": "Kullanıcı adı değişikliği",
+      "beklenen_sonuc": "Yeni ad görünmelidir (örneğin, 'New Name')"
+    },
+    {
+      "on_kosul": "Firefox kullanıcının eylemi: Kullanıcı mevcut bir yerimizin adını değiştirdi.",
+      "islem": "Kullanıcı adı değişikliği",
+      "beklenen_sonuc": "Yeni ad görünmelidir (örneğin, 'New Name')"
+    }
+  ]
+}

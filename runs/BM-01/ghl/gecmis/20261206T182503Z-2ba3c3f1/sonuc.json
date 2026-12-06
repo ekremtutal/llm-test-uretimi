@@ -1,0 +1,49 @@
+{
+  "gereksinim_id": "BM-01",
+  "yontem": "ghl",
+  "testler": [
+    {
+      "test_id": "BM-01-T01",
+      "on_kosul": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-01-T02",
+      "on_kosul": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-01-T03",
+      "on_kosul": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "islem": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'e bir web sayfasını kaydedebilir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-01-T04",
+      "on_kosul": "Kullanıcı, Firefox'ın yer imleci sayfasını açabilmelidir.",
+      "islem": "Kullanıcı, Firefox'ın yer imleci sayfasını açar.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'ın yer imleci sayfasını açar ve bu sayfayı kaydeder.",
+      "teknik": "Eşdeğer bölümlendirme"
+    },
+    {
+      "test_id": "BM-01-T05",
+      "on_kosul": "Kullanıcı, Firefox'ın yer imleci sayfasını açabilmelidir.",
+      "islem": "Kullanıcı, Firefox'ın yer imleci sayfasını açar.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'ın yer imleci sayfasını açar ve bu sayfayı kaydeder.",
+      "teknik": "Eşdeğer bölümlendirme"
+    },
+    {
+      "test_id": "BM-01-T06",
+      "on_kosul": "Kullanıcı, Firefox'ın yer imleci sayfasını açabilmelidir.",
+      "islem": "Kullanıcı, Firefox'ın yer imleci sayfasını açar.",
+      "beklenen_sonuc": "Kullanıcı, Firefox'ın yer imleci sayfasını açar ve bu sayfayı kaydeder.",
+      "teknik": "Eşdeğer bölümlendirme"
+    }
+  ],
+  "deneme": "20261206T182503Z-2ba3c3f1"
+}

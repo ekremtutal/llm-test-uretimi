@@ -1,0 +1,14 @@
+{
+  "testler": [
+    {
+      "on_kosul": "Kullanıcı bir dosya mevcut klasörüne taşıyabilir.",
+      "islem": "Kullanıcı belirli bir dosya adını girer ve bu dosyanın mevcut klasörüne taşır.",
+      "beklenen_sonuc": "Dosya başarıyla mevcut klasörde taşımak için gerekli izinler sağlandı. Dosya adı: [dosya_adi]"
+    },
+    {
+      "on_kosul": "Kullanıcı bir dosya mevcut klasörüne taşıyabilir.",
+      "islem": "Kullanıcı belirli bir dosya adını girer ve bu dosyanın mevcut klasörüne taşır.",
+      "beklenen_sonuc": "Dosya başarıyla mevcut klasörde taşımak için gerekli izinler sağlandı. Dosya adı: [dosya_adi]"
+    }
+  ]
+}

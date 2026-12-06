@@ -1,0 +1,49 @@
+{
+  "gereksinim_id": "BM-02",
+  "yontem": "ghl",
+  "testler": [
+    {
+      "test_id": "BM-02-T01",
+      "on_kosul": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "islem": "Kullanıcı mevcut bir yer iminin adını 'www.example.com' olarak değiştirdi.",
+      "beklenen_sonuc": "Firefox yer imleri menüsünde 'www.example.com' adını göstermelidir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-02-T02",
+      "on_kosul": "Kullanıcı mevcut bir yer iminin adını 'www.example.com' olarak değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "islem": "Kullanıcı mevcut bir yer iminin adını 'www.example.com' olarak değiştirdi.",
+      "beklenen_sonuc": "Firefox yer imleri menüsünde 'www.example.com' adını göstermelidir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-02-T03",
+      "on_kosul": "Kullanıcı mevcut bir yer iminin adını 'www.example.com' olarak değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "islem": "Kullanıcı mevcut bir yer iminin adını 'www.example.com' olarak değiştirdi.",
+      "beklenen_sonuc": "Firefox yer imleri menüsünde 'www.example.com' adını göstermelidir.",
+      "teknik": "Kullanım senaryosu testi"
+    },
+    {
+      "test_id": "BM-02-T04",
+      "on_kosul": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "islem": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "teknik": "Eşdeğer bölümlendirme"
+    },
+    {
+      "test_id": "BM-02-T05",
+      "on_kosul": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "islem": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "teknik": "Eşdeğer bölümlendirme"
+    },
+    {
+      "test_id": "BM-02-T06",
+      "on_kosul": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "islem": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "beklenen_sonuc": "Kullanıcı mevcut bir yer iminin adını değiştirdiğinde Firefox yer imleri menüsünde yeni ad görünmelidir.",
+      "teknik": "Eşdeğer bölümlendirme"
+    }
+  ],
+  "deneme": "20261206T182605Z-8e7a9f3a"
+}
