@@ -20,6 +20,8 @@ SUNUCU = "generativelanguage.googleapis.com"
 DENEME_SAYISI = 5
 TEKRAR_DURUMLARI = {429, 500, 502, 503, 504}
 PROXY_DEGERI = "proxy"
+# Sunucu bundan uzun bekleme isterse (ör. günlük kota) beklemeden durulur.
+EN_UZUN_BEKLEME = 300
 
 
 def anahtar_oku(kok: Path, ortam=os.environ) -> str:
@@ -87,7 +89,11 @@ class Istemci:
                 if durum not in TEKRAR_DURUMLARI:
                     break
             if deneme < DENEME_SAYISI - 1:
-                self._bekle(_bekleme_suresi(deneme, yanit))
+                sure = _bekleme_suresi(deneme, yanit)
+                if sure > EN_UZUN_BEKLEME:
+                    raise RuntimeError(f"Gemini kotası doldu, sunucu {sure} sn sonra yeniden denemeyi istiyor "
+                                       f"({son_hata}).")
+                self._bekle(sure)
         raise RuntimeError(f"Gemini çağrısı başarısız ({son_hata}).")
 
     def uret(self, istem: str, sema: dict | None = None) -> tuple[str, dict]:

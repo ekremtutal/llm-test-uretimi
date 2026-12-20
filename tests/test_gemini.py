@@ -82,6 +82,20 @@ class UretimTesti(unittest.TestCase):
         Istemci("k", gonder=gonder, bekle=beklemeler.append).uret("x")
         self.assertEqual(beklemeler, [38])
 
+    def test_gunluk_kota_uzun_bekleme_yerine_hemen_hata(self):
+        # Ücretsiz katmanda günlük kota dolunca sunucu saatler sonrasını bildirir
+        # (2026-12-20 gerçek yanıt: "29606s"). Saatlerce sessizce beklemek yerine durulur.
+        beklemeler = []
+        kota = {"error": {"message": "Generate content requests per day limit exceeded", "details": [
+            {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "29606s"}]}}
+        gonder = Kaydedici((429, kota))
+        with self.assertRaises(RuntimeError) as hata:
+            Istemci("k", gonder=gonder, bekle=beklemeler.append).uret("x")
+        self.assertEqual(beklemeler, [])
+        self.assertEqual(len(gonder.istekler), 1)
+        self.assertIn("per day", str(hata.exception))
+        self.assertIn("29607 sn", str(hata.exception))
+
     def test_zaman_asimi_sonra_basari(self):
         gonder = Kaydedici(TimeoutError("zaman aşımı"), metin_yaniti("tamam"))
         metin, _ = Istemci("k", gonder=gonder, bekle=lambda s: None).uret("x")
