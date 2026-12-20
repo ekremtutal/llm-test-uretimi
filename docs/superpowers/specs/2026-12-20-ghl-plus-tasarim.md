@@ -53,7 +53,7 @@ Seçim: 1. Gerekçe: rapora net bir "iyileştirme" ve ölçülebilir katkı veri
 ## GHL+ yöntemi (ayrıntı)
 1. **Adım 1 – Teknik çıkarımı:** Makaledeki istem (ISO/IEC/IEEE 29119-4 teknikleri).
 2. **Adım 2 – Üretim:** Her teknik için makaledeki istem + GHL-F'nin fonksiyon kombinasyonu istemi. Çıktı yapılandırılmış JSON.
-3. **Adım 3a – Anlamsal tekilleştirme:** Üretilen senaryoların embedding'leri alınır; kosinüs ≥ τ_tekrar olan çiftlerden biri atılır (τ_tekrar başlangıç değeri 0,90; değer geliştirme verisinde seçilir ve sabitlenir, truth testlerine bakılarak ayarlanmaz).
+3. **Adım 3a – Anlamsal tekilleştirme:** Üretilen senaryoların embedding'leri alınır; kosinüs ≥ τ_tekrar olan çiftlerden sonra geleni atılır. τ_tekrar = 0,90 deneyden önce sabitlenir (truth testlerine bakılarak ayarlanmaz); 0,85 ve 0,95 yalnız duyarlılık için raporlanır.
 4. **Adım 3b – Dayanak kontrolü:** Her senaryo, gereksinim metniyle birlikte modele verilir; model "gereksinimde dayanağı var / yok" ve kısa gerekçe döndürür. "Yok" olanlar atılır. Gerekçeler kaydedilir.
 5. Ablasyon: GHL+ yalnız 3a, yalnız 3b ve ikisi birlikte olarak ölçülür.
 
@@ -74,5 +74,4 @@ Bölümler hocanın listesine göre: Özet, Giriş (ilgili çalışmalar + karş
 
 ## Uygulayıcıya bırakılanlar
 - Dosya ve modül adları, JSON şeması ayrıntıları, kota bekleme süreleri.
-- τ_tekrar'ın geliştirme verisinde seçimi (yöntemi belgelemek şartıyla).
 - Rapordaki grafiklerin biçimi.

@@ -27,6 +27,16 @@ Model sunucusunu ayrıca başlatmak ve komut satırından üretmek için:
 
 Her çalıştırma için istemler, ham yanıtlar, süre ve token sayıları kaydedilir. Sonuçlar doğrudan istem için `runs/<kimlik>/sonuc.json`, GHL için `runs/<kimlik>/ghl/sonuc.json` altındadır. **İkinci hafta karşılaştırması** ekranı kayıtlı deney özetini açar. [Deney verisi ve puanlama](deney/hafta2/)
 
+## Gemini ile deney (GHL+)
+
+Makaledeki yöntemleri (zero-shot, GHL, GHL-F) ve bizim GHL+ yöntemimizi Gemini API ile çalıştırmak için bir API anahtarı gerekir. Gemini Pro üyeliği API erişimi vermez; anahtar ayrı ve ücretsiz katmanla alınır.
+
+1. https://aistudio.google.com adresine Google hesabınızla girin, **Get API key** sayfasından **Create API key** ile anahtar oluşturun. Faturalandırma açmanız gerekmez.
+2. Depo kökünde `.env.ornek` dosyasını `.env` adıyla kopyalayın ve `GEMINI_API_KEY=` satırının sonuna anahtarı yazın. `.env` Git'e eklenmez; anahtarı başka hiçbir dosyaya, sohbete veya commit'e yazmayın.
+3. Claude Code bulut oturumunda anahtar dosyada değil, ortamın **Ağ gizli anahtarları** ayarındadır: izin verilen site `generativelanguage.googleapis.com`, başlık adı `x-goog-api-key`, ön ek boş.
+
+Ayrıntılı tasarım: `docs/superpowers/specs/2026-12-20-ghl-plus-tasarim.md`.
+
 ## Kayıtlı örnekleri model indirmeden açma
 
 Windows PowerShell'de depo klasöründen çalıştırın. İlk komut yalnızca sanal ortamı henüz oluşturmamış ekip üyeleri içindir.
