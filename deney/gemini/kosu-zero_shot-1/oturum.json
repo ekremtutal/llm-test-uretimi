@@ -1,0 +1,24 @@
+{
+  "baslangic_utc": "2026-12-20T21:42:22.669211+00:00",
+  "cagrilar": [
+    {
+      "ad": "zero_shot",
+      "saniye": 134.97,
+      "kullanim": {
+        "promptTokenCount": 10669,
+        "candidatesTokenCount": 992,
+        "totalTokenCount": 13907,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10669
+          }
+        ],
+        "thoughtsTokenCount": 2246,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    }
+  ]
+}
