@@ -1,0 +1,119 @@
+{
+  "baslangic_utc": "2026-12-20T21:45:00.521363+00:00",
+  "cagrilar": [
+    {
+      "ad": "ghl-adim1",
+      "saniye": 59.954,
+      "kullanim": {
+        "promptTokenCount": 10703,
+        "candidatesTokenCount": 161,
+        "totalTokenCount": 11858,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10703
+          }
+        ],
+        "thoughtsTokenCount": 994,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-01",
+      "saniye": 48.971,
+      "kullanim": {
+        "promptTokenCount": 10675,
+        "candidatesTokenCount": 643,
+        "totalTokenCount": 13529,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10675
+          }
+        ],
+        "thoughtsTokenCount": 2211,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-02",
+      "saniye": 20.948,
+      "kullanim": {
+        "promptTokenCount": 10672,
+        "candidatesTokenCount": 635,
+        "totalTokenCount": 12432,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10672
+          }
+        ],
+        "thoughtsTokenCount": 1125,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-03",
+      "saniye": 17.542,
+      "kullanim": {
+        "promptTokenCount": 10673,
+        "candidatesTokenCount": 861,
+        "totalTokenCount": 12538,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10673
+          }
+        ],
+        "thoughtsTokenCount": 1004,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-04",
+      "saniye": 83.566,
+      "kullanim": {
+        "promptTokenCount": 10674,
+        "candidatesTokenCount": 252,
+        "totalTokenCount": 11762,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10674
+          }
+        ],
+        "thoughtsTokenCount": 836,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-05",
+      "saniye": 43.152,
+      "kullanim": {
+        "promptTokenCount": 10676,
+        "candidatesTokenCount": 523,
+        "totalTokenCount": 12662,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10676
+          }
+        ],
+        "thoughtsTokenCount": 1463,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    }
+  ]
+}
