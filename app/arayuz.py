@@ -133,6 +133,61 @@ def sayfa(kayitlar, kimlik, sonuc, ornek, hata="", yontem="zero_shot"):
     """))
 
 
+GEMINI_ADI = {"zero_shot": "zero-shot", "ghl": "GHL", "ghl_f": "GHL-F", "ghl_plus_tekil": "GHL+ (yalnız tekilleştirme)",
+              "ghl_plus_dayanak": "GHL+ (yalnız dayanak)", "ghl_plus": "GHL+"}
+
+
+def gemini_sayfasi(root, yontem=None):
+    """Gemini deneyinin özet tablosu ve seçili yöntemin 1. koşu testleri (elenenler gerekçesiyle)."""
+    dizin = root / "deney" / "gemini"
+    try:
+        ozet = json_oku(dizin / "ozet.json")
+    except FileNotFoundError:
+        return SABLON.replace("{{GOVDE}}", '<section><h2>Gemini deneyi</h2><p class="bos">Deney henüz çalıştırılmadı. '
+                              'Depo kökünde <code>python3 tools/deney.py</code> komutunu çalıştırın.</p></section>')
+    yontemler = [y for y in GEMINI_ADI if y in ozet["yontemler"]]
+    if yontem not in yontemler:
+        yontem = yontemler[0]
+    satirlar = ""
+    for y in yontemler:
+        o, s = ozet["yontemler"][y]["ortalama"], ozet["yontemler"][y]["sapma"]
+        satirlar += (f'<tr><td>{escape(GEMINI_ADI[y])}</td><td>{o["B"]:.1f}</td><td>{o["precision"]:.3f} ± {s["precision"]:.3f}</td>'
+                     f'<td>{o["recall"]:.3f} ± {s["recall"]:.3f}</td><td>{o["f1"]:.3f}</td><td>{o["saniye"]:.0f}</td></tr>')
+    secenekler = "".join(f'<option value="{y}"{" selected" if y == yontem else ""}>{escape(GEMINI_ADI[y])}</option>'
+                         for y in yontemler)
+
+    def oku(ad, varsayilan):
+        try:
+            return json_oku(dizin / ad)
+        except FileNotFoundError:
+            return varsayilan
+
+    testler = oku(f"testler-{yontem}-1.json", [])
+    kartlar = "".join(f'<article><h3>{escape(t["kaynak"])}</h3><p>{escape(t["aciklama"])}</p></article>' for t in testler)
+    elenenler = ""
+    if yontem.startswith("ghl_plus"):
+        kaynak = oku("testler-ghl_f-1.json", [])
+        eleme = oku(f"kosu-{yontem}-1/eleme.json", {})
+        satir = []
+        for x in eleme.get("tekrarlar", []):
+            if x["elenen"] < len(kaynak):
+                satir.append((kaynak[x["elenen"]]["aciklama"], f'Tekrar (benzerlik {x["skor"]:.2f})'))
+        for k in eleme.get("dayanak_kararlari", []):
+            if not k["dayanak"] and k["test"] < len(kaynak):
+                satir.append((kaynak[k["test"]]["aciklama"], "Dayanak yok: " + k["gerekce"]))
+        elenenler = (f'<details><summary>Elenen testler · {len(satir)}</summary><ul>'
+                     + "".join(f"<li>{escape(a)} <em>({escape(n)})</em></li>" for a, n in satir) + "</ul></details>")
+    govde = (f'<section><h2>Gemini deneyi · Mozilla Bookmarks</h2><p>Model: {escape(ozet["uretim_modeli"])} · '
+             f'Embedding: {escape(ozet["embedding_modeli"])} · Eşik: {ozet["esik"]} · Truth: {ozet["truth_sayisi"]} · '
+             f'Değerler koşu ortalamasıdır.</p><table><tr><th>Yöntem</th><th>Üretilen</th><th>Precision</th>'
+             f'<th>Recall</th><th>F1</th><th>Süre (sn)</th></tr>{satirlar}</table></section>'
+             f'<form action="/gemini" method="get"><label for="gy">Testlerini göster (1. koşu)</label>'
+             f'<div><select id="gy" name="yontem">{secenekler}</select> <button type="submit">Göster</button></div></form>'
+             f'<section><h2>{escape(GEMINI_ADI[yontem])} · {len(testler)} test</h2>{elenenler}{kartlar}'
+             f'<p><a href="/">Testlere dön</a></p></section>')
+    return SABLON.replace("{{GOVDE}}", govde)
+
+
 SABLON = """<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Firefox yer imi testleri</title>
 <style>
@@ -146,7 +201,7 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.55rem;b
 .ozet{font-size:.95rem;margin:1rem 0 0;color:#46616a}.bos,.uyari{padding:.75rem;background:#edf4f6;margin-bottom:0}
 .uyari{color:#863d16;background:#fff1e2}article{margin-top:1.1rem;padding:1rem;background:#f6f8fa;border-left:3px solid #599594}
 textarea{width:100%;min-height:5rem;font:inherit;padding:.5rem;box-sizing:border-box;margin-bottom:.8rem}summary{cursor:pointer;color:#164e54;font-weight:650;padding:.7rem}dl{margin:0}dt{margin-top:.7rem;font-weight:650}dd{margin:0;overflow-wrap:anywhere}
-</style></head><body><main><h1>Firefox yer imi testleri</h1>{{GOVDE}}<a href="/deney">İkinci hafta karşılaştırması</a></main><script>
+</style></head><body><main><h1>Firefox yer imi testleri</h1>{{GOVDE}}<a href="/deney">İkinci hafta karşılaştırması</a> · <a href="/gemini">Gemini deneyi (GHL+)</a></main><script>
 const arama = document.getElementById('ara');
 if (arama) arama.addEventListener('input', () => {
  const terim = arama.value.toLocaleLowerCase('tr');
@@ -209,6 +264,12 @@ class Arayuz(BaseHTTPRequestHandler):
 
     def do_GET(self):
         adres = urlsplit(self.path)
+        if adres.path == "/gemini":
+            yontem = parse_qs(adres.query).get("yontem", [None])[0]
+            try:
+                return self.gonder(200, gemini_sayfasi(self.root, yontem), "text/html")
+            except (OSError, ValueError, KeyError) as hata:
+                return self.gonder(422, {"hata": f"Deney özeti okunamadı: {hata}"})
         if adres.path == "/deney":
             try:
                 ozet = json_oku(self.root / "deney/hafta2/olcum.json")
