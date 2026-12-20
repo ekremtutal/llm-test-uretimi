@@ -114,6 +114,63 @@
         "modelVersion": "gemini-3.6-flash",
         "finishReason": "STOP"
       }
+    },
+    {
+      "ad": "ghl-adim2-06",
+      "saniye": 44.22,
+      "kullanim": {
+        "promptTokenCount": 10670,
+        "candidatesTokenCount": 344,
+        "totalTokenCount": 12583,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10670
+          }
+        ],
+        "thoughtsTokenCount": 1569,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-07",
+      "saniye": 19.644,
+      "kullanim": {
+        "promptTokenCount": 10674,
+        "candidatesTokenCount": 838,
+        "totalTokenCount": 12445,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10674
+          }
+        ],
+        "thoughtsTokenCount": 933,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-08",
+      "saniye": 41.003,
+      "kullanim": {
+        "promptTokenCount": 10679,
+        "candidatesTokenCount": 1025,
+        "totalTokenCount": 14586,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10679
+          }
+        ],
+        "thoughtsTokenCount": 2882,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
     }
   ]
 }
