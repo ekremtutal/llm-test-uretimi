@@ -1,0 +1,1 @@
+You are software testing expert. The attached file shows requirements of a system. Can you extract as much as possible test cases from the requirements, including normal cases and abnormal cases?
