@@ -33,7 +33,7 @@ Makaledeki yöntemleri (zero-shot, GHL, GHL-F) ve bizim GHL+ yöntemimizi Gemini
 
 1. https://aistudio.google.com adresine Google hesabınızla girin, **Get API key** sayfasından **Create API key** ile anahtar oluşturun. Faturalandırma açmanız gerekmez.
 2. Depo kökünde `.env.ornek` dosyasını `.env` adıyla kopyalayın ve `GEMINI_API_KEY=` satırının sonuna anahtarı yazın. `.env` Git'e eklenmez; anahtarı başka hiçbir dosyaya, sohbete veya commit'e yazmayın.
-3. Claude Code bulut oturumunda anahtar dosyada değil, ortamın **Ağ gizli anahtarları** ayarındadır: izin verilen site `generativelanguage.googleapis.com`, başlık adı `x-goog-api-key`, ön ek boş.
+3. Claude Code bulut oturumunda anahtar dosyada değil, ortamın **Ağ gizli anahtarları** ayarındadır: izin verilen site `generativelanguage.googleapis.com`, başlık adı `x-goog-api-key`, ön ek boş. Programı orada `GEMINI_API_KEY=proxy` ile çalıştırın; bu değer anahtar başlığını göndermez, proxy kendisi ekler.
 
 Ayrıntılı tasarım: `docs/superpowers/specs/2026-12-20-ghl-plus-tasarim.md`.
 
