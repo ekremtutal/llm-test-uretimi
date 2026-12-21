@@ -1,0 +1,79 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify that pressing Alt-Enter on a selected bookmark opens its properties dialog."
+    },
+    {
+      "aciklama": "Verify that the Bookmark This Group of Tabs feature creates a distinct tab group folder that opens all tabs on a single click."
+    },
+    {
+      "aciklama": "Verify that Smart Folders correctly filter bookmarks based on single or combined user-defined tags."
+    },
+    {
+      "aciklama": "Verify that an invalid or malformed search query syntax in a Smart Folder displays a graceful error message without crashing."
+    },
+    {
+      "aciklama": "Verify that tags and comments added in the Add Bookmark dialog are searchable from the sidebar."
+    },
+    {
+      "aciklama": "Verify that assigning a keyword to a bookmark folder triggers the open in tabs command when the keyword is entered."
+    },
+    {
+      "aciklama": "Verify system behavior and stability when executing a folder keyword for a folder containing an extremely large number of bookmarks."
+    },
+    {
+      "aciklama": "Verify that unread items in Live Bookmarks are visually differentiated from read items."
+    },
+    {
+      "aciklama": "Verify that clicking a Live Bookmark folder opens the underlying feed homepage URL."
+    },
+    {
+      "aciklama": "Verify that Smart Folders can aggregate and display unread Live Bookmark items across multiple feeds with custom sorting."
+    },
+    {
+      "aciklama": "Verify that combining external bookmark subtrees accurately merges linked folders into the main bookmarks structure."
+    },
+    {
+      "aciklama": "Verify system error handling when a linked external bookmark file is corrupted or missing."
+    },
+    {
+      "aciklama": "Verify that local bookmark changes synchronize correctly with a remote server while retaining folder hierarchy."
+    },
+    {
+      "aciklama": "Verify that remote bookmark synchronization handles network failure or timeout gracefully without data corruption."
+    },
+    {
+      "aciklama": "Verify that relative protocol paths such as profile:// resolve accurately across different execution environments."
+    },
+    {
+      "aciklama": "Verify that the default bookmark description is automatically populated from the webpage meta description tag."
+    },
+    {
+      "aciklama": "Verify that a global search and replace operation on bookmark domains works correctly in the Bookmarks Manager."
+    },
+    {
+      "aciklama": "Verify that selecting Bookmark Current Site Here from a folder context menu pre-fills current page metadata."
+    },
+    {
+      "aciklama": "Verify that Visual Bookmarks accurately capture and refresh screenshot previews according to user configurations."
+    },
+    {
+      "aciklama": "Verify that adding a duplicate bookmark URL triggers a warning prompt with options to merge tags or cancel."
+    },
+    {
+      "aciklama": "Verify that multiple keywords separated by spaces or commas can be assigned to a single bookmark."
+    },
+    {
+      "aciklama": "Verify that temporary bookmarks automatically expire and disappear after reaching specified time thresholds."
+    },
+    {
+      "aciklama": "Verify that POST request bookmarks store parameters accurately and execute POST form submissions."
+    },
+    {
+      "aciklama": "Verify that bookmark export operations exclude items flagged as private."
+    },
+    {
+      "aciklama": "Verify that automated background link checks flag 404 dead links and 301/302 redirects accurately."
+    }
+  ]
+}

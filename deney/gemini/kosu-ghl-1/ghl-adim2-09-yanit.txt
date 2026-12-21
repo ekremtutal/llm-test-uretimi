@@ -1,0 +1,109 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify that pressing Alt-Enter on a selected bookmark opens its properties window."
+    },
+    {
+      "aciklama": "Verify that 'Bookmark This Group of Tabs' creates a visually distinct tab group folder that opens all contained tabs in a single click."
+    },
+    {
+      "aciklama": "Verify that Smart Folders dynamically group bookmarks based on user-defined tag combinations such as News and Ottawa."
+    },
+    {
+      "aciklama": "Verify that Smart Folders can filter bookmarks based on visit history metrics like visited within the last week or visit duration."
+    },
+    {
+      "aciklama": "Verify that the Add Bookmark dialog allows users to enter tags and comments that are immediately searchable from the sidebar."
+    },
+    {
+      "aciklama": "Verify that editing bookmark tags and descriptions directly in the sidebar updates the opened website info without launching an extra dialog."
+    },
+    {
+      "aciklama": "Verify that assigning a keyword to a bookmark folder triggers the open in tabs command when entered into the address bar."
+    },
+    {
+      "aciklama": "Verify system behavior when triggering a folder keyword containing a very large number of bookmarks to prevent excessive tab opening."
+    },
+    {
+      "aciklama": "Verify that unread items in Live Bookmarks are visually differentiated from read items and updated via a Next Unread navigation button."
+    },
+    {
+      "aciklama": "Verify that clicking a Live Bookmark root folder navigates to the underlying feed homepage URL."
+    },
+    {
+      "aciklama": "Verify that an aggregated Smart Folder displays unread items from multiple Live Bookmarks sorted by user-selected criteria."
+    },
+    {
+      "aciklama": "Verify that bookmark subtrees stored in separate local files can be linked and rendered seamlessly within the main bookmarks file."
+    },
+    {
+      "aciklama": "Verify that remote bookmark synchronization via WebDAV or online servers accurately reflects additions, edits, and deletions across clients."
+    },
+    {
+      "aciklama": "Verify that relative path bookmarks using profile, cache, and portable drive protocols resolve correctly across different host devices."
+    },
+    {
+      "aciklama": "Verify that the default description for a new bookmark is automatically populated from the HTML page meta description tag."
+    },
+    {
+      "aciklama": "Verify that hovering over a bookmark displays its description as a tooltip text outside of the Bookmarks Manager."
+    },
+    {
+      "aciklama": "Verify that both left and right panes in the Bookmark Manager can expand folders simultaneously for smooth drag-and-drop operations."
+    },
+    {
+      "aciklama": "Verify that global search and replace in the Bookmark Manager can update domain URLs across all stored bookmarks."
+    },
+    {
+      "aciklama": "Verify that right-clicking a bookmark folder offers a 'Bookmark current site here' context menu option pre-filled with page details."
+    },
+    {
+      "aciklama": "Verify that visual bookmarks generate thumbnail screenshots of web pages and update them according to user-defined intervals."
+    },
+    {
+      "aciklama": "Verify that custom color coding can be applied to individual bookmarks or folders to distinguish categories visually."
+    },
+    {
+      "aciklama": "Verify that automatic grouping uses historical bookmarking patterns to suggest appropriate destination folders for newly added sites."
+    },
+    {
+      "aciklama": "Verify that bookmarks returned in filtered search results allow direct editing, moving, and renaming operations."
+    },
+    {
+      "aciklama": "Verify that a dedicated keyboard shortcut opens the Bookmarks Manager directly."
+    },
+    {
+      "aciklama": "Verify that dead links returning 404 errors and redirected links returning 301 or 302 statuses are flagged in maintenance smart folders."
+    },
+    {
+      "aciklama": "Verify that manually applying alphabetical sorting to a bookmark selection permanently saves the ordering to disk."
+    },
+    {
+      "aciklama": "Verify that assigning multiple comma- or space-separated keywords to a single bookmark allows retrieval using any of those keywords."
+    },
+    {
+      "aciklama": "Verify that temporary time-based bookmarks automatically expire and are removed after reaching a specified date or tag threshold."
+    },
+    {
+      "aciklama": "Verify that bookmarks configured for POST HTTP requests successfully send form payloads when activated."
+    },
+    {
+      "aciklama": "Verify that shortcut symlinks pointing to target bookmarks automatically reflect updates made to the original target bookmark."
+    },
+    {
+      "aciklama": "Verify that enabling the offline readable option on a bookmark folder saves all target pages for offline browsing."
+    },
+    {
+      "aciklama": "Verify that hiding item names on the Bookmarks Toolbar shows the site name as a tooltip when hovering over the favicon."
+    },
+    {
+      "aciklama": "Verify that adding a duplicate URL prompts a warning offering options to merge tags, copy, or cancel."
+    },
+    {
+      "aciklama": "Verify that bookmarks marked as private are excluded when exporting bookmarks to external HTML or XML files."
+    },
+    {
+      "aciklama": "Verify that an automated background backup feature creates accessible restoration points for user bookmarks."
+    }
+  ]
+}

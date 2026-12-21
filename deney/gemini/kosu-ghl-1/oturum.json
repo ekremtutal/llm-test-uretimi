@@ -171,6 +171,44 @@
         "modelVersion": "gemini-3.6-flash",
         "finishReason": "STOP"
       }
+    },
+    {
+      "ad": "ghl-adim2-09",
+      "saniye": 36.165,
+      "kullanim": {
+        "promptTokenCount": 10673,
+        "candidatesTokenCount": 1221,
+        "totalTokenCount": 12976,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10673
+          }
+        ],
+        "thoughtsTokenCount": 1082,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
+    },
+    {
+      "ad": "ghl-adim2-10",
+      "saniye": 34.872,
+      "kullanim": {
+        "promptTokenCount": 10670,
+        "candidatesTokenCount": 801,
+        "totalTokenCount": 12931,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10670
+          }
+        ],
+        "thoughtsTokenCount": 1460,
+        "serviceTier": "standard",
+        "modelVersion": "gemini-3.6-flash",
+        "finishReason": "STOP"
+      }
     }
   ]
 }
