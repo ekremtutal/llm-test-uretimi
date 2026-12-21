@@ -38,6 +38,16 @@ def anahtar_oku(kok: Path, ortam=os.environ) -> str:
     return anahtar
 
 
+def _kota_bilgisi(govde: dict) -> str:
+    """Kota hatasındaki ihlalleri 'kotaId model sınır N' biçiminde döndürür (yoksa boş)."""
+    parcalar = []
+    for ayrinti in (govde.get("error") or {}).get("details") or []:
+        for ihlal in ayrinti.get("violations") or []:
+            model = (ihlal.get("quotaDimensions") or {}).get("model", "")
+            parcalar.append(f"{ihlal.get('quotaId', '')} {model} sınır {ihlal.get('quotaValue', '?')}")
+    return "; ".join(parcalar)
+
+
 def _bekleme_suresi(deneme: int, govde: dict) -> int:
     """Sunucu RetryInfo ile süre bildirdiyse ona bir saniye ekler, yoksa 2, 4, 8, 16 sn."""
     for ayrinti in (govde.get("error") or {}).get("details") or []:
@@ -91,8 +101,8 @@ class Istemci:
             if deneme < DENEME_SAYISI - 1:
                 sure = _bekleme_suresi(deneme, yanit)
                 if sure > EN_UZUN_BEKLEME:
-                    raise RuntimeError(f"Gemini kotası doldu, sunucu {sure} sn sonra yeniden denemeyi istiyor "
-                                       f"({son_hata}).")
+                    raise RuntimeError(f"Gemini kotası doldu [{_kota_bilgisi(yanit)}], sunucu {sure} sn sonra "
+                                       f"yeniden denemeyi istiyor ({son_hata}).")
                 self._bekle(sure)
         raise RuntimeError(f"Gemini çağrısı başarısız ({son_hata}).")
 

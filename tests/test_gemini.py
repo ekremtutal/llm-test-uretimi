@@ -87,6 +87,9 @@ class UretimTesti(unittest.TestCase):
         # (2026-12-20 gerçek yanıt: "29606s"). Saatlerce sessizce beklemek yerine durulur.
         beklemeler = []
         kota = {"error": {"message": "Generate content requests per day limit exceeded", "details": [
+            {"@type": "type.googleapis.com/google.rpc.QuotaFailure", "violations": [
+                {"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                 "quotaDimensions": {"model": "gemini-3.6-flash"}, "quotaValue": "20"}]},
             {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "29606s"}]}}
         gonder = Kaydedici((429, kota))
         with self.assertRaises(RuntimeError) as hata:
@@ -95,6 +98,9 @@ class UretimTesti(unittest.TestCase):
         self.assertEqual(len(gonder.istekler), 1)
         self.assertIn("per day", str(hata.exception))
         self.assertIn("29607 sn", str(hata.exception))
+        # Mesaj 300 karakterde kesilse de hangi kotanın hangi modelde dolduğu görünmeli.
+        self.assertIn("GenerateRequestsPerDayPerProjectPerModel-FreeTier gemini-3.6-flash sınır 20",
+                      str(hata.exception))
 
     def test_zaman_asimi_sonra_basari(self):
         gonder = Kaydedici(TimeoutError("zaman aşımı"), metin_yaniti("tamam"))
