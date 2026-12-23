@@ -1,0 +1,17 @@
+{
+  "_aciklama": "Kapak, beyan ve önsöz bilgileri. Boş bırakılan alanlar (danışman, teslim tarihi) ekip tarafından doldurulacak.",
+  "baslik": "Gereksinimlerden Yüksek Seviyeli Test Senaryosu Üretiminde Elemeli Bir Yöntem: GHL+",
+  "universite": "Fırat Üniversitesi",
+  "bolum": "Yazılım Mühendisliği Bölümü",
+  "ders": "Dijital Dönüşüm Temelleri Dersi Proje Raporu",
+  "yazarlar": ["Eren YIĞMATEPE", "Ekrem TUTAL"],
+  "danisman": "........................................",
+  "teslim_tarihi": "...../...../2026",
+  "ay_yil": "ARALIK - 2026",
+  "sehir_yil": "Elazığ, 2026",
+  "anahtar_kelimeler": ["Büyük dil modelleri", "Test senaryosu üretimi", "Gereksinim tabanlı test", "Anlamsal tekilleştirme", "Halüsinasyon", "Yazılım testi"],
+  "onsoz": [
+    "Yazılım testinin tasarım aşaması, dijital dönüşümün hızlandığı bugün hâlâ büyük ölçüde insan emeğine dayanmaktadır. Bu projede, gereksinim belgelerinden yüksek seviyeli test senaryolarını büyük dil modelleriyle üreten bir yöntemi yeniden uyguladık ve yöntemin ürettiği gereksiz ve dayanaksız senaryoları ayıklayan bir eleme adımı önerdik. Çalışmanın en zorlayıcı yanı, ücretsiz kaynaklarla binlerce model çağrısı gerektiren bir deneyi tamamlamak ve sonuçları dürüstçe ölçmek oldu.",
+    "Projenin konusunu ve temel aldığımız makaleyi bize öneren ve çalışma boyunca yol gösteren ders sorumlumuza teşekkür ederiz."
+  ]
+}

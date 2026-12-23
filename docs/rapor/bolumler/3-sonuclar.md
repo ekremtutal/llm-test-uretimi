@@ -1,0 +1,3 @@
+# Uygulama Sonuçları
+
+Deney sürüyor.

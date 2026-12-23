@@ -1,0 +1,248 @@
+{
+ "tablolar": {
+  "karsilastirma": {
+   "baslik": "Gereksinimlerden test üretimi üzerine incelenen çalışmaların karşılaştırılması",
+   "sutunlar": [
+    "Çalışma",
+    "Girdi",
+    "Yöntem",
+    "RAG",
+    "Değerlendirme"
+   ],
+   "genislik": [
+    2.2,
+    2.6,
+    3.6,
+    1,
+    2.8
+   ],
+   "satirlar": [
+    [
+     "Utting vd. [@utting2012]",
+     "Biçimsel davranış modeli",
+     "Modelden test türetme (taksonomi)",
+     "Yok",
+     "Yaklaşımların sınıflandırılması"
+    ],
+    [
+     "Wang vd. (UMTG) [@wang2022umtg]",
+     "Yapılandırılmış use case belirtimi",
+     "NLP + anlamsal rol etiketleme, kısıt çözümü",
+     "Yok",
+     "İki endüstriyel vaka çalışması"
+    ],
+    [
+     "Schäfer vd. (TestPilot) [@schafer2024]",
+     "Kod, imza ve belgeler",
+     "LLM ile birim testi, hata geri bildirimi",
+     "Yok",
+     "Kod kapsamı"
+    ],
+    [
+     "Lemieux vd. (CodaMosa) [@lemieux2023]",
+     "Kaynak kod",
+     "Arama tabanlı üretim + LLM",
+     "Yok",
+     "Kod kapsamı"
+    ],
+    [
+     "Arora vd. (RAGTAG) [@arora2024]",
+     "Doğal dil gereksinimleri",
+     "LLM + erişimle zenginleştirme",
+     "Var",
+     "Uzman değerlendirmesi, iki endüstriyel proje"
+    ],
+    [
+     "Hasan vd. [@hasan2025]",
+     "Use case belgeleri",
+     "Birden çok LLM'in karşılaştırılması",
+     "Yok",
+     "Yayımlanan veri kümesi"
+    ],
+    [
+     "Bhatia vd. [@bhatia2024]",
+     "Gereksinim belirtimi (SRS)",
+     "ChatGPT ile istem zincirleme",
+     "Yok",
+     "Geliştirici değerlendirmesi, beş proje"
+    ],
+    [
+     "Masuda vd. (GHL, GHL-F) [@masuda2026]",
+     "Doğal dil gereksinimleri + test stratejisi",
+     "İki adımlı istem: teknik çıkarımı, teknik başına üretim",
+     "Yok",
+     "Embedding kosinüs benzerliği, eşik 0,7"
+    ],
+    [
+     "Bu çalışma (GHL+)",
+     "Doğal dil gereksinimleri",
+     "GHL-F + anlamsal tekilleştirme + dayanak kontrolü",
+     "Yok",
+     "Aynı ölçüm + eşik eğrisi + ablasyon + 3 koşu"
+    ]
+   ]
+  },
+  "veri": {
+   "baslik": "Deneyde kullanılan Mozilla Bookmarks verisi",
+   "sutunlar": [
+    "Öğe",
+    "Kaynak",
+    "Bu çalışma",
+    "Makale [@masuda2026]"
+   ],
+   "genislik": [
+    2,
+    4.5,
+    2,
+    2
+   ],
+   "satirlar": [
+    [
+     "Gereksinim belgesi",
+     "Mozilla wiki, \"Bookmarks Use Cases\" [@mozilla]",
+     "8.146 kelime",
+     "4.078 kelime"
+    ],
+    [
+     "Truth senaryolar",
+     "Mozilla arşivi, \"Test Case Matrix for Bookmarks\" [@mozilla]",
+     "21 senaryo",
+     "22 senaryo"
+    ],
+    [
+     "Dışlanan satırlar",
+     "Açıklaması boş veya \"not implemented\"",
+     "9 satır",
+     "Belirtilmemiş"
+    ],
+    [
+     "İndirme tarihi",
+     "—",
+     "20.12.2026",
+     "Belirtilmemiş"
+    ]
+   ]
+  },
+  "simgeler": {
+   "satirlar": [
+    [
+     "A",
+     "Truth (insan yazımı) senaryo sayısı"
+    ],
+    [
+     "B",
+     "Üretilen senaryo sayısı"
+    ],
+    [
+     "C",
+     "En az bir üretilen senaryoyla eşleşen truth senaryo sayısı"
+    ],
+    [
+     "D",
+     "En az bir truth senaryoyla eşleşen üretilen senaryo sayısı"
+    ],
+    [
+     "τ",
+     "Anlamsal tekilleştirmede tekrar eşiği (0,90)"
+    ],
+    [
+     "θ",
+     "Eşleşme eşiği (kosinüs benzerliği, ana değer 0,7)"
+    ],
+    [
+     "API",
+     "Uygulama programlama arayüzü (Application Programming Interface)"
+    ],
+    [
+     "F1",
+     "Precision ve recall değerlerinin harmonik ortalaması"
+    ],
+    [
+     "GHL",
+     "Generating High-Level test cases: iki adımlı istem tabanlı test üretimi"
+    ],
+    [
+     "GHL-F",
+     "GHL with Functions: fonksiyon kombinasyonlarını da kullanan GHL"
+    ],
+    [
+     "GHL+",
+     "Bu çalışmada önerilen, eleme adımı eklenmiş GHL-F"
+    ],
+    [
+     "JSON",
+     "JavaScript Object Notation: yapılandırılmış veri biçimi"
+    ],
+    [
+     "LLM",
+     "Büyük dil modeli (Large Language Model)"
+    ],
+    [
+     "NLP",
+     "Doğal dil işleme (Natural Language Processing)"
+    ],
+    [
+     "ONNX",
+     "Open Neural Network Exchange: sinir ağı modelleri için dosya biçimi"
+    ],
+    [
+     "RAG",
+     "Erişimle zenginleştirilmiş üretim (Retrieval-Augmented Generation)"
+    ],
+    [
+     "SBERT",
+     "Sentence-BERT: cümle embedding modeli ailesi"
+    ],
+    [
+     "UMTG",
+     "Use Case Modeling for System Tests Generation"
+    ]
+   ]
+  }
+ },
+ "sekiller": {
+  "mimari": {
+   "baslik": "Geliştirilen sistemin bileşenleri ve veri akışı",
+   "dosya": "sekiller/mimari.png",
+   "genislik_cm": 15.5
+  },
+  "akis": {
+   "baslik": "GHL+ yönteminin adımları",
+   "dosya": "sekiller/akis.png",
+   "genislik_cm": 11
+  },
+  "istemler": {
+   "baslik": "Deneyde kullanılan istem metinleri (`prompts/makale/`); (a)–(d) makaledeki metinlerdir [@masuda2026]",
+   "kutu": [
+    "**(a) Zero-shot**",
+    "You are software testing expert. The attached file shows requirements of a system. Can you extract as much as possible test cases from the requirements, including normal cases and abnormal cases?",
+    "",
+    "**(b) GHL, 1. adım: teknik çıkarımı**",
+    "The attached file shows requirements of the system. Can you extract as much as possible candidate test design techniques in ISO/IEC/IEEE 29119-4:2021 for the requirements? If you can't extract the test design techniques, extract as much as possible popular test design techniques in the ISO/IEC/IEEE 29119-4:2021 in general.",
+    "",
+    "**(c) GHL, 2. adım: teknik başına üretim** ({{TEKNIK}} yerine her teknik yazılır)",
+    "The attached file shows requirements of the system. Extract test cases as much as possible, according with the {{TEKNIK}} technique including normal cases and abnormal cases.",
+    "",
+    "**(d) GHL-F: fonksiyon kombinasyonları**",
+    "The attached file shows requirements of the system. Extract as much as possible functions for each section and create combinations of the functions as test cases.",
+    "",
+    "**(e) GHL+ dayanak kontrolü (bu çalışmada eklendi)**",
+    "You are a software testing expert reviewing generated high-level test cases. The attached file shows the requirements of the system, and below is a numbered list of test cases generated from them. For each test case decide whether it is grounded in the requirements: answer true if the behaviour it verifies is described in, or directly follows from, the requirements; answer false if it relies on features, limits, messages or behaviour that the requirements do not support. Give a short reason for every decision. Answer only with JSON that matches the given schema, with one entry per test case number.",
+    "",
+    "**Her istemin sonuna eklenen JSON talimatı**",
+    "Answer only with JSON that matches the given schema. Each item of \"testler\" is one high-level test case: put a single English sentence describing what is verified in its \"aciklama\" field.",
+    "",
+    "**Her istemin sonu:** Attached file (requirements): <gereksinim belgesinin tam metni>"
+   ]
+  }
+ },
+ "denklemler": {
+  "metrikler": {
+   "satirlar": [
+    "*Precision* = D / B",
+    "*Recall* = C / A",
+    "*F1* = 2 · Precision · Recall / (Precision + Recall)"
+   ]
+  }
+ }
+}
