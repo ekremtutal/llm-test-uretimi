@@ -480,6 +480,16 @@
     "",
     "**Her istemin sonu:** Attached file (requirements): <gereksinim belgesinin tam metni>"
    ]
+  },
+  "arayuz_ozet": {
+   "baslik": "Web arayüzündeki GHL+ deneyi sayfası: üç koşunun ortalama sonuçları ve yöntem seçimi",
+   "dosya": "sekiller/arayuz-ozet.png",
+   "genislik_cm": 14
+  },
+  "arayuz_eleme": {
+   "baslik": "GHL+ seçildiğinde 1. koşuda elenen testlerin listesi; her testin yanında eleme nedeni gösterilir",
+   "dosya": "sekiller/arayuz-eleme.png",
+   "genislik_cm": 14
   }
  },
  "denklemler": {

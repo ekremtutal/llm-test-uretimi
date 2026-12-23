@@ -337,7 +337,7 @@ def main():
         rows = [r.split("|")[1:-1] for r in ec.read_text(encoding="utf-8").splitlines() if r.startswith("| 0") or r.startswith("| –")]
         tablolar["esik_civari"] = {"baslik": f"Eşik civarındaki (0,65–0,75) eşleşmelerden örnekler (GHL+, {n1}. koşu) ve ekibin el kontrolü",
                                    "sutunlar": ["Benzerlik", "Üretilen senaryo", "En yakın truth senaryo", "Aynı test mi? (ekip)"],
-                                   "genislik": [1.1, 4.2, 4.2, 1.5],
+                                   "genislik": [1.5, 4.0, 4.0, 1.5],
                                    "satirlar": [[c.strip().replace(".", ",") if i == 0 else c.strip() for i, c in enumerate(r)] for r in rows]}
 
     # ---- Grafikler ----

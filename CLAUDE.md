@@ -33,5 +33,5 @@ Ekip: Eren Yığmatepe, Ekrem Tutal (ve varsa diğerleri: DOLDURULACAK)
 6. Kaynaklar
 
 ## Durum
-- Bitenler: (DOLDURULACAK, repo incelendikten sonra)
-- Kalanlar: (DOLDURULACAK)
+- Bitenler: GHL, GHL-F ve GHL+ (tekilleştirme + dayanak kontrolü) kodu ve testleri; Mozilla Bookmarks verisi; Claude Haiku + yerel Sentence-BERT ile 3 koşuluk deney (`deney/claude/`); web arayüzünde deney sayfası; Fırat şablonuna göre rapor (`docs/rapor/rapor.docx`, sayılar `tools/rapor/sonuclar.py` ile deney kayıtlarından üretilir).
+- Kalanlar: eşik civarı el kontrolü tablosunun ekipçe doldurulması (`deney/claude/esik_civari.md`); kapaktaki danışman adı ve teslim tarihi; bölüm adının (Yazılım Mühendisliği varsayıldı) teyidi; önsözün ekipçe yazılması; raporun ekipçe okunup kendi anlatımlarıyla düzenlenmesi; debsis'e yükleme ve hocaya gönderim (ekip onayıyla).
