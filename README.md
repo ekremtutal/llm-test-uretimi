@@ -35,6 +35,16 @@ Makaledeki yöntemleri (zero-shot, GHL, GHL-F) ve bizim GHL+ yöntemimizi Gemini
 2. Depo kökünde `.env.ornek` dosyasını `.env` adıyla kopyalayın ve `GEMINI_API_KEY=` satırının sonuna anahtarı yazın. `.env` Git'e eklenmez; anahtarı başka hiçbir dosyaya, sohbete veya commit'e yazmayın.
 3. Claude Code bulut oturumunda anahtar dosyada değil, ortamın **Ağ gizli anahtarları** ayarındadır: izin verilen site `generativelanguage.googleapis.com`, başlık adı `x-goog-api-key`, ön ek boş. Programı orada `GEMINI_API_KEY=proxy` ile çalıştırın; bu değer anahtar başlığını göndermez, proxy kendisi ekler.
 
+### Claude ile üretim (ana deney)
+
+Gemini'nin ücretsiz katmanı model başına günde 20 istekle sınırlı olduğu için deneyin tamamı bu katmanda bitmiyor. Bu yüzden ana deneyde test senaryolarını Claude Haiku üretir. Embedding, yani benzerlik ölçümü, yine ücretsiz Gemini embedding modeliyle yapılır, çünkü Claude'un embedding modeli yok. Claude'a API anahtarı gerekmez: program, giriş yapılmış Claude Code komut satırını (`claude -p`) çağırır ve abonelik kullanım hakkını kullanır. Komut satırında sıcaklık (temperature) ayarlanamadığı için koşular birbirinden biraz farklı çıkabilir. Bu fark 3 koşunun ortalama ± sapmasıyla raporlanır.
+
+```bash
+GEMINI_API_KEY=proxy python3 tools/deney.py --uretici claude --kosu 3
+```
+
+Çıktılar `deney/claude/` klasörüne yazılır. `deney/gemini/` klasöründe, Gemini ile başlanıp kotaya takılan yarım denemenin ham kayıtları durur.
+
 Ayrıntılı tasarım: `docs/superpowers/specs/2026-12-20-ghl-plus-tasarim.md`.
 
 ## Kayıtlı örnekleri model indirmeden açma

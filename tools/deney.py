@@ -18,6 +18,7 @@ import sys
 KOK = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(KOK / "src"))
 from eleme import TEKRAR_ESIGI, anlamsal_tekillestir, ghl_plus
+from claude_istemci import ClaudeIstemci
 from gemini import EMBEDDING_MODELI, URETIM_MODELI, Istemci, anahtar_oku
 from olcum import benzerlik_matrisi, matristen_degerlendir
 from yontemler import Kayit, calistir
@@ -118,7 +119,8 @@ def deney_calistir(cikti: Path, kosu: int, istemci, veri: Path) -> dict:
             if yontem == "ghl_plus" and n == 1:
                 ornekler = _esik_civari([testler[i]["aciklama"] for i in korunan], [matris[i] for i in korunan], truth)
 
-    ozet = _ozetle(kosular, hatalar, tekrar_duyarlilik, len(truth))
+    ozet = _ozetle(kosular, hatalar, tekrar_duyarlilik, len(truth),
+                   getattr(istemci, "model_adi", URETIM_MODELI))
     _json_yaz(cikti / "ozet.json", ozet)
     _egri_yaz(cikti / "esik_egrisi.csv", kosular)
     (cikti / "ozet.md").write_text(_tablo(ozet), encoding="utf-8", newline="\n")
@@ -148,7 +150,7 @@ def _esik_civari_md(ornekler) -> str:
     return "\n".join(satirlar) + "\n"
 
 
-def _ozetle(kosular, hatalar, tekrar_duyarlilik, truth_sayisi) -> dict:
+def _ozetle(kosular, hatalar, tekrar_duyarlilik, truth_sayisi, uretim_modeli) -> dict:
     yontemler = {}
     for yontem, satirlar in kosular.items():
         if not satirlar:
@@ -161,7 +163,7 @@ def _ozetle(kosular, hatalar, tekrar_duyarlilik, truth_sayisi) -> dict:
                              "bos_cikti_var": any(s["bos_cikti"] for s in satirlar),
                              "surumler": sorted({v for s in satirlar for v in s["surumler"]}),
                              "kosular": [{k: v for k, v in s.items() if k != "egri"} for s in satirlar]}
-    return {"tarih": datetime.now(timezone.utc).date().isoformat(), "uretim_modeli": URETIM_MODELI,
+    return {"tarih": datetime.now(timezone.utc).date().isoformat(), "uretim_modeli": uretim_modeli,
             "embedding_modeli": EMBEDDING_MODELI, "esik": ANA_ESIK, "tekrar_esigi": TEKRAR_ESIGI,
             "truth_sayisi": truth_sayisi, "yontemler": yontemler, "hatalar": hatalar,
             "tekrar_esigi_duyarliligi": tekrar_duyarlilik,
@@ -204,11 +206,16 @@ def _tablo(ozet) -> str:
 def main():
     cli = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     cli.add_argument("--kosu", type=int, default=3)
-    cli.add_argument("--cikti", type=Path, default=KOK / "deney/gemini")
+    cli.add_argument("--uretici", choices=("gemini", "claude"), default="gemini",
+                     help="test üreten model; claude seçilirse embedding yine Gemini ile yapılır")
+    cli.add_argument("--cikti", type=Path, help="varsayılan: deney/<uretici>")
     cli.add_argument("--veri", type=Path, default=KOK / "data/mozilla/bookmarks")
     secim = cli.parse_args()
     try:
         istemci = Istemci(anahtar_oku(KOK))
+        if secim.uretici == "claude":
+            istemci = ClaudeIstemci(istemci)
+        secim.cikti = secim.cikti or KOK / "deney" / secim.uretici
         ozet = deney_calistir(secim.cikti, secim.kosu, istemci, secim.veri)
     except (ValueError, RuntimeError) as hata:
         print(f"Hata: {hata}\nYanıtlar kaydedildi; kota açılınca aynı komutu yeniden çalıştırın.", file=sys.stderr)

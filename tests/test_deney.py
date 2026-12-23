@@ -72,6 +72,13 @@ class DeneyTesti(unittest.TestCase):
             satirlar = list(csv.DictReader(f))
         self.assertEqual(len(satirlar), len(YONTEMLER) * 5)
 
+    def test_ozet_istemcinin_model_adini_yazar(self):
+        istemci = SahteGemini()
+        istemci.model_adi = "claude-haiku"
+        ozet = deney_calistir(self.cikti, 1, istemci, self.veri)
+        self.assertEqual(ozet["uretim_modeli"], "claude-haiku")
+        self.assertIn("claude-haiku", (self.cikti / "ozet.md").read_text(encoding="utf-8"))
+
     def test_ikinci_calistirma_onbellekten(self):
         deney_calistir(self.cikti, 2, SahteGemini(), self.veri)
         ikinci = SahteGemini()
