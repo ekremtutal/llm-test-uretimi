@@ -21,3 +21,22 @@ Bu ödevinizi başka hiçbir yerde kullanmamanız gerekmektedir.
 - Yazarlar: S. Masuda, S. Kouzawa, K. Sezai, H. Suhara, Y. Hiruta, K. Kudou
 - Yayın: ACDSA 2026 (International Conference on Artificial Intelligence, Computer, Data Sciences and Applications), 5-7 Şubat 2026, Boracay, Filipinler
 - Dosya: docs/makale.pdf
+
+## Rapor biçimi ve uzunluğu (hocanın tahtaya yazdıkları)
+
+Fotoğraf: `docs/hoca-rapor-kurallari.png`. Okunuşu:
+
+| Bölüm | En az / en çok |
+| --- | --- |
+| Özet | en fazla 1 sayfa |
+| 1. Giriş | en az 10 sayfa |
+| 2. Önerilen Yöntem | en az 5 sayfa |
+| 3. Uygulama Sonuçları | en az 20 sayfa |
+| 4. Sonuçlar | 1–2 sayfa |
+| Kaynaklar | 20'den fazla kaynak |
+| **Toplam** | **40 sayfadan fazla** |
+
+- Yazı tipi: Times New Roman, 11 punto.
+- Tek sütun, iki yana yaslı.
+- "Bitirme Tezi K." notu: biçim için bitirme tezi kılavuzuna (kurallarına) uyulacağı anlaşılıyor; kılavuz ekipten istenecek.
+- Hoca tavsiyesi: rapor tamamen yapay zekâya yazdırılmamalı.
