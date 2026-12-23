@@ -198,6 +198,83 @@
      "Use Case Modeling for System Tests Generation"
     ]
    ]
+  },
+  "teknikler": {
+   "baslik": "Gereksinim belgesinden uygulanabilen bazı test tasarım teknikleri [@iso29119_4; @ammann2016]",
+   "sutunlar": [
+    "Teknik",
+    "Grup",
+    "Odaklandığı nokta",
+    "Örnek (yer imleri)"
+   ],
+   "genislik": [
+    2.3,
+    1.6,
+    3.6,
+    3.6
+   ],
+   "satirlar": [
+    [
+     "Eşdeğerlik sınıflarına ayırma",
+     "Belirtim tabanlı",
+     "Girdileri aynı davranışı beklenen sınıflara böler, her sınıftan bir değer seçer",
+     "Geçerli ve geçersiz adres biçimleriyle yer imi ekleme"
+    ],
+    [
+     "Sınır değer analizi",
+     "Belirtim tabanlı",
+     "Sınıfların sınırlarındaki değerleri sınar",
+     "Boş ad, çok uzun ad"
+    ],
+    [
+     "Karar tablosu testi",
+     "Belirtim tabanlı",
+     "Koşul birleşimlerinin hangi eylemi doğuracağını sınar",
+     "Klasör var/yok ve ad çakışması var/yok durumlarında taşıma"
+    ],
+    [
+     "Neden-sonuç grafiği",
+     "Belirtim tabanlı",
+     "Nedenler ile sonuçlar arasındaki mantıksal ilişkileri modelleyip test türetir",
+     "Senkronizasyon açık ve çevrimdışı iken silme"
+    ],
+    [
+     "Durum geçişi testi",
+     "Belirtim tabanlı",
+     "Sistemin durumları ve durumlar arası geçişleri sınar",
+     "Yer imi düzenleme penceresinin açılıp kaydedilmesi veya iptali"
+    ],
+    [
+     "Senaryo (kullanım durumu) testi",
+     "Belirtim tabanlı",
+     "Kullanıcının uçtan uca işlem akışlarını sınar",
+     "Sayfayı yer imlerine ekleyip klasöre taşıma ve açma"
+    ],
+    [
+     "Kombinasyonel test",
+     "Belirtim tabanlı",
+     "Parametre değerlerinin birleşimlerini (ör. ikili) sınar",
+     "Tarayıcı, işletim sistemi ve içe aktarma biçimi birleşimleri"
+    ],
+    [
+     "Sözdizimi testi",
+     "Belirtim tabanlı",
+     "Girdinin biçim kurallarına uyan ve uymayan örneklerini sınar",
+     "Anahtar sözcük (keyword) alanının biçimi"
+    ],
+    [
+     "Hata tahmini",
+     "Deneyim tabanlı",
+     "Geçmiş deneyime göre olası hataları hedefler",
+     "Aynı anda iki pencerede düzenleme"
+    ],
+    [
+     "Keşif testi",
+     "Deneyim tabanlı",
+     "Tasarım ile yürütmeyi eş zamanlı yapar",
+     "Yer imi menüsünde serbest gezinme"
+    ]
+   ]
   }
  },
  "sekiller": {

@@ -50,13 +50,23 @@ class VektorDeposu:
         return [self.veri[m] for m in metinler]
 
 
+CLAUDE_TOKEN_ALANLARI = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
+
+
+def _token(kullanim: dict) -> int:
+    """Bir çağrının toplam token sayısı: Gemini totalTokenCount verir, Claude parçaları ayrı verir."""
+    if "totalTokenCount" in kullanim:
+        return int(kullanim["totalTokenCount"] or 0)
+    return sum(int(kullanim.get(alan) or 0) for alan in CLAUDE_TOKEN_ALANLARI)
+
+
 def _cagri_ozeti(klasor: Path, dahil) -> dict:
     """Koşu klasöründeki çağrılardan seçilenlerin süre, sayı ve token toplamı."""
     oturum_yolu = klasor / "oturum.json"
     cagrilar = json.loads(oturum_yolu.read_text(encoding="utf-8"))["cagrilar"] if oturum_yolu.is_file() else []
     secilen = [c for c in cagrilar if dahil(c["ad"])]
     return {"saniye": round(sum(c["saniye"] for c in secilen), 3), "cagri": len(secilen),
-            "token": sum(int((c.get("kullanim") or {}).get("totalTokenCount") or 0) for c in secilen),
+            "token": sum(_token(c.get("kullanim") or {}) for c in secilen),
             "surumler": sorted({(c.get("kullanim") or {}).get("modelVersion") for c in secilen} - {None})}
 
 
@@ -186,7 +196,7 @@ def _egri_yaz(yol: Path, kosular):
 def _tablo(ozet) -> str:
     adlar = {"zero_shot": "zero-shot", "ghl": "GHL", "ghl_f": "GHL-F", "ghl_plus_tekil": "GHL+ (yalnız tekilleştirme)",
              "ghl_plus_dayanak": "GHL+ (yalnız dayanak)", "ghl_plus": "GHL+"}
-    satirlar = [f"# Gemini deneyi özeti ({ozet['tarih']})", "",
+    satirlar = [f"# Deney özeti ({ozet['tarih']})", "",
                 f"Üretim modeli: {ozet['uretim_modeli']} · Embedding: {ozet['embedding_modeli']} · "
                 f"Eşik: {ozet['esik']} · Truth (A): {ozet['truth_sayisi']} · Değerler koşu ortalaması ± standart sapma.", "",
                 "| Yöntem | Koşu | (B) üretilen | (C) eşleşen truth | (D) eşleşen üretilen | (B)÷(A) | Precision (D)÷(B) "

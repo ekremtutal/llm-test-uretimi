@@ -109,5 +109,19 @@ class DeneyTesti(unittest.TestCase):
         self.assertIn("ghl_plus", ozet["yontemler"])
 
 
+class CagriOzetiTesti(unittest.TestCase):
+    def test_claude_kullanim_bilgisinden_token_sayar(self):
+        from deney import _cagri_ozeti
+        kullanim = {"input_tokens": 2, "cache_creation_input_tokens": 100, "cache_read_input_tokens": 30,
+                    "output_tokens": 50, "modelVersion": "claude-haiku-5-5"}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "oturum.json").write_text(json.dumps({"cagrilar": [
+                {"ad": "a", "saniye": 1.5, "kullanim": kullanim},
+                {"ad": "b", "saniye": 2.0, "kullanim": {"totalTokenCount": 7, "modelVersion": "gemini"}}]}), encoding="utf-8")
+            ozet = _cagri_ozeti(Path(d), lambda ad: True)
+        self.assertEqual(ozet["token"], 182 + 7)
+        self.assertEqual(ozet["cagri"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
