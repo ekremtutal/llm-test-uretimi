@@ -40,3 +40,28 @@ Fotoğraf: `docs/hoca-rapor-kurallari.png`. Okunuşu:
 - Tek sütun, iki yana yaslı.
 - "Bitirme Tezi K." notu: biçim için bitirme tezi kılavuzuna (kurallarına) uyulacağı anlaşılıyor; kılavuz ekipten istenecek.
 - Hoca tavsiyesi: rapor tamamen yapay zekâya yazdırılmamalı.
+
+## Fırat Üniversitesi Yazılım Mühendisliği bitirme projesi şablonu
+
+Kaynak: https://yazmf.firat.edu.tr (Bitirme Projesi Yazım Şablonu.docx), kopyası: `docs/rapor/firat-ym-bitirme-sablonu.docx`. Şablondan okunanlar:
+
+- **Sayfa:** A4. Kenar boşlukları: üst 3 cm, alt 2,5 cm, sol 3,25 cm, sağ 2,5 cm.
+- **Sayfa numarası:** Ön sayfalarda Roma rakamı (i, ii, …), Giriş'ten itibaren 1, 2, 3 …
+- **Sıra:**
+  1. Dış kapak (T.C. / Fırat Üniversitesi / Yazılım Mühendisliği Bölümü, başlık, ad, ay-yıl)
+  2. İç kapak (başlık, yazar, danışman, teslim tarihi)
+  3. Beyan
+  4. Önsöz
+  5. İçindekiler
+  6. Özet ve 3–6 anahtar kelime
+  7. Şekiller listesi, Tablolar listesi, (Ekler listesi)
+  8. Simgeler ve Kısaltmalar
+  9. Bölümler
+  10. Kaynaklar
+  11. Ekler
+- **Özet:** 10 punto, 1,25 satır aralığı, ilk satır 1 cm girinti. İçerik sırası: önem ve amaç, hipotez, örneklem, yöntem, bulgular, üretilen bilgi.
+- **Giriş:** Proje "gerçekçi kısıtlar" sorusunu cevaplamalı: "Projenizde tasarım sürecinde sürdürülebilirlik, etik, güvenlik, yasal düzenlemeler veya çevresel etkiler gibi gerçekçi kısıtları nasıl dikkate aldınız?" Şablon Giriş'te şekil, tablo ve alt başlık önermiyor.
+- **Başlıklar:** Başlık 1, 2, 3 ve AltBaşlık-4. Her başlığın hemen altında metin olmalı.
+- **Şekil ve tablo:** Otomatik numaralı (Şekil 2.1, Tablo 5.1). Metinde mutlaka atıf yapılır. Başlık yazısı 10 punto, tek aralık.
+- **Kaynaklar:** Numara sistemi [1] veya Soyadı-Yıl. Biçim örneği: `[1] Soyad, A., Soyad, B. (Yıl). Başlık, Dergi, cilt X(Y), ss. a-b`.
+- **Hoca ile çakışmalar:** Hoca 11 punto Times New Roman, tek sütun, iki yana yaslı istedi; şablonun Normal stili 12 punto. Hocanın kuralı uygulanır. Bölüm adları hocanın 6 başlığıyla aynı tutulur.
