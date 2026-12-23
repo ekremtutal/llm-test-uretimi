@@ -6,8 +6,9 @@
 """
 import json
 
+import olcum
 from olcum import kosinus
-from yontemler import istem_oku, json_cagri
+from yontemler import istem_oku, json_cagri, paralel
 
 TEKRAR_ESIGI = 0.90
 GRUP = 20
@@ -19,7 +20,24 @@ KARAR_SEMASI = {"type": "object", "properties": {"kararlar": {"type": "array", "
 
 
 def anlamsal_tekillestir(testler: list[dict], vektorler: list, esik: float = TEKRAR_ESIGI):
-    """(korunan indeksler, [{"elenen", "benzer", "skor"}]) döndürür."""
+    """(korunan indeksler, [{"elenen", "benzer", "skor"}]) döndürür.
+
+    Sırayla gidilir: bir test, daha önce korunanlardan birine esik ve üzeri benziyorsa elenir.
+    Eşit skorda (saf Python max() gibi) en son korunan seçilir."""
+    if olcum._np is not None and len(vektorler) > 1:
+        np = olcum._np
+        m = olcum.birim_matris(vektorler)
+        tum = m @ m.T  # 4.000 test için ~128 MB; tek çarpımla bütün çiftler
+        korunan, elenen = [0], []
+        for i in range(1, len(m)):
+            skorlar = tum[i, korunan]
+            en_yuksek = skorlar.max()
+            if en_yuksek >= esik:
+                j = korunan[int(np.flatnonzero(skorlar == en_yuksek)[-1])]
+                elenen.append({"elenen": i, "benzer": j, "skor": round(float(en_yuksek), 4)})
+            else:
+                korunan.append(i)
+        return korunan, elenen
     korunan, elenen = [], []
     for i, vektor in enumerate(vektorler):
         en_iyi = max(((kosinus(vektor, vektorler[j]), j) for j in korunan), default=(-1.0, None))
@@ -32,20 +50,25 @@ def anlamsal_tekillestir(testler: list[dict], vektorler: list, esik: float = TEK
 
 def dayanak_kontrol(testler: list[dict], gereksinim: str, istemci, kayit, onek: str = "dayanak"):
     """(korunan indeksler, her test için karar) döndürür; testler 20'lik gruplarla sorulur."""
-    kararlar = []
-    for grup_no, bas in enumerate(range(0, len(testler), GRUP), 1):
+    def grup_karari(grup_no_bas):
+        grup_no, bas = grup_no_bas
         grup = testler[bas:bas + GRUP]
         liste = "\n".join(f"{n}. {t['aciklama']}" for n, t in enumerate(grup, 1))
         istem = (f"{istem_oku('dayanak')}\n\nTest cases:\n{liste}\n\n"
                  f"Attached file (requirements):\n{gereksinim}\n")
         yanit = json_cagri(kayit, f"{onek}-{grup_no:02}", istem, istemci, KARAR_SEMASI)
         gelen = {k.get("no"): k for k in yanit["kararlar"] if isinstance(k, dict)}
+        sonuc = []
         for n in range(1, len(grup) + 1):
             k = gelen.get(n)
             if k is None or not isinstance(k.get("dayanak"), bool):
-                kararlar.append({"no": n, "dayanak": True, "gerekce": "karar yok (korundu)"})
+                sonuc.append({"no": n, "dayanak": True, "gerekce": "karar yok (korundu)"})
             else:
-                kararlar.append({"no": n, "dayanak": k["dayanak"], "gerekce": str(k.get("gerekce", ""))})
+                sonuc.append({"no": n, "dayanak": k["dayanak"], "gerekce": str(k.get("gerekce", ""))})
+        return sonuc
+
+    gruplar = list(enumerate(range(0, len(testler), GRUP), 1))
+    kararlar = [k for parca in paralel(grup_karari, gruplar) for k in parca]
     korunan = [i for i, k in enumerate(kararlar) if k["dayanak"]]
     return korunan, kararlar
 

@@ -12,7 +12,7 @@ import subprocess
 import tempfile
 
 MODEL = "haiku"
-SISTEM_ISTEMI = "Follow the user's instructions exactly. Do not use any tools."
+SISTEM_ISTEMI = "Follow the user's instructions exactly and answer in the requested JSON format."
 ZAMAN_ASIMI = 600  # sn; uzun gereksinim metninde bile tek çağrı birkaç dakikayı geçmez
 
 
@@ -21,6 +21,7 @@ class ClaudeIstemci:
 
     def __init__(self, gomucu, calistir=subprocess.run):
         self._gomucu = gomucu
+        self.gom_modeli = getattr(gomucu, "model_adi", None) or getattr(gomucu, "gom_modeli", "bilinmiyor")
         self._calistir = calistir
         # Boş bir klasörde çalışılır: depodaki CLAUDE.md gibi dosyalar isteme karışmaz.
         self._klasor = tempfile.mkdtemp(prefix="claude-uretim-")

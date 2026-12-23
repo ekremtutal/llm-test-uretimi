@@ -5,6 +5,11 @@ D = en az bir truth ile eşleşen üretilen test sayısı. precision = D/B, reca
 """
 import math
 
+try:  # numpy varsa binlerce testte hesap saniyeler sürer; yoksa saf Python yolu çalışır
+    import numpy as _np
+except ImportError:
+    _np = None
+
 
 def kosinus(a: list[float], b: list[float]) -> float:
     pay = sum(x * y for x, y in zip(a, b))
@@ -12,8 +17,17 @@ def kosinus(a: list[float], b: list[float]) -> float:
     return pay / payda if payda else 0.0
 
 
+def birim_matris(vektorler: list):
+    """numpy dizisi: her satır birim uzunlukta (sıfır vektör sıfır kalır)."""
+    m = _np.asarray(vektorler, dtype=_np.float64)
+    norm = _np.linalg.norm(m, axis=1, keepdims=True)
+    return _np.divide(m, norm, out=_np.zeros_like(m), where=norm > 0)
+
+
 def benzerlik_matrisi(uretilen_vek: list, truth_vek: list) -> list[list[float]]:
     """Satır: üretilen test, sütun: truth testi."""
+    if _np is not None and len(uretilen_vek) and len(truth_vek):
+        return (birim_matris(uretilen_vek) @ birim_matris(truth_vek).T).tolist()
     return [[kosinus(u, t) for t in truth_vek] for u in uretilen_vek]
 
 

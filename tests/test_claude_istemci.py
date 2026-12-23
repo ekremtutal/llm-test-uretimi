@@ -91,6 +91,14 @@ class ClaudeIstemciTesti(unittest.TestCase):
         self.assertEqual(ClaudeIstemci(gomucu, calistir=Kaydedici()).gom(["a", "b"]), [[1.0, 0.0]] * 2)
         self.assertEqual(gomucu.gelen, ["a", "b"])
 
+    def test_sistem_istemi_sema_aracini_yasaklamaz(self):
+        # 2026-12-23: "Do not use any tools" yazınca Haiku şemalı yanıt aracını reddetti
+        # (ghl-adim2-14/21/27). Araçlar zaten --tools "" ile kapalı; istem yasak koymamalı.
+        calistir = Kaydedici(cli_yaniti("x"))
+        ClaudeIstemci(SahteGomucu(), calistir=calistir).uret("x", SEMA)
+        komut = calistir.cagrilar[0][0]
+        self.assertNotIn("tool", komut[komut.index("--system-prompt") + 1].lower())
+
     def test_model_adi(self):
         self.assertEqual(ClaudeIstemci(SahteGomucu(), calistir=Kaydedici()).model_adi, "claude-haiku")
 

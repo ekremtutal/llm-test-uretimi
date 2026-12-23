@@ -79,6 +79,14 @@ class DeneyTesti(unittest.TestCase):
         self.assertEqual(ozet["uretim_modeli"], "claude-haiku")
         self.assertIn("claude-haiku", (self.cikti / "ozet.md").read_text(encoding="utf-8"))
 
+    def test_her_embedding_modeli_kendi_onbellegini_kullanir(self):
+        istemci = SahteGemini()
+        istemci.gom_modeli = "yerel-model"
+        ozet = deney_calistir(self.cikti, 1, istemci, self.veri)
+        self.assertEqual(ozet["embedding_modeli"], "yerel-model")
+        self.assertTrue((self.cikti / "vektorler-yerel-model.json").is_file())
+        self.assertFalse((self.cikti / "vektorler.json").exists())
+
     def test_ikinci_calistirma_onbellekten(self):
         deney_calistir(self.cikti, 2, SahteGemini(), self.veri)
         ikinci = SahteGemini()

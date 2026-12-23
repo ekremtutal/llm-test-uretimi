@@ -58,6 +58,8 @@ def _bekleme_suresi(deneme: int, govde: dict) -> int:
 
 
 class Istemci:
+    gom_modeli = EMBEDDING_MODELI
+
     def __init__(self, anahtar: str, gonder=None, bekle=time.sleep):
         self._anahtar = anahtar
         self._gonder = gonder or self._https_gonder

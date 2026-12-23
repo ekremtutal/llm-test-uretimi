@@ -5,7 +5,9 @@ klasörde yeniden çalıştırınca yanıt diskten okunur; böylece kota bittiğ
 deney kaldığı yerden sürer ve sonuçlar sonradan yeniden üretilebilir.
 """
 from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor
 import json
+import threading
 from pathlib import Path
 from time import monotonic
 
@@ -34,6 +36,7 @@ class Kayit:
     def __init__(self, klasor: Path):
         self.klasor = Path(klasor)
         self.klasor.mkdir(parents=True, exist_ok=True)
+        self._kilit = threading.Lock()  # paralel çağrılar oturum.json'u sırayla yazar
         self._oturum_yolu = self.klasor / "oturum.json"
         if self._oturum_yolu.is_file():
             self.oturum = json.loads(self._oturum_yolu.read_text(encoding="utf-8"))
@@ -54,9 +57,21 @@ class Kayit:
         bas = monotonic()
         metin, kullanim = istemci.uret(istem, sema)
         self._yaz(f"{ad}-yanit.txt", metin)
-        self.oturum["cagrilar"].append({"ad": ad, "saniye": round(monotonic() - bas, 3), "kullanim": kullanim})
-        self._yaz("oturum.json", json.dumps(self.oturum, ensure_ascii=False, indent=2) + "\n")
+        with self._kilit:
+            self.oturum["cagrilar"].append({"ad": ad, "saniye": round(monotonic() - bas, 3), "kullanim": kullanim})
+            self._yaz("oturum.json", json.dumps(self.oturum, ensure_ascii=False, indent=2) + "\n")
         return metin
+
+
+ESZAMANLI = 4  # aynı anda en fazla bu kadar model çağrısı (sonuç sırası korunur)
+
+
+def paralel(islev, girdiler: list) -> list:
+    """islev'i girdilere aynı anda en fazla ESZAMANLI iş parçacığıyla uygular; sıra korunur."""
+    if len(girdiler) <= 1 or ESZAMANLI <= 1:
+        return [islev(g) for g in girdiler]
+    with ThreadPoolExecutor(max_workers=ESZAMANLI) as havuz:
+        return list(havuz.map(islev, girdiler))
 
 
 def json_cagri(kayit: Kayit, ad: str, istem: str, istemci, sema: dict) -> dict:
@@ -90,11 +105,13 @@ def calistir(yontem: str, gereksinim: str, istemci, kayit: Kayit) -> list[dict]:
     teknikler = list(dict.fromkeys(" ".join(str(a).split()) for a in adlar if str(a).strip()))
     if not teknikler:
         raise ValueError(f"{kayit.klasor}: model hiç test tasarım tekniği döndürmedi.")
-    sonuc = []
-    for sira, teknik in enumerate(teknikler, 1):
+    def teknik_cagrisi(sira_teknik):
+        sira, teknik = sira_teknik
         govde = istem_oku("ghl_adim2").replace("{{TEKNIK}}", teknik)
         veri = json_cagri(kayit, f"ghl-adim2-{sira:02}", istem_kur(govde, "json_test", gereksinim), istemci, TEST_SEMASI)
-        sonuc += _testler(veri, teknik)
+        return _testler(veri, teknik)
+
+    sonuc = [t for parca in paralel(teknik_cagrisi, list(enumerate(teknikler, 1))) for t in parca]
     if yontem == "ghl_f":
         istem = istem_kur(istem_oku("ghl_f"), "json_test", gereksinim)
         sonuc += _testler(json_cagri(kayit, "ghl-f", istem, istemci, TEST_SEMASI), "fonksiyon")

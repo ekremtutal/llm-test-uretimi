@@ -1,0 +1,4 @@
+# Deney aracı (tools/deney.py) için ek paketler. Web arayüzü bunlar olmadan da çalışır.
+numpy
+onnxruntime
+tokenizers<1

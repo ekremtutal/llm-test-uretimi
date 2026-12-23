@@ -35,15 +35,33 @@ Makaledeki yöntemleri (zero-shot, GHL, GHL-F) ve bizim GHL+ yöntemimizi Gemini
 2. Depo kökünde `.env.ornek` dosyasını `.env` adıyla kopyalayın ve `GEMINI_API_KEY=` satırının sonuna anahtarı yazın. `.env` Git'e eklenmez; anahtarı başka hiçbir dosyaya, sohbete veya commit'e yazmayın.
 3. Claude Code bulut oturumunda anahtar dosyada değil, ortamın **Ağ gizli anahtarları** ayarındadır: izin verilen site `generativelanguage.googleapis.com`, başlık adı `x-goog-api-key`, ön ek boş. Programı orada `GEMINI_API_KEY=proxy` ile çalıştırın; bu değer anahtar başlığını göndermez, proxy kendisi ekler.
 
-### Claude ile üretim (ana deney)
+### Claude ile üretim ve yerel embedding (ana deney)
 
-Gemini'nin ücretsiz katmanı model başına günde 20 istekle sınırlı olduğu için deneyin tamamı bu katmanda bitmiyor. Bu yüzden ana deneyde test senaryolarını Claude Haiku üretir. Embedding, yani benzerlik ölçümü, yine ücretsiz Gemini embedding modeliyle yapılır, çünkü Claude'un embedding modeli yok. Claude'a API anahtarı gerekmez: program, giriş yapılmış Claude Code komut satırını (`claude -p`) çağırır ve abonelik kullanım hakkını kullanır. Komut satırında sıcaklık (temperature) ayarlanamadığı için koşular birbirinden biraz farklı çıkabilir. Bu fark 3 koşunun ortalama ± sapmasıyla raporlanır.
+Ana deneyde test senaryolarını **Claude Haiku**, benzerlik ölçümünü (embedding) ise bilgisayarda çalışan **all-mpnet-base-v2** (Sentence-BERT) modeli yapar. Bu düzenin nedenleri:
+- Gemini'nin ücretsiz katmanı yetmedi: üretimde günde 20 istek, embedding'de günde 1000 metin sınırı var. Haiku tek koşuda 4.000'den fazla senaryo üretiyor.
+- Claude'a API anahtarı gerekmez. Program, giriş yapılmış Claude Code komut satırını (`claude -p`) çağırır ve abonelik kullanım hakkını kullanır. Komut satırında sıcaklık (temperature) ayarlanamadığı için koşular arasında fark olabilir; bu fark 3 koşunun ortalama ± sapmasıyla raporlanır.
+
+Kurulum (bir kez):
 
 ```bash
-GEMINI_API_KEY=proxy python3 tools/deney.py --uretici claude --kosu 3
+pip install -r requirements-deney.txt
+mkdir -p modeller/all-mpnet-base-v2
+curl -L -o modeller/all-mpnet-base-v2/model.onnx https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/main/onnx/model.onnx
+curl -L -o modeller/all-mpnet-base-v2/tokenizer.json https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/main/tokenizer.json
 ```
 
-Çıktılar `deney/claude/` klasörüne yazılır. `deney/gemini/` klasöründe, Gemini ile başlanıp kotaya takılan yarım denemenin ham kayıtları durur.
+`modeller/` klasörü yaklaşık 440 MB'tır ve Git'e eklenmez.
+
+Çalıştırma:
+
+```bash
+python3 tools/deney.py --uretici claude --kosu 3
+```
+
+- Çıktılar `deney/claude/` klasörüne yazılır.
+- Bağımsız model çağrıları aynı anda 4'er 4'er yapılır.
+- Yarıda kalırsa aynı komut kaldığı yerden devam eder.
+- `deney/gemini/` klasöründe, Gemini ile başlanıp kotaya takılan ilk denemenin ham kayıtları durur.
 
 Ayrıntılı tasarım: `docs/superpowers/specs/2026-12-20-ghl-plus-tasarim.md`.
 

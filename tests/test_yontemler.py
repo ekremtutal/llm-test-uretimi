@@ -102,5 +102,39 @@ class YontemTesti(unittest.TestCase):
             calistir("rag", "Req", SahteIstemci(), Kayit(self.klasor))
 
 
+class YavasIstemci(SahteIstemci):
+    """Her çağrı 0,2 sn sürer; aynı anda kaç çağrı yapıldığını ölçer."""
+
+    def __init__(self, *a, **k):
+        import threading
+        super().__init__(*a, **k)
+        self._kilit, self.anlik, self.en_cok = threading.Lock(), 0, 0
+
+    def uret(self, istem, sema=None):
+        import time
+        with self._kilit:
+            self.anlik += 1
+            self.en_cok = max(self.en_cok, self.anlik)
+        time.sleep(0.2)
+        try:
+            with self._kilit:
+                return super().uret(istem, sema)
+        finally:
+            with self._kilit:
+                self.anlik -= 1
+
+
+class ParalelTesti(unittest.TestCase):
+    def test_teknik_cagrilari_paralel_sira_korunur(self):
+        teknikler = [f"Teknik {i}" for i in range(8)]
+        with tempfile.TemporaryDirectory() as d:
+            istemci = YavasIstemci(teknikler=teknikler)
+            sonuc = calistir("ghl", "Gereksinim", istemci, Kayit(Path(d)))
+            self.assertGreater(istemci.en_cok, 1)
+            self.assertEqual([t["kaynak"] for t in sonuc], teknikler)
+            oturum = json.loads((Path(d) / "oturum.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(oturum["cagrilar"]), 9)
+
+
 if __name__ == "__main__":
     unittest.main()
