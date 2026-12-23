@@ -68,15 +68,37 @@ def tamam_kosular():
     return kosular
 
 
+def kosulari_dogrula(ozet, kosular):
+    """Diskteki tamam koşular, deneyin son özetindekilerle birebir aynı olmalı.
+
+    Böylece hata almış bir yeniden çalıştırmadan kalan eski test dosyaları rapora sızmaz."""
+    if ozet is None:
+        raise SystemExit("deney/claude/ozet.json yok: deney bitmeden rapor sayıları üretilmez.")
+    if ozet["hatalar"]:
+        raise SystemExit(f"Deney özetinde hatalı koşular var: {ozet['hatalar']}")
+    for y in YONTEMLER:
+        ozettekiler = sorted(s["kosu"] for s in ozet["yontemler"][y]["kosular"])
+        if ozettekiler != list(kosular):
+            raise SystemExit(f"{y}: diskteki koşular {list(kosular)}, özetteki koşular {ozettekiler}")
+
+
+def vektor_yolu(dizin, ozet):
+    """Deneyin kullandığı embedding modelinin vektör dosyası (rastgele bir dosya değil)."""
+    yol = dizin / f"vektorler-{ozet['embedding_modeli']}.json"
+    if not yol.is_file():
+        raise SystemExit(f"Vektör dosyası yok: {yol}")
+    return yol
+
+
 def main():
     truth_kayit = oku(VERI / "truth.json")["testler"]
     truth = [t["aciklama"] for t in truth_kayit]
-    vek_yolu = next(DENEY.glob("vektorler-*.json"))
-    vektor = oku(vek_yolu)
-    truth_vek = [vektor[t] for t in truth]
+    ozet_yolu = DENEY / "ozet.json"
+    ozet = oku(ozet_yolu) if ozet_yolu.is_file() else None
     kosular = tamam_kosular()
-    if not kosular:
-        raise SystemExit("Tamamlanmış koşu yok.")
+    kosulari_dogrula(ozet, kosular)
+    vektor = oku(vektor_yolu(DENEY, ozet))
+    truth_vek = [vektor[t] for t in truth]
 
     olcum, matrisler, testler = {}, {}, {}
     for y in YONTEMLER:
@@ -96,16 +118,13 @@ def main():
             matrisler[(y, n)], testler[(y, n)] = m, tl
 
     # Deneyin kendi özetiyle karşılaştır
-    ozet_yolu = DENEY / "ozet.json"
-    if ozet_yolu.is_file():
-        ozet = oku(ozet_yolu)
-        for y in YONTEMLER:
-            for satir in ozet["yontemler"][y]["kosular"]:
-                benim = olcum[(y, satir["kosu"])]
-                for k in ("B", "C", "D", "precision", "recall", "f1"):
-                    if abs(benim[k] - satir[k]) > 1e-9:
-                        raise SystemExit(f"ozet.json ile fark: {y} koşu {satir['kosu']} {k}: {benim[k]} != {satir[k]}")
-        print("ozet.json ile karşılaştırıldı: aynı.")
+    for y in YONTEMLER:
+        for satir in ozet["yontemler"][y]["kosular"]:
+            benim = olcum[(y, satir["kosu"])]
+            for k in ("B", "C", "D", "precision", "recall", "f1"):
+                if abs(benim[k] - satir[k]) > 1e-9:
+                    raise SystemExit(f"ozet.json ile fark: {y} koşu {satir['kosu']} {k}: {benim[k]} != {satir[k]}")
+    print("ozet.json ile karşılaştırıldı: aynı.")
 
     tablolar, sekiller, sayilar = {}, {}, {"kosular": kosular, "truth": len(truth), "yontem": {}}
 

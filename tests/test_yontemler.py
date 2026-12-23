@@ -136,5 +136,28 @@ class ParalelTesti(unittest.TestCase):
             self.assertEqual(len(oturum["cagrilar"]), 9)
 
 
+class ParalelHataTesti(unittest.TestCase):
+    def test_ilk_hatada_bekleyen_cagrilar_baslatilmaz(self):
+        # Kota hatası gibi bir hata çıkınca sıradaki çağrılar boşuna yapılmamalı
+        import time
+        import yontemler
+        baslayan = []
+
+        def islev(i):
+            baslayan.append(i)
+            if i == 0:
+                raise RuntimeError("kota doldu")
+            time.sleep(0.2)
+            return i
+
+        with self.assertRaises(RuntimeError):
+            yontemler.paralel(islev, list(range(20)))
+        self.assertLess(len(baslayan), 20)
+
+    def test_hata_yoksa_sira_korunur(self):
+        import yontemler
+        self.assertEqual(yontemler.paralel(lambda i: i * 2, list(range(10))), [i * 2 for i in range(10)])
+
+
 if __name__ == "__main__":
     unittest.main()

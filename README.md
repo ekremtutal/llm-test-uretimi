@@ -59,6 +59,8 @@ python3 tools/deney.py --uretici claude --kosu 3
 ```
 
 - Çıktılar `deney/claude/` klasörüne yazılır.
+- Yarıda kalan deney aynı komutla kaldığı yerden sürer: kayıtlı yanıtlar yeniden istenmez. Bu yüzden model, sistem istemi veya üretici değiştirildiğinde eski yanıtlar karışmasın diye `--cikti` ile **yeni bir klasör** verin.
+- Rapor sayıları deney bittikten sonra `python3 tools/rapor/sonuclar.py` ile üretilir; betik `ozet.json` olmadan veya hatalı koşu varsa çalışmaz.
 - Bağımsız model çağrıları aynı anda 4'er 4'er yapılır.
 - Yarıda kalırsa aynı komut kaldığı yerden devam eder.
 - `deney/gemini/` klasöründe, Gemini ile başlanıp kotaya takılan ilk denemenin ham kayıtları durur.
