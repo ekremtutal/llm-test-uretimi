@@ -31,7 +31,7 @@ Tablo 1 bu çalışmaları karşılaştırır.
 | Masuda vd. [1] | Doğal dil gereksinimleri (+ test stratejisi) | İki adımlı istem: teknik çıkarımı → teknik başına üretim (GHL, GHL-F) | Yok | Embedding kosinüs benzerliği, eşik 0,7 |
 | Bu çalışma (GHL+) | Doğal dil gereksinimleri | GHL-F + eleme adımı (anlamsal tekilleştirme, dayanak kontrolü) | Yok | Aynı ölçüm + eşik duyarlılığı + ablasyon |
 
-Bu projede makaledeki yöntemi Gemini ile yeniden uyguladık ve precision sorununa yönelik bir eleme adımı ekledik. Amacımız, recall'u GHL-F düzeyinde tutarken üretilen senaryoların gereksiz ve uydurma olanlarını ayıklamaktır.
+Bu projede makaledeki yöntemi Claude Haiku ile yeniden uyguladık ve precision sorununa yönelik bir eleme adımı ekledik. Amacımız, recall'u GHL-F düzeyinde tutarken üretilen senaryoların gereksiz ve uydurma olanlarını ayıklamaktır.
 
 ## 3. Önerilen Yöntem
 
@@ -82,9 +82,20 @@ GHL+ senaryoları
 ### 3.4 Uygulama ve deney ortamı
 
 - **Dil ve bağımlılıklar:** Uygulama Python ile ve yalnızca standart kitaplık kullanılarak yazıldı.
-- **Modeller:** Üretim için `gemini-3.5-flash` (API'nin yanıtı veren sürüm olarak bildirdiği: `gemini-3.6-flash`), embedding için `gemini-embedding-2` kullanıldı [9]. Ayarlar temperature 0 ve seed 42'dir; makalede de temperature 0 ve sabit seed kullanılmıştır [1]. Makale GPT-4o mini ve text-embedding-3-small kullandığı için sayısal sonuçlar birebir karşılaştırılmaz.
-- **Kayıt:** Her çağrının istemi, ham yanıtı, süresi ve token sayısı `deney/gemini/` altına kaydedilir. Deney yeniden çalıştırıldığında yanıtlar bu kayıtlardan okunur.
-- **Uygulamanın parçaları:** `src/gemini.py` (API istemcisi), `src/yontemler.py` (makaledeki yöntemler), `src/eleme.py` (GHL+), `src/olcum.py` (ölçüm), `tools/deney.py` (deney) ve web arayüzündeki "Gemini deneyi" sayfası.
+- **Modeller:**
+  - **Üretim:** Test senaryoları ve GHL+'ın dayanak kontrolü `claude-haiku-5-5` ile üretildi [11]. Haiku, makaledeki GPT-4o mini gibi küçük ve hızlı model sınıfındandır.
+  - **Çağırma yolu:** Model, Claude Code komut satırının etkileşimsiz kipiyle (`claude -p`) çağrıldı [12]. Bu kipte araçlar kapatıldı, kısa bir sistem istemi verildi ve JSON şeması zorunlu tutuldu.
+  - **Embedding:** `gemini-embedding-2` kullanıldı [9]. Claude'un embedding modeli yoktur.
+  - **Makaleden ayrılan yanlar:** Makale GPT-4o mini ile text-embedding-3-small kullanmış ve temperature 0 ile sabit seed uygulamıştır [1]. Claude Code komut satırında temperature ayarlanamadığı için koşular arasında fark olabilir. Bu fark 3 koşunun standart sapmasıyla gösterilir. Bu nedenlerle sayısal sonuçlar makaleyle birebir karşılaştırılamaz.
+- **İlk deneme:** Deneye önce `gemini-3.5-flash` ile başlandı. Ancak Gemini'nin ücretsiz katmanında model başına günde 20 istek sınırı vardır ve sunucu sık sık 503 (yoğun talep) yanıtı verdi. Bu yüzden deney tamamlanamadı. Yarım kalan kayıtlar `deney/gemini/` altında saklanıyor, sonuçlara katılmadı.
+- **Kayıt:** Her çağrının istemi, ham yanıtı, süresi ve token sayısı `deney/claude/` altına kaydedilir. Deney yeniden çalıştırıldığında yanıtlar bu kayıtlardan okunur.
+- **Uygulamanın parçaları:**
+  - `src/claude_istemci.py` ve `src/gemini.py`: model istemcileri
+  - `src/yontemler.py`: makaledeki yöntemler
+  - `src/eleme.py`: GHL+
+  - `src/olcum.py`: ölçüm
+  - `tools/deney.py`: deney
+  - Web arayüzündeki deney sayfası
 
 **Veri.** Makaledeki Mozilla Bookmarks verisi kullanıldı [1], [10]:
 
@@ -93,7 +104,7 @@ GHL+ senaryoları
 
 ## 4. Uygulama Sonuçları
 
-<!-- DENEY SONUÇLARINDAN SONRA YAZILACAK: Tablo 2 (ozet.md), eşik eğrisi (esik_egrisi.csv), ablasyon, tekrar eşiği duyarlılığı, örnek elenen senaryolar, el kontrolü (esik_civari.md), süre/token. Yalnız deney/gemini/ozet.json'daki sayılar. -->
+<!-- DENEY SONUÇLARINDAN SONRA YAZILACAK: Tablo 2 (ozet.md), eşik eğrisi (esik_egrisi.csv), ablasyon, tekrar eşiği duyarlılığı, örnek elenen senaryolar, el kontrolü (esik_civari.md), süre/token. Yalnız deney/claude/ozet.json'daki sayılar. -->
 
 ## 5. Sonuçlar
 
@@ -120,3 +131,7 @@ GHL+ senaryoları
 [9] Google, "Gemini API documentation: Models and embeddings." [Online]. Available: https://ai.google.dev/gemini-api/docs/models (accessed Dec. 20, 2026).
 
 [10] Mozilla, "Bookmarks Use Cases" and "Test Case Matrix for Bookmarks." [Online]. Available: https://wiki.mozilla.org/Bookmarks_Use_Cases ; https://www-archive.mozilla.org/quality/browser/front-end/testcases/bookmarks/ (accessed Dec. 20, 2026).
+
+[11] Anthropic, "Models overview," Claude Platform Docs. [Online]. Available: https://platform.claude.com/docs/en/about-claude/models/overview (accessed Dec. 23, 2026).
+
+[12] Anthropic, "Run Claude Code programmatically," Claude Code Docs. [Online]. Available: https://code.claude.com/docs/en/headless (accessed Dec. 23, 2026).

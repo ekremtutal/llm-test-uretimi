@@ -138,12 +138,16 @@ GEMINI_ADI = {"zero_shot": "zero-shot", "ghl": "GHL", "ghl_f": "GHL-F", "ghl_plu
 
 
 def gemini_sayfasi(root, yontem=None):
-    """Gemini deneyinin özet tablosu ve seçili yöntemin 1. koşu testleri (elenenler gerekçesiyle)."""
-    dizin = root / "deney" / "gemini"
+    """GHL+ deneyinin özet tablosu ve seçili yöntemin 1. koşu testleri (elenenler gerekçesiyle).
+
+    Ana deney Claude ile yapıldı (deney/claude); o yoksa Gemini denemesi (deney/gemini) gösterilir."""
+    dizin = root / "deney" / "claude"
+    if not (dizin / "ozet.json").is_file():
+        dizin = root / "deney" / "gemini"
     try:
         ozet = json_oku(dizin / "ozet.json")
     except FileNotFoundError:
-        return SABLON.replace("{{GOVDE}}", '<section><h2>Gemini deneyi</h2><p class="bos">Deney henüz çalıştırılmadı. '
+        return SABLON.replace("{{GOVDE}}", '<section><h2>GHL+ deneyi</h2><p class="bos">Deney henüz çalıştırılmadı. '
                               'Depo kökünde <code>python3 tools/deney.py</code> komutunu çalıştırın.</p></section>')
     yontemler = [y for y in GEMINI_ADI if y in ozet["yontemler"]]
     if yontem not in yontemler:
@@ -177,7 +181,7 @@ def gemini_sayfasi(root, yontem=None):
                 satir.append((kaynak[k["test"]]["aciklama"], "Dayanak yok: " + k["gerekce"]))
         elenenler = (f'<details><summary>Elenen testler · {len(satir)}</summary><ul>'
                      + "".join(f"<li>{escape(a)} <em>({escape(n)})</em></li>" for a, n in satir) + "</ul></details>")
-    govde = (f'<section><h2>Gemini deneyi · Mozilla Bookmarks</h2><p>Model: {escape(ozet["uretim_modeli"])} · '
+    govde = (f'<section><h2>GHL+ deneyi · Mozilla Bookmarks</h2><p>Model: {escape(ozet["uretim_modeli"])} · '
              f'Embedding: {escape(ozet["embedding_modeli"])} · Eşik: {ozet["esik"]} · Truth: {ozet["truth_sayisi"]} · '
              f'Değerler koşu ortalamasıdır.</p><table><tr><th>Yöntem</th><th>Üretilen</th><th>Precision</th>'
              f'<th>Recall</th><th>F1</th><th>Süre (sn)</th></tr>{satirlar}</table></section>'
@@ -201,7 +205,7 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.55rem;b
 .ozet{font-size:.95rem;margin:1rem 0 0;color:#46616a}.bos,.uyari{padding:.75rem;background:#edf4f6;margin-bottom:0}
 .uyari{color:#863d16;background:#fff1e2}article{margin-top:1.1rem;padding:1rem;background:#f6f8fa;border-left:3px solid #599594}
 textarea{width:100%;min-height:5rem;font:inherit;padding:.5rem;box-sizing:border-box;margin-bottom:.8rem}summary{cursor:pointer;color:#164e54;font-weight:650;padding:.7rem}dl{margin:0}dt{margin-top:.7rem;font-weight:650}dd{margin:0;overflow-wrap:anywhere}
-</style></head><body><main><h1>Firefox yer imi testleri</h1>{{GOVDE}}<a href="/deney">İkinci hafta karşılaştırması</a> · <a href="/gemini">Gemini deneyi (GHL+)</a></main><script>
+</style></head><body><main><h1>Firefox yer imi testleri</h1>{{GOVDE}}<a href="/deney">İkinci hafta karşılaştırması</a> · <a href="/gemini">GHL+ deneyi</a></main><script>
 const arama = document.getElementById('ara');
 if (arama) arama.addEventListener('input', () => {
  const terim = arama.value.toLocaleLowerCase('tr');

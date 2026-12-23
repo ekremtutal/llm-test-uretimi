@@ -78,6 +78,17 @@ class ArayuzTesti(unittest.TestCase):
         self.assertIn("Verify a 100 item limit.", html)
         self.assertIn("Uydurma sınır", html)
 
+    def test_claude_deneyi_varsa_o_gosterilir(self):
+        self.gemini_ozeti_yaz()
+        ozet = json.loads((self.root / "deney/gemini/ozet.json").read_text(encoding="utf-8"))
+        ozet["uretim_modeli"] = "claude-haiku"
+        self.veri_yaz("deney/claude/ozet.json", ozet)
+        self.veri_yaz("deney/claude/testler-ghl_f-1.json", [{"aciklama": "Verify claude test.", "kaynak": "fonksiyon"}])
+        html = gemini_sayfasi(self.root, "ghl_f")
+        self.assertIn("claude-haiku", html)
+        self.assertIn("Verify claude test.", html)
+        self.assertNotIn("Verify a 100 item limit.", html)
+
     def test_gemini_deney_yoksa_mesaj(self):
         self.assertIn("Deney henüz çalıştırılmadı", gemini_sayfasi(self.root, None))
 
