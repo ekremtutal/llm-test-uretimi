@@ -97,7 +97,7 @@ Dil modelleri aynı istem için her seferinde farklı yanıt üretebilir. Makale
 
 *Paralel çalışma.* GHL'nin teknik başına çağrıları ve dayanak kontrolünün grupları birbirinden bağımsızdır. Bu çağrılar aynı anda en fazla dört iş parçacığıyla çalıştırılmış, sonuçların sırası ise korunmuştur. Kayıt dosyasına yazma işlemi bir kilitle korunur; böylece paralel çağrılar birbirinin kaydını bozmaz.
 
-*Yazılım ve testler.* Uygulama Python ile yazılmıştır. Yöntem, eleme, ölçüm ve deney modüllerinin her biri için birim testleri bulunur; testlerde gerçek model yerine istemlere göre önceden belirlenmiş yanıtlar veren sahte istemciler kullanılır. Toplam 77 birim testinin tamamı başarıyla geçmektedir. Deney sonuçları, mevcut web arayüzüne eklenen bir sayfada yöntem bazında gösterilir; bu sayfada her yöntemin ürettiği senaryolar, GHL+'ın elediği senaryolar ve eleme gerekçeleri incelenebilir.
+*Yazılım ve testler.* Uygulama Python ile yazılmıştır. Yöntem, eleme, ölçüm ve deney modüllerinin her biri için birim testleri bulunur; testlerde gerçek model yerine istemlere göre önceden belirlenmiş yanıtlar veren sahte istemciler kullanılır. Toplam 78 birim testinin tamamı başarıyla geçmektedir. Deney sonuçları, mevcut web arayüzüne eklenen bir sayfada yöntem bazında gösterilir; bu sayfada her yöntemin ürettiği senaryolar, GHL+'ın elediği senaryolar ve eleme gerekçeleri incelenebilir.
 
 ## Deney Düzeni
 
