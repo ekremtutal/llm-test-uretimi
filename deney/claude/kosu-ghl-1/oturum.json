@@ -120,6 +120,566 @@
         "modelVersion": "claude-haiku-5-5",
         "finishReason": "tool_use"
       }
+    },
+    {
+      "ad": "ghl-adim2-03",
+      "saniye": 20.526,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17140,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 4996,
+        "output_tokens_details": {
+          "thinking_tokens": 799
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17140,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4996,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17140,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17140
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-04",
+      "saniye": 54.482,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17143,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 13543,
+        "output_tokens_details": {
+          "thinking_tokens": 6274
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17143,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 13543,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17143,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17143
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-05",
+      "saniye": 29.882,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17139,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 7540,
+        "output_tokens_details": {
+          "thinking_tokens": 320
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17139,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7540,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17139,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17139
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-06",
+      "saniye": 56.999,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17140,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 15235,
+        "output_tokens_details": {
+          "thinking_tokens": 7832
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17140,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 15235,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17140,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17140
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-07",
+      "saniye": 35.426,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17142,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 8771,
+        "output_tokens_details": {
+          "thinking_tokens": 601
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17142,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8771,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17142,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17142
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-08",
+      "saniye": 38.39,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17138,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 9678,
+        "output_tokens_details": {
+          "thinking_tokens": 540
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17138,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 9678,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17138,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17138
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-09",
+      "saniye": 38.275,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17141,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 9532,
+        "output_tokens_details": {
+          "thinking_tokens": 2312
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17141,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 9532,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17141,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17141
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-10",
+      "saniye": 29.835,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17138,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 7215,
+        "output_tokens_details": {
+          "thinking_tokens": 634
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17138,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7215,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17138,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17138
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-11",
+      "saniye": 31.538,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17138,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 7964,
+        "output_tokens_details": {
+          "thinking_tokens": 721
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17138,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7964,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17138,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17138
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-12",
+      "saniye": 42.058,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17140,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 10172,
+        "output_tokens_details": {
+          "thinking_tokens": 2903
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17140,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 10172,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17140,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17140
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-13",
+      "saniye": 30.731,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17139,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 7576,
+        "output_tokens_details": {
+          "thinking_tokens": 729
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17139,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7576,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17139,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17139
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-14",
+      "saniye": 59.241,
+      "kullanim": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 32276,
+        "cache_read_input_tokens": 18170,
+        "output_tokens": 15576,
+        "output_tokens_details": {
+          "thinking_tokens": 7678
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32276,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 4,
+            "output_tokens": 480,
+            "cache_read_input_tokens": 17655,
+            "cache_creation_input_tokens": 15136,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 15136
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "end_turn"
+      }
+    },
+    {
+      "ad": "ghl-adim2-14-2",
+      "saniye": 23.694,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 17655,
+        "output_tokens": 5756,
+        "output_tokens_details": {
+          "thinking_tokens": 768
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5756,
+            "cache_read_input_tokens": 17655,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    },
+    {
+      "ad": "ghl-adim2-15",
+      "saniye": 51.617,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17138,
+        "cache_read_input_tokens": 515,
+        "output_tokens": 13089,
+        "output_tokens_details": {
+          "thinking_tokens": 6618
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17138,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 13089,
+            "cache_read_input_tokens": 515,
+            "cache_creation_input_tokens": 17138,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17138
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
     }
   ]
 }
