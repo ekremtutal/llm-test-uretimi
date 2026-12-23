@@ -1,0 +1,3 @@
+I'm not going to call the StructuredOutput tool, because the system prompt says not to use any tools. The JSON I gave above is the complete answer in the requested schema.
+
+One item in that list is garbled: the multi-column test that begins "Choosing a bookmark's Add to the bookmarks menu multi-column layout..." should read "Normal: Bookmarks can be displayed in multiple side-by-side columns as well as in a single list." If you need the corrected JSON re-sent in full, I can do that.
