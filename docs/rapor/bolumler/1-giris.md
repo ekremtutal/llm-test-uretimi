@@ -12,9 +12,9 @@ Test senaryoları farklı soyutlama düzeylerinde yazılabilir. Birim testleri k
 
 Gereksinimlerden test türetme işi rastgele yapılmaz; test mühendisleri bunun için tanımlı *test tasarım tekniklerini* kullanır. Ammann ve Offutt, test tasarımını girdi uzayının bölümlenmesi, çizge kapsamı, mantık ifadeleri kapsamı ve sözdizimi tabanlı yaklaşımlar gibi birkaç temel model etrafında ele alır ve her tekniğin hangi tür hatayı yakalamaya yönelik olduğunu açıklar [@ammann2016]. Uluslararası standart ISO/IEC/IEEE 29119-4 ise bu teknikleri üç ana gruba ayırır: belirtim tabanlı (kara kutu) teknikler, yapı tabanlı (beyaz kutu) teknikler ve deneyim tabanlı teknikler [@iso29119_4]. Belirtim tabanlı teknikler arasında eşdeğerlik sınıflarına ayırma, sınır değer analizi, durum geçişi testi, karar tablosu testi ve kombinasyonel test bulunur. Yapı tabanlı teknikler kontrol akışı, veri akışı ve dal kapsamı gibi kod yapısına dayanan ölçütler kullanır. Deneyim tabanlı teknikler ise keşif testi ve hata tahmini gibi test mühendisinin birikimine dayanan yaklaşımlardır.
 
-Tablo 1.1, bu çalışmada sıkça adı geçecek belirtim tabanlı ve deneyim tabanlı tekniklerden bazılarını ve her tekniğin gereksinimlerin hangi yönüne odaklandığını özetlemektedir. Bu teknikler yüksek seviyeli test senaryosu üretimiyle doğrudan ilişkilidir; çünkü yapı tabanlı tekniklerin aksine kaynak koduna ihtiyaç duymazlar ve yalnızca gereksinim belgesi okunarak uygulanabilirler.
+@@teknik_turleri, bu çalışmada sıkça adı geçecek belirtim tabanlı ve deneyim tabanlı tekniklerden bazılarını ve her tekniğin gereksinimlerin hangi yönüne odaklandığını özetlemektedir. Bu teknikler yüksek seviyeli test senaryosu üretimiyle doğrudan ilişkilidir; çünkü yapı tabanlı tekniklerin aksine kaynak koduna ihtiyaç duymazlar ve yalnızca gereksinim belgesi okunarak uygulanabilirler.
 
-[[TABLO:teknikler]]
+[[TABLO:teknik_turleri]]
 
 Bir gereksinim belgesi için hangi tekniklerin uygun olduğu belgenin içeriğine bağlıdır. Örneğin sayısal sınırlar içeren bir gereksinim (bir parolanın en az sekiz karakter olması gibi) sınır değer analizine, durumlar arası geçişler içeren bir gereksinim (bir oturumun açık, kilitli ve kapalı durumları gibi) durum geçişi testine, birden çok koşulun birlikte belirlediği bir davranış ise karar tablosu testine uygundur. Deneyimli bir test mühendisi önce belgeyi okuyarak uygun teknikleri seçer, sonra her tekniği sırayla uygular. Bu çalışmada temel aldığımız GHL yöntemi de, aşağıda ayrıntılı anlatılacağı gibi, bu iki aşamalı insan sürecini bir dil modeline yaptırmaya çalışır [@masuda2026].
 
@@ -86,7 +86,7 @@ Benzer senaryoların elenmesi, makine öğrenmesinde veri temizleme bağlamında
 
 ## Çalışmaların Karşılaştırılması
 
-Tablo 1.2, incelenen çalışmaları girdi türü, kullanılan yöntem, RAG kullanımı ve değerlendirme biçimi açısından karşılaştırmaktadır. Tablodan görüldüğü gibi klasik yaklaşımlar yapılandırılmış girdi beklerken LLM tabanlı yaklaşımlar serbest metinle çalışabilmektedir. LLM tabanlı çalışmalar arasında ise yalnızca istemle çalışan ve sonucu nicel olarak ölçen tek yöntem GHL/GHL-F'dir. Bu çalışma, aynı istem tabanlı yaklaşımı koruyarak üretilen senaryoların kalitesini artırmayı hedeflemektedir.
+@@karsilastirma, incelenen çalışmaları girdi türü, kullanılan yöntem, RAG kullanımı ve değerlendirme biçimi açısından karşılaştırmaktadır. Tablodan görüldüğü gibi klasik yaklaşımlar yapılandırılmış girdi beklerken LLM tabanlı yaklaşımlar serbest metinle çalışabilmektedir. LLM tabanlı çalışmalar arasında ise yalnızca istemle çalışan ve sonucu nicel olarak ölçen tek yöntem GHL/GHL-F'dir. Bu çalışma, aynı istem tabanlı yaklaşımı koruyarak üretilen senaryoların kalitesini artırmayı hedeflemektedir.
 
 [[TABLO:karsilastirma]]
 

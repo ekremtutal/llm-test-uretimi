@@ -72,7 +72,36 @@ for (const on of ["1", "2", "3", "4", "5"]) {
   }
 }
 for (const k of Object.keys(kaynakca)) if (!atifNo.has(k)) uyarilar.push(`Metinde atıf yapılmayan kaynak: ${k}`);
-const atifCevir = (metin) => metin.replace(ATIF, (_, ic) => {
+// {{yol|biçim}}: docs/rapor/sayilar.json'dan sayı. Biçim: 0 = tam sayı (binlik noktalı), 1-3 = ondalık basamak, %1 = yüzde
+const sayilar = fs.existsSync(path.join(RAPOR, "sayilar.json")) ? JSON.parse(oku(path.join(RAPOR, "sayilar.json"))) : {};
+function sayiBicimle(deger, bicim) {
+  const yuzde = bicim.startsWith("%");
+  const basamak = Number(bicim.replace("%", "")) || 0;
+  const x = yuzde ? deger * 100 : deger;
+  const [tam, ondalik] = Math.abs(x).toFixed(basamak).split(".");
+  const noktali = tam.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  return (x < 0 ? "−" : "") + (yuzde ? "%" : "") + noktali + (ondalik ? "," + ondalik : "");
+}
+const sayiCevir = (metin) => metin.replace(/\{\{([a-z][\w.-]*)(?:\|(%?\d))?\}\}/g, (_, yol, bicim = "0") => {
+  const deger = yol.split(".").reduce((o, k) => (o == null ? undefined : o[k]), sayilar);
+  if (typeof deger !== "number") throw new Error(`sayilar.json'da sayı yok: ${yol}`);
+  return sayiBicimle(deger, bicim);
+});
+// @@ad -> "Tablo 3.1" / "Şekil 2.2": yer tutucuların bölüm içindeki sırasından önceden hesaplanır
+const etiketler = new Map();
+for (const [on, no] of [["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "E"]]) {
+  const sayac = { TABLO: 0, SEKIL: 0 };
+  for (const m of bolumMetni(on).matchAll(/^\[\[(TABLO|SEKIL):([\w-]+)\]\]$/gm)) {
+    sayac[m[1]] += 1;
+    if (etiketler.has(m[2])) throw new Error(`Aynı yer tutucu iki kez: ${m[2]}`);
+    etiketler.set(m[2], `${m[1] === "TABLO" ? "Tablo" : "Şekil"} ${no}.${sayac[m[1]]}`);
+  }
+}
+const etiketCevir = (metin) => metin.replace(/@@([\w-]+)/g, (_, ad) => {
+  if (!etiketler.has(ad)) throw new Error(`Bilinmeyen tablo/şekil atfı: @@${ad}`);
+  return etiketler.get(ad);
+});
+const atifCevir = (metin) => etiketCevir(sayiCevir(metin)).replace(ATIF, (_, ic) => {
   const nolar = ic.split(";").map((s) => {
     const n = atifNo.get(s.trim().replace(/^@/, ""));
     if (n === undefined) throw new Error(`Yalnız tablo/şekilde geçen veya tanımsız atıf: ${s.trim()}`);
@@ -237,15 +266,21 @@ function bolumuCevir(md, bolumNo, { ekler = false } = {}) {
       bosalt();
       const [, tur, ad] = m;
       if (tur === "TABLO") {
-        const t = varlik.tablolar[ad]; if (!t) throw new Error(`Tanımsız tablo: ${ad}`);
+        let t = varlik.tablolar[ad];
+        if (!t && process.env.TASLAK) t = { baslik: `(Taslak: ${ad} tablosu henüz yok)`, sutunlar: ["Bekleniyor"], satirlar: [["Deney bitince dolacak."]] };
+        if (!t) throw new Error(`Tanımsız tablo: ${ad}`);
         sayac.tablo += 1; const etiket = `Tablo ${onek}.${sayac.tablo}`;
-        if (!ekler && !metinIcinde.includes(etiket)) uyarilar.push(`${etiket} (${ad}) metinde anılmıyor`);
+        if (etiketler.get(ad) !== etiket) throw new Error(`Etiket uyuşmazlığı: ${ad}`);
+        if (!ekler && !metinIcinde.includes("@@" + ad)) uyarilar.push(`${etiket} (${ad}) metinde anılmıyor`);
         tabloListesi.push({ metin: `${etiket}. ${atifCevir(t.baslik).replace(/[*`]/g, "")}` });
         ogeler.push(...tabloBlogu(t, etiket));
       } else if (tur === "SEKIL") {
-        const s = varlik.sekiller[ad]; if (!s) throw new Error(`Tanımsız şekil: ${ad}`);
+        let s = varlik.sekiller[ad];
+        if (!s && process.env.TASLAK) s = { baslik: `(Taslak: ${ad} şekli henüz yok)`, kutu: ["Şekil hazırlanıyor."] };
+        if (!s) throw new Error(`Tanımsız şekil: ${ad}`);
         sayac.sekil += 1; const etiket = `Şekil ${onek}.${sayac.sekil}`;
-        if (!ekler && !metinIcinde.includes(etiket)) uyarilar.push(`${etiket} (${ad}) metinde anılmıyor`);
+        if (etiketler.get(ad) !== etiket) throw new Error(`Etiket uyuşmazlığı: ${ad}`);
+        if (!ekler && !metinIcinde.includes("@@" + ad)) uyarilar.push(`${etiket} (${ad}) metinde anılmıyor`);
         sekilListesi.push({ metin: `${etiket}. ${atifCevir(s.baslik).replace(/[*`]/g, "")}` });
         ogeler.push(...sekilBlogu(s, etiket));
       } else {

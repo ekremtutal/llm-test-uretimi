@@ -1,0 +1,1040 @@
+{
+ "kosular": [
+  1
+ ],
+ "truth": 21,
+ "yontem": {
+  "zero_shot": {
+   "B": {
+    "ort": 239.0,
+    "sapma": 0.0
+   },
+   "C": {
+    "ort": 7.0,
+    "sapma": 0.0
+   },
+   "D": {
+    "ort": 19.0,
+    "sapma": 0.0
+   },
+   "precision": {
+    "ort": 0.0794979079497908,
+    "sapma": 0.0
+   },
+   "recall": {
+    "ort": 0.3333333333333333,
+    "sapma": 0.0
+   },
+   "f1": {
+    "ort": 0.1283783783783784,
+    "sapma": 0.0
+   },
+   "oran": 11.380952380952381,
+   "kosu": {
+    "1": {
+     "B": 239,
+     "C": 7,
+     "D": 19,
+     "precision": 0.0794979079497908,
+     "recall": 0.3333333333333333,
+     "f1": 0.1283783783783784,
+     "saniye": 64.967,
+     "cagri": 1,
+     "token": 35130
+    }
+   },
+   "cagri": 1.0,
+   "dakika": 1.0827833333333332,
+   "milyon_token": 0.03513
+  },
+  "ghl": {
+   "B": {
+    "ort": 3390.0,
+    "sapma": 0.0
+   },
+   "C": {
+    "ort": 8.0,
+    "sapma": 0.0
+   },
+   "D": {
+    "ort": 222.0,
+    "sapma": 0.0
+   },
+   "precision": {
+    "ort": 0.06548672566371681,
+    "sapma": 0.0
+   },
+   "recall": {
+    "ort": 0.38095238095238093,
+    "sapma": 0.0
+   },
+   "f1": {
+    "ort": 0.11176137436284689,
+    "sapma": 0.0
+   },
+   "oran": 161.42857142857142,
+   "kosu": {
+    "1": {
+     "B": 3390,
+     "C": 8,
+     "D": 222,
+     "precision": 0.06548672566371681,
+     "recall": 0.38095238095238093,
+     "f1": 0.11176137436284689,
+     "saniye": 893.967,
+     "cagri": 23,
+     "token": 633107
+    }
+   },
+   "cagri": 23.0,
+   "dakika": 14.89945,
+   "milyon_token": 0.633107
+  },
+  "ghl_f": {
+   "B": {
+    "ort": 3585.0,
+    "sapma": 0.0
+   },
+   "C": {
+    "ort": 8.0,
+    "sapma": 0.0
+   },
+   "D": {
+    "ort": 234.0,
+    "sapma": 0.0
+   },
+   "precision": {
+    "ort": 0.06527196652719665,
+    "sapma": 0.0
+   },
+   "recall": {
+    "ort": 0.38095238095238093,
+    "sapma": 0.0
+   },
+   "f1": {
+    "ort": 0.11144847294159671,
+    "sapma": 0.0
+   },
+   "oran": 170.71428571428572,
+   "kosu": {
+    "1": {
+     "B": 3585,
+     "C": 8,
+     "D": 234,
+     "precision": 0.06527196652719665,
+     "recall": 0.38095238095238093,
+     "f1": 0.11144847294159671,
+     "saniye": 927.55,
+     "cagri": 24,
+     "token": 659762
+    }
+   },
+   "cagri": 24.0,
+   "dakika": 15.459166666666667,
+   "milyon_token": 0.659762
+  },
+  "ghl_plus_tekil": {
+   "B": {
+    "ort": 1630.0,
+    "sapma": 0.0
+   },
+   "C": {
+    "ort": 8.0,
+    "sapma": 0.0
+   },
+   "D": {
+    "ort": 101.0,
+    "sapma": 0.0
+   },
+   "precision": {
+    "ort": 0.06196319018404908,
+    "sapma": 0.0
+   },
+   "recall": {
+    "ort": 0.38095238095238093,
+    "sapma": 0.0
+   },
+   "f1": {
+    "ort": 0.10658927511377878,
+    "sapma": 0.0
+   },
+   "oran": 77.61904761904762,
+   "kosu": {
+    "1": {
+     "B": 1630,
+     "C": 8,
+     "D": 101,
+     "precision": 0.06196319018404908,
+     "recall": 0.38095238095238093,
+     "f1": 0.10658927511377878,
+     "saniye": 927.55,
+     "cagri": 24,
+     "token": 659762
+    }
+   },
+   "cagri": 24.0,
+   "dakika": 15.459166666666667,
+   "milyon_token": 0.659762
+  },
+  "ghl_plus_dayanak": {
+   "B": {
+    "ort": 2871.0,
+    "sapma": 0.0
+   },
+   "C": {
+    "ort": 8.0,
+    "sapma": 0.0
+   },
+   "D": {
+    "ort": 184.0,
+    "sapma": 0.0
+   },
+   "precision": {
+    "ort": 0.0640891675374434,
+    "sapma": 0.0
+   },
+   "recall": {
+    "ort": 0.38095238095238093,
+    "sapma": 0.0
+   },
+   "f1": {
+    "ort": 0.10971973762671437,
+    "sapma": 0.0
+   },
+   "oran": 136.71428571428572,
+   "kosu": {
+    "1": {
+     "B": 2871,
+     "C": 8,
+     "D": 184,
+     "precision": 0.0640891675374434,
+     "recall": 0.38095238095238093,
+     "f1": 0.10971973762671437,
+     "saniye": 3067.4790000000003,
+     "cagri": 204,
+     "token": 4503975
+    }
+   },
+   "cagri": 204.0,
+   "dakika": 51.12465,
+   "milyon_token": 4.503975
+  },
+  "ghl_plus": {
+   "B": {
+    "ort": 1215.0,
+    "sapma": 0.0
+   },
+   "C": {
+    "ort": 8.0,
+    "sapma": 0.0
+   },
+   "D": {
+    "ort": 76.0,
+    "sapma": 0.0
+   },
+   "precision": {
+    "ort": 0.06255144032921811,
+    "sapma": 0.0
+   },
+   "recall": {
+    "ort": 0.38095238095238093,
+    "sapma": 0.0
+   },
+   "f1": {
+    "ort": 0.10745846588900672,
+    "sapma": 0.0
+   },
+   "oran": 57.857142857142854,
+   "kosu": {
+    "1": {
+     "B": 1215,
+     "C": 8,
+     "D": 76,
+     "precision": 0.06255144032921811,
+     "recall": 0.38095238095238093,
+     "f1": 0.10745846588900672,
+     "saniye": 2004.177,
+     "cagri": 106,
+     "token": 2432769
+    }
+   },
+   "cagri": 106.0,
+   "dakika": 33.40295,
+   "milyon_token": 2.432769
+  }
+ },
+ "egri": {
+  "zero_shot": {
+   "e60": {
+    "precision": 0.38493723849372385,
+    "recall": 0.47619047619047616,
+    "f1": 0.42572882924571953
+   },
+   "e65": {
+    "precision": 0.2175732217573222,
+    "recall": 0.42857142857142855,
+    "f1": 0.28862164662349676
+   },
+   "e70": {
+    "precision": 0.0794979079497908,
+    "recall": 0.3333333333333333,
+    "f1": 0.1283783783783784
+   },
+   "e75": {
+    "precision": 0.016736401673640166,
+    "recall": 0.09523809523809523,
+    "f1": 0.028469750889679714
+   },
+   "e80": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "ghl": {
+   "e60": {
+    "precision": 0.3852507374631268,
+    "recall": 0.6190476190476191,
+    "f1": 0.474935660736265
+   },
+   "e65": {
+    "precision": 0.1855457227138643,
+    "recall": 0.47619047619047616,
+    "f1": 0.2670402683139103
+   },
+   "e70": {
+    "precision": 0.06548672566371681,
+    "recall": 0.38095238095238093,
+    "f1": 0.11176137436284689
+   },
+   "e75": {
+    "precision": 0.017699115044247787,
+    "recall": 0.14285714285714285,
+    "f1": 0.031496062992125984
+   },
+   "e80": {
+    "precision": 0.0002949852507374631,
+    "recall": 0.047619047619047616,
+    "f1": 0.0005863383172090296
+   }
+  },
+  "ghl_f": {
+   "e60": {
+    "precision": 0.38605299860529985,
+    "recall": 0.6190476190476191,
+    "f1": 0.4755448069883308
+   },
+   "e65": {
+    "precision": 0.18633193863319386,
+    "recall": 0.47619047619047616,
+    "f1": 0.26785356269297084
+   },
+   "e70": {
+    "precision": 0.06527196652719665,
+    "recall": 0.38095238095238093,
+    "f1": 0.11144847294159671
+   },
+   "e75": {
+    "precision": 0.01701534170153417,
+    "recall": 0.14285714285714285,
+    "f1": 0.030408773678963108
+   },
+   "e80": {
+    "precision": 0.0002789400278940028,
+    "recall": 0.047619047619047616,
+    "f1": 0.0005546311702717692
+   }
+  },
+  "ghl_plus_tekil": {
+   "e60": {
+    "precision": 0.35337423312883437,
+    "recall": 0.6190476190476191,
+    "f1": 0.4499188848164394
+   },
+   "e65": {
+    "precision": 0.1754601226993865,
+    "recall": 0.47619047619047616,
+    "f1": 0.25643324666009143
+   },
+   "e70": {
+    "precision": 0.06196319018404908,
+    "recall": 0.38095238095238093,
+    "f1": 0.10658927511377878
+   },
+   "e75": {
+    "precision": 0.015337423312883436,
+    "recall": 0.14285714285714285,
+    "f1": 0.02770083102493075
+   },
+   "e80": {
+    "precision": 0.0006134969325153375,
+    "recall": 0.047619047619047616,
+    "f1": 0.0012113870381586917
+   }
+  },
+  "ghl_plus_dayanak": {
+   "e60": {
+    "precision": 0.37861372344130967,
+    "recall": 0.5714285714285714,
+    "f1": 0.4554548787513749
+   },
+   "e65": {
+    "precision": 0.1821664925113201,
+    "recall": 0.47619047619047616,
+    "f1": 0.2635225354596528
+   },
+   "e70": {
+    "precision": 0.0640891675374434,
+    "recall": 0.38095238095238093,
+    "f1": 0.10971973762671437
+   },
+   "e75": {
+    "precision": 0.017763845350052248,
+    "recall": 0.14285714285714285,
+    "f1": 0.03159851301115242
+   },
+   "e80": {
+    "precision": 0.00034831069313827936,
+    "recall": 0.047619047619047616,
+    "f1": 0.0006915629322268327
+   }
+  },
+  "ghl_plus": {
+   "e60": {
+    "precision": 0.35555555555555557,
+    "recall": 0.5714285714285714,
+    "f1": 0.4383561643835616
+   },
+   "e65": {
+    "precision": 0.17366255144032922,
+    "recall": 0.47619047619047616,
+    "f1": 0.25450817200410103
+   },
+   "e70": {
+    "precision": 0.06255144032921811,
+    "recall": 0.38095238095238093,
+    "f1": 0.10745846588900672
+   },
+   "e75": {
+    "precision": 0.01728395061728395,
+    "recall": 0.14285714285714285,
+    "f1": 0.03083700440528634
+   },
+   "e80": {
+    "precision": 0.0008230452674897119,
+    "recall": 0.047619047619047616,
+    "f1": 0.0016181229773462784
+   }
+  }
+ },
+ "eleme": {
+  "1": {
+   "girdi": 3585,
+   "tekrar": 1955,
+   "dayanak_yalniz_red": 714,
+   "ikisi_tekrar": 1955,
+   "ikisi_red": 415,
+   "son": 1215,
+   "karar_yok": 0
+  }
+ },
+ "tekrar_duyarlilik": {
+  "1": {
+   "0.85": 1090,
+   "0.9": 1630,
+   "0.95": 2394
+  }
+ },
+ "teknikler": {
+  "kosu_basina": {
+   "1": 22
+  },
+  "ortak": [
+   "Boundary value analysis",
+   "Branch condition combination testing",
+   "Branch condition testing",
+   "Branch testing",
+   "Cause-effect graphing",
+   "Classification tree method",
+   "Combinatorial test techniques (base choice)",
+   "Combinatorial test techniques (each choice)",
+   "Combinatorial test techniques (pairwise testing)",
+   "Data flow testing",
+   "Decision table testing",
+   "Decision testing",
+   "Equivalence partitioning",
+   "Error guessing",
+   "Exploratory testing",
+   "Modified condition/decision coverage (MC/DC)",
+   "Random testing",
+   "Scenario testing",
+   "State transition testing",
+   "Statement testing",
+   "Syntax testing",
+   "Use case testing"
+  ],
+  "dagilim_kosu1": {
+   "Exploratory testing": [
+    223,
+    76,
+    19,
+    21
+   ],
+   "Scenario testing": [
+    209,
+    89,
+    27,
+    11
+   ],
+   "Modified condition/decision coverage (MC/DC)": [
+    208,
+    58,
+    17,
+    16
+   ],
+   "Statement testing": [
+    207,
+    61,
+    13,
+    19
+   ],
+   "Branch condition combination testing": [
+    206,
+    56,
+    20,
+    14
+   ],
+   "Combinatorial test techniques (each choice)": [
+    202,
+    123,
+    32,
+    14
+   ],
+   "fonksiyon": [
+    195,
+    67,
+    1,
+    12
+   ],
+   "Cause-effect graphing": [
+    194,
+    81,
+    23,
+    15
+   ],
+   "Decision table testing": [
+    179,
+    98,
+    23,
+    12
+   ],
+   "Data flow testing": [
+    168,
+    72,
+    25,
+    11
+   ],
+   "Use case testing": [
+    163,
+    68,
+    21,
+    12
+   ],
+   "Decision testing": [
+    162,
+    56,
+    10,
+    10
+   ],
+   "Classification tree method": [
+    146,
+    106,
+    21,
+    14
+   ],
+   "Random testing": [
+    139,
+    48,
+    15,
+    8
+   ],
+   "Branch testing": [
+    138,
+    44,
+    6,
+    6
+   ],
+   "Error guessing": [
+    137,
+    29,
+    8,
+    10
+   ],
+   "Combinatorial test techniques (pairwise testing)": [
+    134,
+    75,
+    16,
+    7
+   ],
+   "Branch condition testing": [
+    129,
+    64,
+    18,
+    4
+   ],
+   "Equivalence partitioning": [
+    121,
+    116,
+    24,
+    7
+   ],
+   "Boundary value analysis": [
+    108,
+    86,
+    32,
+    5
+   ],
+   "Combinatorial test techniques (base choice)": [
+    107,
+    102,
+    23,
+    0
+   ],
+   "State transition testing": [
+    63,
+    29,
+    11,
+    5
+   ],
+   "Syntax testing": [
+    47,
+    26,
+    10,
+    1
+   ]
+  }
+ },
+ "uzunluk": {
+  "truth": 9.666666666666666,
+  "zero_shot": 15.263598326359833,
+  "ghl": 16.942477876106196,
+  "ghl_f": 16.89735006973501,
+  "ghl_plus_tekil": 17.213496932515337,
+  "ghl_plus_dayanak": 16.816788575409266,
+  "ghl_plus": 17.185185185185187
+ },
+ "truth_kapsama": {
+  "view-bookmarks": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.7031752208536678
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.7425150529596869
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.7425150529596869
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.7016282607211755
+   }
+  },
+  "add-bookmark": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.712107247889486
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.6899089523378208
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.6899089523378208
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.6899089523378208
+   }
+  },
+  "file-bookmark": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.6990791772869405
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.726099873389786
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.726099873389786
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.726099873389786
+   }
+  },
+  "create-bookmark": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.780877090916191
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.7956951526338185
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.7956951526338185
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.7695261675458384
+   }
+  },
+  "delete-bookmark": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.7175905881942898
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.7201279012332231
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.7201279012332231
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.7061616729532711
+   }
+  },
+  "add-delete-ptoolbar-bmark": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.7257233603824642
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.7155985369624898
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.7155985369624898
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.7155985369624898
+   }
+  },
+  "create-folder": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.5915722229985934
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.640579409574045
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.640579409574045
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.5939372531857188
+   }
+  },
+  "surf-bookmark": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.734116606728205
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.792629684401332
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.792629684401332
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.7896244176254397
+   }
+  },
+  "surf-all-bookmarks": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.5536804232909216
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.7430474019234462
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.7430474019234462
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.7430474019234462
+   }
+  },
+  "edit-properties": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.4527152591931678
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.49039968453775495
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.49039968453775495
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.46847021377586084
+   }
+  },
+  "delete-folder": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.5336653395545504
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.6852950261853606
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.6852950261853606
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.6852950261853606
+   }
+  },
+  "show-hide-folder": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.6515121651668563
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.6079679431954228
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.6243874135763008
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.6243874135763008
+   }
+  },
+  "create-delete-separator": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.5733560264010098
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.5740019444361022
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.5740019444361022
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.535663247359153
+   }
+  },
+  "save-state": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.4851430170266737
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.530568177564248
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.530568177564248
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.530568177564248
+   }
+  },
+  "view-properties": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.6092492667763201
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.6491233260786654
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.6491233260786654
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.6450731514093392
+   }
+  },
+  "custom-keywords": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.5327156995937268
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.5357555683891504
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.5357555683891504
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.5357555683891504
+   }
+  },
+  "sort-columns": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.42911056342828946
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.45399142869459175
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.45399142869459175
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.4481953503890489
+   }
+  },
+  "resize-columns": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.30185105429538667
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.49182601883137617
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.49182601883137617
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.4892567664071726
+   }
+  },
+  "show-hide-columns": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.34220465417626156
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.3927428365638722
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.3927428365638722
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.3927428365638722
+   }
+  },
+  "delete-multiple-bookmarks": {
+   "zero_shot": {
+    "kosu": 1,
+    "en_iyi": 0.7891769413686603
+   },
+   "ghl": {
+    "kosu": 1,
+    "en_iyi": 0.836093192152096
+   },
+   "ghl_f": {
+    "kosu": 1,
+    "en_iyi": 0.836093192152096
+   },
+   "ghl_plus": {
+    "kosu": 1,
+    "en_iyi": 0.836093192152096
+   }
+  },
+  "self-drop": {
+   "zero_shot": {
+    "kosu": 0,
+    "en_iyi": 0.40458781853430315
+   },
+   "ghl": {
+    "kosu": 0,
+    "en_iyi": 0.4098704758898646
+   },
+   "ghl_f": {
+    "kosu": 0,
+    "en_iyi": 0.4098704758898646
+   },
+   "ghl_plus": {
+    "kosu": 0,
+    "en_iyi": 0.4098704758898646
+   }
+  }
+ },
+ "en_yakin_truth": [
+  20,
+  15,
+  19
+ ],
+ "dayanak_red_esleseni": 25,
+ "turet": {
+  "azalma_ghl_plus": 0.6610878661087867,
+  "azalma_tekil": 0.5453277545327755,
+  "azalma_dayanak": 0.19916317991631804,
+  "ghl_f_ek_senaryo": 195.0,
+  "ghl_zero_oran": 14.184100418410042,
+  "ek_cagri_ghl_plus": 82.0,
+  "ek_dakika_ghl_plus": 17.94378333333333,
+  "ek_token_ghl_plus": 1.773007,
+  "ek_cagri_dayanak": 180.0,
+  "token_kat_ghl_plus": 3.687343314710456,
+  "tekrar_orani": 0.5453277545327755,
+  "dayanak_yalniz_orani": 0.199163179916318,
+  "ikisi_red_orani": 0.254601226993865,
+  "karar_yok_toplam": 0,
+  "d_c_ghl_f": 29.25,
+  "d_c_ghl_plus": 9.5,
+  "okuma_ghl_f": 170.71428571428572,
+  "okuma_ghl_plus": 57.857142857142854,
+  "teknik_ort": 22.0,
+  "teknik_min": 22,
+  "teknik_max": 22,
+  "teknik_ortak": 22,
+  "kosu_sayisi": 1,
+  "truth_hic_yok": 12,
+  "truth_hep_var_ghl_plus": 8,
+  "truth_en_iyi_ort_ghl_f": 0.6304884313483348
+ }
+}

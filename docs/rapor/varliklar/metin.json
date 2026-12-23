@@ -199,7 +199,176 @@
     ]
    ]
   },
-  "teknikler": {
+  "ek_truth": {
+   "baslik": "Deneyde kullanılan 21 truth senaryo (Mozilla \"Test Case Matrix for Bookmarks\" [@mozilla])",
+   "sutunlar": [
+    "No",
+    "Özellik",
+    "Senaryo açıklaması"
+   ],
+   "genislik": [
+    0.6,
+    2.4,
+    7
+   ],
+   "satirlar": [
+    [
+     "1",
+     "View Bookmarks",
+     "Verify that bookmarks appear at the standard(4) access points"
+    ],
+    [
+     "2",
+     "Add Bookmark",
+     "Verify that bookmarks are properly added to bookmarks file and appear in all access points."
+    ],
+    [
+     "3",
+     "File Bookmark",
+     "Add a new bookmark into a specific location within the bookmarks hierarchy."
+    ],
+    [
+     "4",
+     "Create new bookmark",
+     "Verify new bookmarks can be created (not added)."
+    ],
+    [
+     "5",
+     "Delete Bookmark",
+     "Verify that bookmarks are properly deleted from bookmarks file and disappear from all access points."
+    ],
+    [
+     "6",
+     "Add/Delete Personal Toolbar bookmark",
+     "Verify that items from the personal toolbar folder are properly added/deleted."
+    ],
+    [
+     "7",
+     "Create Folder",
+     "Verify new folder creation and nesting of new folders."
+    ],
+    [
+     "8",
+     "Surf Bookmark",
+     "Verify that double-clicking on a bookmark causes it to be launched in a browser window"
+    ],
+    [
+     "9",
+     "Surf All Bookmarks",
+     "Verify that there are no 'dead' default links."
+    ],
+    [
+     "10",
+     "Edit item properties",
+     "Verify that changes to an item are saved without loss of item integrity."
+    ],
+    [
+     "11",
+     "Delete Folder",
+     "Verify folder(s) are correctly deleted."
+    ],
+    [
+     "12",
+     "Show/Hide Folder",
+     "Verify that disclosure triangles/folder icons are in sync."
+    ],
+    [
+     "13",
+     "Create/Delete separator",
+     "Verify separators are properly added/deleted."
+    ],
+    [
+     "14",
+     "Save State",
+     "Verify that changes are saved over restart/crash"
+    ],
+    [
+     "15",
+     "View item properties",
+     "Verify that view properties works as appropriate for bookmarks, folders, and separators(negative)"
+    ],
+    [
+     "16",
+     "Custom Keywords",
+     "surf using user-defined 'custom keyword'."
+    ],
+    [
+     "17",
+     "Sort by columns",
+     "sort and reverse-sort per column"
+    ],
+    [
+     "18",
+     "Resize columns",
+     "Verify that columns are resizable to show/hide more of entries"
+    ],
+    [
+     "19",
+     "Show/Hide columns",
+     "Show and hide columns."
+    ],
+    [
+     "20",
+     "Delete multiple bookmarks",
+     "Verify that several bookmarks are deleted at one time."
+    ],
+    [
+     "21",
+     "Prevent bad drops",
+     "Verify that it is NOT possible to drop an item onto itself or its immediate parent or child"
+    ]
+   ]
+  },
+  "ek_dislanan": {
+   "baslik": "Truth kümesinden dışlanan test matrisi satırları",
+   "sutunlar": [
+    "Test adı (matristeki kimlik)",
+    "Dışlanma nedeni"
+   ],
+   "genislik": [
+    5,
+    5
+   ],
+   "satirlar": [
+    [
+     "rename-bookmark",
+     "Alt işlev \"not implemented\" olarak işaretli"
+    ],
+    [
+     "reorder-columns",
+     "Alt işlev \"not implemented\" olarak işaretli"
+    ],
+    [
+     "reorder-item",
+     "Açıklama hücresi boş"
+    ],
+    [
+     "reorder-hierarchy",
+     "Açıklama hücresi boş"
+    ],
+    [
+     "cut-undo-redo-items",
+     "Açıklama hücresi boş"
+    ],
+    [
+     "copy-paste-items",
+     "Açıklama hücresi boş"
+    ],
+    [
+     "paste-into-folder",
+     "Açıklama hücresi boş"
+    ],
+    [
+     "import-bookmarks",
+     "Açıklama hücresi boş"
+    ],
+    [
+     "export-bookmarks",
+     "Açıklama hücresi boş"
+    ]
+   ]
+  },
+  "teknik_turleri": {
    "baslik": "Gereksinim belgesinden uygulanabilen bazı test tasarım teknikleri [@iso29119_4; @ammann2016]",
    "sutunlar": [
     "Teknik",

@@ -4,7 +4,7 @@ Bu bölümde önce sistemin genel yapısı, ardından kullanılan veri, temel al
 
 ## Genel Yapı
 
-Geliştirilen sistem dört ana bileşenden oluşur (Şekil 2.1). *Üretim bileşeni*, gereksinim belgesini alıp seçilen yönteme göre büyük dil modelinden yüksek seviyeli test senaryoları ister. *Eleme bileşeni*, GHL-F'nin ürettiği senaryolara önerdiğimiz iki aşamalı eleme adımını uygular. *Ölçüm bileşeni*, üretilen senaryoları insan yazımı senaryolarla embedding benzerliği üzerinden karşılaştırır. *Deney ve arayüz bileşeni* ise bütün yöntemleri aynı veride tekrar tekrar çalıştırır, sonuçları dosyaya yazar ve bir web sayfasında gösterir.
+Geliştirilen sistem dört ana bileşenden oluşur (@@mimari). *Üretim bileşeni*, gereksinim belgesini alıp seçilen yönteme göre büyük dil modelinden yüksek seviyeli test senaryoları ister. *Eleme bileşeni*, GHL-F'nin ürettiği senaryolara önerdiğimiz iki aşamalı eleme adımını uygular. *Ölçüm bileşeni*, üretilen senaryoları insan yazımı senaryolarla embedding benzerliği üzerinden karşılaştırır. *Deney ve arayüz bileşeni* ise bütün yöntemleri aynı veride tekrar tekrar çalıştırır, sonuçları dosyaya yazar ve bir web sayfasında gösterir.
 
 [[SEKIL:mimari]]
 
@@ -16,7 +16,7 @@ Sonuçlarımızın temel aldığımız makaleyle aynı ölçekte yorumlanabilmes
 
 *Gereksinim belgesi* olarak Mozilla wiki'sindeki "Bookmarks Use Cases" sayfası kullanılmıştır. Sayfanın HTML içeriği indirilmiş, gezinme menüleri ve sayfa altlıkları gibi içerik dışı bölümler çıkarılmış ve geriye kalan ana metin düz metne dönüştürülmüştür (`tools/mozilla_veri.py`). Ortaya çıkan metin 8.146 kelimedir. Makale aynı sayfa için 4.078 kelime bildirmektedir [@masuda2026]; wiki sayfaları zamanla değiştiği ve makale kullandığı sürümün tarihini vermediği için sayfanın bugünkü sürümü kullanılmıştır. Belgenin uzun olması, modelin bütün belgeyi tek istemde işlemesi gerektiği anlamına gelir; bu durum özellikle zero-shot yöntemi için zorlayıcıdır.
 
-*Gerçek (truth) senaryolar* Mozilla'nın arşivindeki "Test Case Matrix for Bookmarks" sayfasından alınmıştır. Bu sayfada 30 satırlık bir test matrisi bulunur; her satırda bir test adı, ilgili özellik ve bir açıklama yer alır. Senaryoları ayıklarken önceden belirlenmiş tek bir kural uygulanmıştır: açıklaması boş olan satırlar ve "not implemented" (gerçekleştirilmedi) olarak işaretlenmiş satırlar dışarıda bırakılır. Bu kural sonucunda 21 senaryo kalmıştır. Makale bu özellik için 22 senaryo bildirir ancak sayım kuralını vermez. Açıklaması bulunan "Rename bookmark inline - not implemented" satırı da sayılsaydı sayı 22 olurdu. Henüz gerçekleştirilmemiş bir işlevi doğru cevap olarak kabul etmek mantıklı olmadığından bu satır dışarıda bırakılmış ve gerekçesiyle birlikte kayda geçirilmiştir (`data/mozilla/bookmarks/NOT.md`). Tablo 2.1 kullanılan veriyi özetlemektedir.
+*Gerçek (truth) senaryolar* Mozilla'nın arşivindeki "Test Case Matrix for Bookmarks" sayfasından alınmıştır. Bu sayfada 30 satırlık bir test matrisi bulunur; her satırda bir test adı, ilgili özellik ve bir açıklama yer alır. Senaryoları ayıklarken önceden belirlenmiş tek bir kural uygulanmıştır: açıklaması boş olan satırlar ve "not implemented" (gerçekleştirilmedi) olarak işaretlenmiş satırlar dışarıda bırakılır. Bu kural sonucunda 21 senaryo kalmıştır. Makale bu özellik için 22 senaryo bildirir ancak sayım kuralını vermez. Açıklaması bulunan "Rename bookmark inline - not implemented" satırı da sayılsaydı sayı 22 olurdu. Henüz gerçekleştirilmemiş bir işlevi doğru cevap olarak kabul etmek mantıklı olmadığından bu satır dışarıda bırakılmış ve gerekçesiyle birlikte kayda geçirilmiştir (`data/mozilla/bookmarks/NOT.md`). @@veri kullanılan veriyi özetlemektedir.
 
 [[TABLO:veri]]
 
@@ -24,7 +24,7 @@ Truth senaryolar oldukça kısa ve genel cümlelerdir; örneğin "Verify that bo
 
 ## Temel Yöntemler
 
-Karşılaştırmada makaledeki üç yöntem yeniden uygulanmıştır [@masuda2026]. Üç yöntemde de istem metinleri makaledeki İngilizce metinlerin aynısıdır; bu metinler `prompts/makale/` klasöründe saklanmaktadır (Şekil 2.2).
+Karşılaştırmada makaledeki üç yöntem yeniden uygulanmıştır [@masuda2026]. Üç yöntemde de istem metinleri makaledeki İngilizce metinlerin aynısıdır; bu metinler `prompts/makale/` klasöründe saklanmaktadır (@@istemler).
 
 *Zero-shot yöntemi* tek bir model çağrısından oluşur. Gereksinim belgesi isteme eklenir ve modelden normal ve hatalı durumları da kapsayan, olabildiğince çok test senaryosu çıkarması istenir. Bu yöntem, herhangi bir test tasarım bilgisi kullanılmadığında modelin ne üretebildiğini gösteren bir taban çizgisidir.
 
@@ -38,7 +38,7 @@ Makaledeki uygulamadan iki noktada ayrılınmıştır. Birincisi, makale ikinci 
 
 ## GHL+: Önerilen Eleme Adımı
 
-GHL+ yöntemi, GHL-F'nin ürettiği senaryolara üçüncü bir adım ekler. Bu adımın amacı, GHL-F'nin yüksek recall değerini olabildiğince korurken, test mühendisinin okumak zorunda kalacağı gereksiz senaryoları azaltmaktır. Eleme iki alt adımdan oluşur ve bu sırayla uygulanır: önce anlamsal tekilleştirme (3a), sonra dayanak kontrolü (3b). Şekil 2.3 GHL+ akışını göstermektedir.
+GHL+ yöntemi, GHL-F'nin ürettiği senaryolara üçüncü bir adım ekler. Bu adımın amacı, GHL-F'nin yüksek recall değerini olabildiğince korurken, test mühendisinin okumak zorunda kalacağı gereksiz senaryoları azaltmaktır. Eleme iki alt adımdan oluşur ve bu sırayla uygulanır: önce anlamsal tekilleştirme (3a), sonra dayanak kontrolü (3b). @@akis GHL+ akışını göstermektedir.
 
 [[SEKIL:akis]]
 
@@ -56,7 +56,7 @@ Algoritmanın karmaşıklığı, senaryo sayısı *n* olmak üzere en kötü dur
 
 Dil modelleri kaynak metinde bulunmayan bilgileri üretebilir [@ji2023]. Test senaryosu üretiminde bu, gereksinim belgesinde tanımlanmamış bir sınır değer, hata mesajı ya da özellik içeren senaryolar biçiminde ortaya çıkar. Dayanak kontrolü adımı bu senaryoları ayıklamayı amaçlar. Manakul ve arkadaşları halüsinasyonun modelin kendi çıktıları üzerinden saptanabileceğini göstermiştir [@manakul2023]; bizim durumumuzda kaynak belge zaten elimizde olduğundan, her senaryonun belgede dayanağı olup olmadığını doğrudan modele sormak daha basit ve açıklanabilir bir yoldur.
 
-Tekilleştirmeden sonra kalan senaryolar 20'şerli gruplara ayrılır. Her grup için hazırlanan istemde, gereksinim belgesi ve numaralandırılmış senaryo listesi birlikte verilir. Modelden her senaryo için, sınadığı davranışın belgede tanımlı olup olmadığını ya da belgeden doğrudan çıkıp çıkmadığını *evet* veya *hayır* olarak, kısa bir gerekçeyle bildirmesi istenir (Şekil 2.2). Yanıt da bir JSON şemasına bağlıdır: her karar senaryo numarası, mantıksal bir dayanak değeri ve gerekçe metninden oluşur. Dayanağı olmadığı bildirilen senaryolar elenir.
+Tekilleştirmeden sonra kalan senaryolar 20'şerli gruplara ayrılır. Her grup için hazırlanan istemde, gereksinim belgesi ve numaralandırılmış senaryo listesi birlikte verilir. Modelden her senaryo için, sınadığı davranışın belgede tanımlı olup olmadığını ya da belgeden doğrudan çıkıp çıkmadığını *evet* veya *hayır* olarak, kısa bir gerekçeyle bildirmesi istenir (@@istemler). Yanıt da bir JSON şemasına bağlıdır: her karar senaryo numarası, mantıksal bir dayanak değeri ve gerekçe metninden oluşur. Dayanağı olmadığı bildirilen senaryolar elenir.
 
 Bu adımda iki tasarım kararı önemlidir. Birincisi, grup boyutudur. Her senaryo için ayrı bir çağrı yapmak binlerce çağrı gerektirir ve çok yavaştır; bütün senaryoları tek çağrıda vermek ise modelin uzun listelerde bazı senaryoları atlamasına yol açabilir. 20'li gruplar bu iki uç arasında bir denge olarak seçilmiştir. İkincisi, eksik kararların nasıl ele alınacağıdır. Model bir senaryo için karar vermezse ya da geçersiz bir değer döndürürse senaryo *korunur*. Zheng ve arkadaşları, hakem olarak kullanılan dil modellerinin konum ve uzunluk yanlılığı gibi sistematik eğilimler gösterebildiğini bildirmiştir [@zheng2023]. Belirsiz durumda senaryoyu korumak, hakemin hatasının recall değerini düşürmesini önler; yani eleme adımı yalnızca modelin açıkça "dayanağı yok" dediği senaryoları atar.
 
