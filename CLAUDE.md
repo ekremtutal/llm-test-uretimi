@@ -4,7 +4,7 @@
 Hocanın verdiği makaledeki yöntemi (GHL / GHL-F) temel alıp **kendi iyileştirdiğimiz yöntemle** çalışan bir uygulama yapmak ve bunu 6 bölümlük bir raporla teslim etmek. Hocanın isteği: `docs/hoca-maili.md`. Makale: `docs/makale.pdf`.
 
 Teslim tarihi: (DOLDURULACAK)
-Ekip: Eren Yığmatepe, Ekrem Tutal (ve varsa diğerleri: DOLDURULACAK)
+Ekip: Eren Yığmatepe, Ekrem Tutal, Abdulsamet Çapar (Fırat Üniversitesi, Bilgisayar Mühendisliği). Proje danışmanı: Mehmet Karaköse.
 
 ## Makalenin özeti (kısa)
 - Problem: Gereksinim dokümanından yüksek seviyeli (high-level) test senaryolarını elle yazmak yavaş ve eksik kalıyor. RAG kurmak ise her alan için emek istiyor.
@@ -34,4 +34,4 @@ Ekip: Eren Yığmatepe, Ekrem Tutal (ve varsa diğerleri: DOLDURULACAK)
 
 ## Durum
 - Bitenler: GHL, GHL-F ve GHL+ (tekilleştirme + dayanak kontrolü) kodu ve testleri; Mozilla Bookmarks verisi; Claude Haiku + yerel Sentence-BERT ile 3 koşuluk deney (`deney/claude/`); web arayüzünde deney sayfası; Fırat şablonuna göre rapor (`docs/rapor/rapor.docx`, sayılar `tools/rapor/sonuclar.py` ile deney kayıtlarından üretilir).
-- Kalanlar: eşik civarı el kontrolü tablosunun ekipçe doldurulması (`deney/claude/esik_civari.md`); kapaktaki danışman adı ve teslim tarihi; bölüm adının (Yazılım Mühendisliği varsayıldı) teyidi; önsözün ekipçe yazılması; raporun ekipçe okunup kendi anlatımlarıyla düzenlenmesi; debsis'e yükleme ve hocaya gönderim (ekip onayıyla).
+- Kalanlar: eşik civarı el kontrolü tablosunun ekipçe doldurulması (`deney/claude/esik_civari.md`); kapaktaki teslim tarihi; önsözün ekipçe yazılması; raporun ekipçe okunup kendi anlatımlarıyla düzenlenmesi; debsis'e yükleme ve hocaya gönderim (ekip onayıyla).
