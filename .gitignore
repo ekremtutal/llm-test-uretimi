@@ -224,3 +224,5 @@ __marimo__/
 
 # Yerel model dosyalari
 .yerel-model/
+modeller/
+deney/claude/vektorler-*.json

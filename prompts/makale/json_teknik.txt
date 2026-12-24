@@ -1,0 +1,1 @@
+Answer only with JSON that matches the given schema. Put the name of each test design technique in the "teknikler" list.

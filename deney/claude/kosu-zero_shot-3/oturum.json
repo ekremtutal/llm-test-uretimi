@@ -1,0 +1,45 @@
+{
+  "baslangic_utc": "2026-12-23T13:47:12.706275+00:00",
+  "cagrilar": [
+    {
+      "ad": "zero_shot",
+      "saniye": 33.61,
+      "kullanim": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 17663,
+        "output_tokens": 8335,
+        "output_tokens_details": {
+          "thinking_tokens": 538
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8335,
+            "cache_read_input_tokens": 17663,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null,
+        "modelVersion": "claude-haiku-5-5",
+        "finishReason": "tool_use"
+      }
+    }
+  ]
+}

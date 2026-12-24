@@ -1,0 +1,1608 @@
+{
+ "tablolar": {
+  "ana": {
+   "baslik": "Yöntemlerin θ = 0,7 eşiğindeki sonuçları (3 koşunun ortalaması ± standart sapma, A = 21)",
+   "sutunlar": [
+    "Yöntem",
+    "B (üretilen)",
+    "C (eşleşen truth)",
+    "D (eşleşen üretilen)",
+    "B/A",
+    "Precision",
+    "Recall",
+    "F1"
+   ],
+   "genislik": [
+    3.2,
+    1.7,
+    1.7,
+    1.7,
+    1,
+    1.7,
+    1.7,
+    1.7
+   ],
+   "satirlar": [
+    [
+     "Zero-shot",
+     "208,7 ± 30,5",
+     "5,3 ± 1,5",
+     "16,7 ± 3,2",
+     "9,9",
+     "0,080 ± 0,007",
+     "0,254 ± 0,073",
+     "0,120 ± 0,013"
+    ],
+    [
+     "GHL",
+     "3957,0 ± 495,4",
+     "7,3 ± 1,2",
+     "251,0 ± 28,1",
+     "188,4",
+     "0,064 ± 0,003",
+     "0,349 ± 0,055",
+     "0,107 ± 0,004"
+    ],
+    [
+     "GHL-F",
+     "4125,7 ± 470,1",
+     "7,3 ± 1,2",
+     "263,7 ± 27,8",
+     "196,5",
+     "0,064 ± 0,002",
+     "0,349 ± 0,055",
+     "0,108 ± 0,003"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "1905,0 ± 254,1",
+     "7,3 ± 1,2",
+     "106,0 ± 5,0",
+     "90,7",
+     "0,056 ± 0,006",
+     "0,349 ± 0,055",
+     "0,096 ± 0,009"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "3247,0 ± 329,8",
+     "7,0 ± 1,0",
+     "198,0 ± 17,8",
+     "154,6",
+     "0,061 ± 0,004",
+     "0,333 ± 0,048",
+     "0,103 ± 0,006"
+    ],
+    [
+     "GHL+",
+     "1394,0 ± 162,7",
+     "7,0 ± 1,0",
+     "76,7 ± 3,1",
+     "66,4",
+     "0,056 ± 0,007",
+     "0,333 ± 0,048",
+     "0,095 ± 0,012"
+    ]
+   ]
+  },
+  "kosular": {
+   "baslik": "Her koşunun ayrı sonuçları (θ = 0,7)",
+   "sutunlar": [
+    "Yöntem",
+    "Koşu",
+    "B",
+    "C",
+    "D",
+    "Precision",
+    "Recall",
+    "F1"
+   ],
+   "genislik": [
+    3.4,
+    1,
+    1.2,
+    1.2,
+    1.2,
+    1.6,
+    1.6,
+    1.6
+   ],
+   "satirlar": [
+    [
+     "Zero-shot",
+     "1",
+     "239",
+     "7",
+     "19",
+     "0,079",
+     "0,333",
+     "0,128"
+    ],
+    [
+     "Zero-shot",
+     "2",
+     "209",
+     "5",
+     "18",
+     "0,086",
+     "0,238",
+     "0,126"
+    ],
+    [
+     "Zero-shot",
+     "3",
+     "178",
+     "4",
+     "13",
+     "0,073",
+     "0,190",
+     "0,106"
+    ],
+    [
+     "GHL",
+     "1",
+     "3390",
+     "8",
+     "222",
+     "0,065",
+     "0,381",
+     "0,112"
+    ],
+    [
+     "GHL",
+     "2",
+     "4306",
+     "6",
+     "278",
+     "0,065",
+     "0,286",
+     "0,105"
+    ],
+    [
+     "GHL",
+     "3",
+     "4175",
+     "8",
+     "253",
+     "0,061",
+     "0,381",
+     "0,105"
+    ],
+    [
+     "GHL-F",
+     "1",
+     "3585",
+     "8",
+     "234",
+     "0,065",
+     "0,381",
+     "0,111"
+    ],
+    [
+     "GHL-F",
+     "2",
+     "4438",
+     "6",
+     "289",
+     "0,065",
+     "0,286",
+     "0,106"
+    ],
+    [
+     "GHL-F",
+     "3",
+     "4354",
+     "8",
+     "268",
+     "0,062",
+     "0,381",
+     "0,106"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "1",
+     "1630",
+     "8",
+     "101",
+     "0,062",
+     "0,381",
+     "0,107"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "2",
+     "1954",
+     "6",
+     "111",
+     "0,057",
+     "0,286",
+     "0,095"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "3",
+     "2131",
+     "8",
+     "106",
+     "0,050",
+     "0,381",
+     "0,088"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "1",
+     "2871",
+     "8",
+     "184",
+     "0,064",
+     "0,381",
+     "0,110"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "2",
+     "3487",
+     "6",
+     "218",
+     "0,063",
+     "0,286",
+     "0,103"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "3",
+     "3383",
+     "7",
+     "192",
+     "0,057",
+     "0,333",
+     "0,097"
+    ],
+    [
+     "GHL+",
+     "1",
+     "1215",
+     "8",
+     "76",
+     "0,063",
+     "0,381",
+     "0,107"
+    ],
+    [
+     "GHL+",
+     "2",
+     "1434",
+     "6",
+     "80",
+     "0,056",
+     "0,286",
+     "0,093"
+    ],
+    [
+     "GHL+",
+     "3",
+     "1533",
+     "7",
+     "74",
+     "0,048",
+     "0,333",
+     "0,084"
+    ]
+   ]
+  },
+  "maliyet": {
+   "baslik": "Yöntemlerin model çağrısı sayısı, toplam çağrı süresi ve token kullanımı (koşu ortalaması)",
+   "sutunlar": [
+    "Yöntem",
+    "Model çağrısı",
+    "Çağrı süresi (dk)",
+    "Token (milyon)",
+    "Senaryo başına süre (sn)"
+   ],
+   "genislik": [
+    3.4,
+    1.8,
+    1.8,
+    1.8,
+    2
+   ],
+   "satirlar": [
+    [
+     "Zero-shot",
+     "1,0",
+     "0,8",
+     "0,03",
+     "0,23"
+    ],
+    [
+     "GHL",
+     "27,7",
+     "17,2",
+     "0,75",
+     "0,26"
+    ],
+    [
+     "GHL-F",
+     "28,7",
+     "17,8",
+     "0,77",
+     "0,26"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "28,7",
+     "17,8",
+     "0,77",
+     "0,56"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "235,3",
+     "58,6",
+     "5,19",
+     "1,08"
+    ],
+    [
+     "GHL+",
+     "124,3",
+     "38,8",
+     "2,85",
+     "1,67"
+    ]
+   ],
+   "not": "Süre, model çağrılarının kendi sürelerinin toplamıdır; paralel çalıştırma nedeniyle duvar saati süresi daha kısadır. GHL+ biçimlerine GHL-F'nin çağrıları da dahildir. Embedding süresi dahil değildir."
+  },
+  "esik_recall": {
+   "baslik": "Eşleşme eşiğine (θ) göre Recall değerleri (koşu ortalaması)",
+   "sutunlar": [
+    "Yöntem",
+    "θ = 0,60",
+    "θ = 0,65",
+    "θ = 0,70",
+    "θ = 0,75",
+    "θ = 0,80"
+   ],
+   "genislik": [
+    3.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4
+   ],
+   "satirlar": [
+    [
+     "Zero-shot",
+     "0,444",
+     "0,317",
+     "0,254",
+     "0,079",
+     "0,032"
+    ],
+    [
+     "GHL",
+     "0,635",
+     "0,476",
+     "0,349",
+     "0,175",
+     "0,063"
+    ],
+    [
+     "GHL-F",
+     "0,635",
+     "0,476",
+     "0,349",
+     "0,175",
+     "0,063"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "0,635",
+     "0,460",
+     "0,349",
+     "0,159",
+     "0,063"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "0,587",
+     "0,460",
+     "0,333",
+     "0,175",
+     "0,063"
+    ],
+    [
+     "GHL+",
+     "0,571",
+     "0,444",
+     "0,333",
+     "0,159",
+     "0,063"
+    ]
+   ]
+  },
+  "esik_precision": {
+   "baslik": "Eşleşme eşiğine (θ) göre Precision değerleri (koşu ortalaması)",
+   "sutunlar": [
+    "Yöntem",
+    "θ = 0,60",
+    "θ = 0,65",
+    "θ = 0,70",
+    "θ = 0,75",
+    "θ = 0,80"
+   ],
+   "genislik": [
+    3.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4
+   ],
+   "satirlar": [
+    [
+     "Zero-shot",
+     "0,405",
+     "0,197",
+     "0,080",
+     "0,017",
+     "0,003"
+    ],
+    [
+     "GHL",
+     "0,374",
+     "0,175",
+     "0,064",
+     "0,017",
+     "0,001"
+    ],
+    [
+     "GHL-F",
+     "0,375",
+     "0,177",
+     "0,064",
+     "0,017",
+     "0,001"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "0,333",
+     "0,160",
+     "0,056",
+     "0,013",
+     "0,001"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "0,365",
+     "0,171",
+     "0,061",
+     "0,016",
+     "0,001"
+    ],
+    [
+     "GHL+",
+     "0,328",
+     "0,156",
+     "0,056",
+     "0,013",
+     "0,001"
+    ]
+   ]
+  },
+  "esik_f1": {
+   "baslik": "Eşleşme eşiğine (θ) göre F1 değerleri (koşu ortalaması)",
+   "sutunlar": [
+    "Yöntem",
+    "θ = 0,60",
+    "θ = 0,65",
+    "θ = 0,70",
+    "θ = 0,75",
+    "θ = 0,80"
+   ],
+   "genislik": [
+    3.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4
+   ],
+   "satirlar": [
+    [
+     "Zero-shot",
+     "0,423",
+     "0,238",
+     "0,120",
+     "0,028",
+     "0,006"
+    ],
+    [
+     "GHL",
+     "0,470",
+     "0,256",
+     "0,107",
+     "0,031",
+     "0,002"
+    ],
+    [
+     "GHL-F",
+     "0,471",
+     "0,258",
+     "0,108",
+     "0,030",
+     "0,002"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "0,437",
+     "0,237",
+     "0,096",
+     "0,025",
+     "0,002"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "0,450",
+     "0,249",
+     "0,103",
+     "0,030",
+     "0,001"
+    ],
+    [
+     "GHL+",
+     "0,417",
+     "0,231",
+     "0,095",
+     "0,024",
+     "0,002"
+    ]
+   ]
+  },
+  "eleme": {
+   "baslik": "GHL+ eleme adımlarının her koşuda elediği senaryo sayıları",
+   "sutunlar": [
+    "Koşu",
+    "GHL-F çıktısı",
+    "Tekilleştirme ile elenen",
+    "Yalnız dayanak ile elenen",
+    "GHL+'da dayanak ile elenen*",
+    "GHL+ sonunda kalan",
+    "Karar verilmeyen"
+   ],
+   "genislik": [
+    0.8,
+    1.4,
+    1.9,
+    1.9,
+    1.9,
+    1.9,
+    1.4
+   ],
+   "satirlar": [
+    [
+     "1",
+     "3585",
+     "1955 (%54,5)",
+     "714 (%19,9)",
+     "415 (%25,5)",
+     "1215 (%33,9)",
+     "0"
+    ],
+    [
+     "2",
+     "4438",
+     "2484 (%56,0)",
+     "951 (%21,4)",
+     "520 (%26,6)",
+     "1434 (%32,3)",
+     "0"
+    ],
+    [
+     "3",
+     "4354",
+     "2223 (%51,1)",
+     "971 (%22,3)",
+     "598 (%28,1)",
+     "1533 (%35,2)",
+     "0"
+    ]
+   ],
+   "not": "* Yüzde, tekilleştirmeden sonra kalan senaryolara göredir. Diğer yüzdeler GHL-F çıktısına göredir."
+  },
+  "tekrar_duyarlilik": {
+   "baslik": "Tekrar eşiği τ'nun tekilleştirmeden sonra kalan senaryo sayısına etkisi (GHL-F çıktısı)",
+   "sutunlar": [
+    "Koşu",
+    "GHL-F çıktısı",
+    "τ = 0,85",
+    "τ = 0,90",
+    "τ = 0,95"
+   ],
+   "genislik": [
+    1,
+    1.6,
+    1.6,
+    1.6,
+    1.6
+   ],
+   "satirlar": [
+    [
+     "1",
+     "3585",
+     "1090",
+     "1630",
+     "2394"
+    ],
+    [
+     "2",
+     "4438",
+     "1294",
+     "1954",
+     "2945"
+    ],
+    [
+     "3",
+     "4354",
+     "1472",
+     "2131",
+     "3027"
+    ]
+   ]
+  },
+  "teknik_dagilim": {
+   "baslik": "1. koşuda GHL-F senaryolarının kaynağa (teknik) göre dağılımı",
+   "sutunlar": [
+    "Kaynak (model tarafından adlandırılan teknik)",
+    "Üretilen",
+    "Tekilleştirmeden sonra",
+    "Dayanak ile elenen",
+    "Truth ile eşleşen (θ = 0,7)"
+   ],
+   "genislik": [
+    4.6,
+    1.3,
+    1.6,
+    1.5,
+    1.7
+   ],
+   "satirlar": [
+    [
+     "Exploratory testing",
+     "223",
+     "76",
+     "19",
+     "21"
+    ],
+    [
+     "Scenario testing",
+     "209",
+     "89",
+     "27",
+     "11"
+    ],
+    [
+     "Modified condition/decision coverage (MC/DC)",
+     "208",
+     "58",
+     "17",
+     "16"
+    ],
+    [
+     "Statement testing",
+     "207",
+     "61",
+     "13",
+     "19"
+    ],
+    [
+     "Branch condition combination testing",
+     "206",
+     "56",
+     "20",
+     "14"
+    ],
+    [
+     "Combinatorial test techniques (each choice)",
+     "202",
+     "123",
+     "32",
+     "14"
+    ],
+    [
+     "Fonksiyon kombinasyonları (GHL-F istemi)",
+     "195",
+     "67",
+     "1",
+     "12"
+    ],
+    [
+     "Cause-effect graphing",
+     "194",
+     "81",
+     "23",
+     "15"
+    ],
+    [
+     "Decision table testing",
+     "179",
+     "98",
+     "23",
+     "12"
+    ],
+    [
+     "Data flow testing",
+     "168",
+     "72",
+     "25",
+     "11"
+    ],
+    [
+     "Use case testing",
+     "163",
+     "68",
+     "21",
+     "12"
+    ],
+    [
+     "Decision testing",
+     "162",
+     "56",
+     "10",
+     "10"
+    ],
+    [
+     "Classification tree method",
+     "146",
+     "106",
+     "21",
+     "14"
+    ],
+    [
+     "Random testing",
+     "139",
+     "48",
+     "15",
+     "8"
+    ],
+    [
+     "Branch testing",
+     "138",
+     "44",
+     "6",
+     "6"
+    ],
+    [
+     "Error guessing",
+     "137",
+     "29",
+     "8",
+     "10"
+    ],
+    [
+     "Combinatorial test techniques (pairwise testing)",
+     "134",
+     "75",
+     "16",
+     "7"
+    ],
+    [
+     "Branch condition testing",
+     "129",
+     "64",
+     "18",
+     "4"
+    ],
+    [
+     "Equivalence partitioning",
+     "121",
+     "116",
+     "24",
+     "7"
+    ],
+    [
+     "Boundary value analysis",
+     "108",
+     "86",
+     "32",
+     "5"
+    ],
+    [
+     "Combinatorial test techniques (base choice)",
+     "107",
+     "102",
+     "23",
+     "0"
+    ],
+    [
+     "State transition testing",
+     "63",
+     "29",
+     "11",
+     "5"
+    ],
+    [
+     "Syntax testing",
+     "47",
+     "26",
+     "10",
+     "1"
+    ]
+   ]
+  },
+  "teknik_kosular": {
+   "baslik": "GHL'nin ilk adımında modelin listelediği teknikler ve her koşuda bu teknikten üretilen senaryo sayısı (– : o koşuda listelenmedi)",
+   "sutunlar": [
+    "Teknik (modelin yazdığı adıyla)",
+    "1. koşu",
+    "2. koşu",
+    "3. koşu"
+   ],
+   "genislik": [
+    5.5,
+    1.3,
+    1.3,
+    1.3
+   ],
+   "satirlar": [
+    [
+     "Equivalence partitioning",
+     "121",
+     "205",
+     "169"
+    ],
+    [
+     "Boundary value analysis",
+     "108",
+     "148",
+     "103"
+    ],
+    [
+     "Classification tree method",
+     "146",
+     "142",
+     "208"
+    ],
+    [
+     "Combinatorial test techniques (pairwise testing)",
+     "134",
+     "–",
+     "–"
+    ],
+    [
+     "Combinatorial test techniques (each choice)",
+     "202",
+     "–",
+     "–"
+    ],
+    [
+     "Combinatorial test techniques (base choice)",
+     "107",
+     "–",
+     "–"
+    ],
+    [
+     "Decision table testing",
+     "179",
+     "84",
+     "85"
+    ],
+    [
+     "Cause-effect graphing",
+     "194",
+     "184",
+     "110"
+    ],
+    [
+     "State transition testing",
+     "63",
+     "60",
+     "69"
+    ],
+    [
+     "Scenario testing",
+     "209",
+     "145",
+     "204"
+    ],
+    [
+     "Use case testing",
+     "163",
+     "198",
+     "156"
+    ],
+    [
+     "Syntax testing",
+     "47",
+     "142",
+     "73"
+    ],
+    [
+     "Random testing",
+     "139",
+     "190",
+     "136"
+    ],
+    [
+     "Error guessing",
+     "137",
+     "168",
+     "212"
+    ],
+    [
+     "Exploratory testing",
+     "223",
+     "259",
+     "221"
+    ],
+    [
+     "Statement testing",
+     "207",
+     "141",
+     "201"
+    ],
+    [
+     "Branch testing",
+     "138",
+     "179",
+     "101"
+    ],
+    [
+     "Decision testing",
+     "162",
+     "151",
+     "112"
+    ],
+    [
+     "Branch condition testing",
+     "129",
+     "109",
+     "134"
+    ],
+    [
+     "Branch condition combination testing",
+     "206",
+     "147",
+     "90"
+    ],
+    [
+     "Modified condition/decision coverage (MC/DC)",
+     "208",
+     "124",
+     "–"
+    ],
+    [
+     "Data flow testing",
+     "168",
+     "181",
+     "129"
+    ],
+    [
+     "Combinatorial testing - pairwise testing",
+     "–",
+     "145",
+     "–"
+    ],
+    [
+     "Combinatorial testing - each choice",
+     "–",
+     "203",
+     "–"
+    ],
+    [
+     "Combinatorial testing - base choice",
+     "–",
+     "83",
+     "–"
+    ],
+    [
+     "Combinatorial testing - all combinations",
+     "–",
+     "141",
+     "–"
+    ],
+    [
+     "User story testing",
+     "–",
+     "148",
+     "–"
+    ],
+    [
+     "Requirements-based testing",
+     "–",
+     "233",
+     "201"
+    ],
+    [
+     "Checklist-based testing",
+     "–",
+     "125",
+     "–"
+    ],
+    [
+     "Metamorphic testing",
+     "–",
+     "110",
+     "127"
+    ],
+    [
+     "Process cycle testing",
+     "–",
+     "161",
+     "112"
+    ],
+    [
+     "Combinatorial testing",
+     "–",
+     "–",
+     "109"
+    ],
+    [
+     "All combinations",
+     "–",
+     "–",
+     "158"
+    ],
+    [
+     "Pairwise testing",
+     "–",
+     "–",
+     "122"
+    ],
+    [
+     "Each choice",
+     "–",
+     "–",
+     "119"
+    ],
+    [
+     "Base choice",
+     "–",
+     "–",
+     "100"
+    ],
+    [
+     "Modified condition/decision coverage",
+     "–",
+     "–",
+     "225"
+    ],
+    [
+     "Model-based testing",
+     "–",
+     "–",
+     "108"
+    ],
+    [
+     "Property-based testing",
+     "–",
+     "–",
+     "100"
+    ],
+    [
+     "Attack-based testing",
+     "–",
+     "–",
+     "181"
+    ]
+   ]
+  },
+  "uzunluk": {
+   "baslik": "Senaryo açıklamalarının kelime sayısı (bütün koşular)",
+   "sutunlar": [
+    "Küme",
+    "Senaryo sayısı",
+    "Ortalama kelime",
+    "Ortanca kelime"
+   ],
+   "genislik": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "satirlar": [
+    [
+     "Truth (insan yazımı)",
+     "21",
+     "9,7",
+     "9,0"
+    ],
+    [
+     "Zero-shot",
+     "626",
+     "16,4",
+     "16,0"
+    ],
+    [
+     "GHL",
+     "11871",
+     "17,2",
+     "17,0"
+    ],
+    [
+     "GHL-F",
+     "12377",
+     "17,2",
+     "17,0"
+    ],
+    [
+     "GHL+ (yalnız tekilleştirme)",
+     "5715",
+     "17,7",
+     "17,0"
+    ],
+    [
+     "GHL+ (yalnız dayanak)",
+     "9741",
+     "17,1",
+     "17,0"
+    ],
+    [
+     "GHL+",
+     "4182",
+     "17,6",
+     "17,0"
+    ]
+   ]
+  },
+  "truth_kapsama": {
+   "baslik": "Truth senaryoların yöntemlere göre karşılanması: eşleşilen koşu sayısı ve (parantez içinde) koşulardaki en yüksek kosinüs benzerliği",
+   "sutunlar": [
+    "No",
+    "Truth senaryo (Mozilla arşivi)",
+    "Zero-shot",
+    "GHL",
+    "GHL-F",
+    "GHL+"
+   ],
+   "genislik": [
+    0.6,
+    5.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4
+   ],
+   "satirlar": [
+    [
+     "1",
+     "Verify that bookmarks appear at the standard(4) access points",
+     "1/3 (0,70)",
+     "2/3 (0,74)",
+     "2/3 (0,74)",
+     "2/3 (0,71)"
+    ],
+    [
+     "2",
+     "Verify that bookmarks are properly added to bookmarks file and appear in all access points.",
+     "1/3 (0,71)",
+     "0/3 (0,69)",
+     "0/3 (0,69)",
+     "0/3 (0,69)"
+    ],
+    [
+     "3",
+     "Add a new bookmark into a specific location within the bookmarks hierarchy.",
+     "1/3 (0,71)",
+     "3/3 (0,73)",
+     "3/3 (0,73)",
+     "3/3 (0,73)"
+    ],
+    [
+     "4",
+     "Verify new bookmarks can be created (not added).",
+     "3/3 (0,78)",
+     "3/3 (0,81)",
+     "3/3 (0,81)",
+     "3/3 (0,80)"
+    ],
+    [
+     "5",
+     "Verify that bookmarks are properly deleted from bookmarks file and disappear from all access points.",
+     "1/3 (0,72)",
+     "2/3 (0,74)",
+     "2/3 (0,74)",
+     "2/3 (0,74)"
+    ],
+    [
+     "6",
+     "Verify that items from the personal toolbar folder are properly added/deleted.",
+     "1/3 (0,73)",
+     "3/3 (0,78)",
+     "3/3 (0,78)",
+     "3/3 (0,74)"
+    ],
+    [
+     "7",
+     "Verify new folder creation and nesting of new folders.",
+     "0/3 (0,60)",
+     "0/3 (0,64)",
+     "0/3 (0,64)",
+     "0/3 (0,60)"
+    ],
+    [
+     "8",
+     "Verify that double-clicking on a bookmark causes it to be launched in a browser window",
+     "3/3 (0,73)",
+     "3/3 (0,79)",
+     "3/3 (0,79)",
+     "3/3 (0,79)"
+    ],
+    [
+     "9",
+     "Verify that there are no 'dead' default links.",
+     "2/3 (0,75)",
+     "2/3 (0,76)",
+     "2/3 (0,76)",
+     "2/3 (0,76)"
+    ],
+    [
+     "10",
+     "Verify that changes to an item are saved without loss of item integrity.",
+     "0/3 (0,46)",
+     "0/3 (0,56)",
+     "0/3 (0,56)",
+     "0/3 (0,56)"
+    ],
+    [
+     "11",
+     "Verify folder(s) are correctly deleted.",
+     "0/3 (0,59)",
+     "1/3 (0,72)",
+     "1/3 (0,72)",
+     "0/3 (0,69)"
+    ],
+    [
+     "12",
+     "Verify that disclosure triangles/folder icons are in sync.",
+     "0/3 (0,65)",
+     "0/3 (0,67)",
+     "0/3 (0,67)",
+     "0/3 (0,62)"
+    ],
+    [
+     "13",
+     "Verify separators are properly added/deleted.",
+     "0/3 (0,57)",
+     "0/3 (0,62)",
+     "0/3 (0,62)",
+     "0/3 (0,55)"
+    ],
+    [
+     "14",
+     "Verify that changes are saved over restart/crash",
+     "0/3 (0,49)",
+     "0/3 (0,56)",
+     "0/3 (0,56)",
+     "0/3 (0,55)"
+    ],
+    [
+     "15",
+     "Verify that view properties works as appropriate for bookmarks, folders, and separators(negative)",
+     "0/3 (0,63)",
+     "0/3 (0,65)",
+     "0/3 (0,65)",
+     "0/3 (0,65)"
+    ],
+    [
+     "16",
+     "surf using user-defined 'custom keyword'.",
+     "0/3 (0,53)",
+     "0/3 (0,54)",
+     "0/3 (0,54)",
+     "0/3 (0,54)"
+    ],
+    [
+     "17",
+     "sort and reverse-sort per column",
+     "0/3 (0,45)",
+     "0/3 (0,46)",
+     "0/3 (0,46)",
+     "0/3 (0,45)"
+    ],
+    [
+     "18",
+     "Verify that columns are resizable to show/hide more of entries",
+     "0/3 (0,33)",
+     "0/3 (0,49)",
+     "0/3 (0,49)",
+     "0/3 (0,49)"
+    ],
+    [
+     "19",
+     "Show and hide columns.",
+     "0/3 (0,36)",
+     "0/3 (0,53)",
+     "0/3 (0,53)",
+     "0/3 (0,53)"
+    ],
+    [
+     "20",
+     "Verify that several bookmarks are deleted at one time.",
+     "3/3 (0,87)",
+     "3/3 (0,84)",
+     "3/3 (0,84)",
+     "3/3 (0,84)"
+    ],
+    [
+     "21",
+     "Verify that it is NOT possible to drop an item onto itself or its immediate parent or child",
+     "0/3 (0,40)",
+     "0/3 (0,46)",
+     "0/3 (0,46)",
+     "0/3 (0,44)"
+    ]
+   ]
+  },
+  "en_yakin": {
+   "baslik": "Üç truth senaryo için yöntemlerin 1. koşuda ürettiği en yakın senaryolar (en iyi, ortanca ve en kötü karşılanan truth senaryo)",
+   "sutunlar": [
+    "",
+    "Senaryo",
+    "Benzerlik"
+   ],
+   "genislik": [
+    1.8,
+    7.4,
+    1.3
+   ],
+   "satirlar": [
+    [
+     "Truth 20",
+     "Verify that several bookmarks are deleted at one time.",
+     ""
+    ],
+    [
+     "Zero-shot",
+     "Verify that bookmarks not visited within a chosen period can be listed for cleanup.",
+     "0,789"
+    ],
+    [
+     "GHL-F",
+     "Verify that Command+Delete with no selection in the Bookmarks Manager does nothing.",
+     "0,836"
+    ],
+    [
+     "GHL+",
+     "Verify that Command+Delete with no selection in the Bookmarks Manager does nothing.",
+     "0,836"
+    ],
+    [
+     "Truth 12",
+     "Verify that disclosure triangles/folder icons are in sync.",
+     ""
+    ],
+    [
+     "Zero-shot",
+     "Verify that folders on the personal toolbar display their names without a folder icon.",
+     "0,652"
+    ],
+    [
+     "GHL-F",
+     "Verify that folder names on the personal toolbar are visually distinguishable from adjacent folders and bookmarks.",
+     "0,624"
+    ],
+    [
+     "GHL+",
+     "Verify that folder names on the personal toolbar are visually distinguishable from adjacent folders and bookmarks.",
+     "0,624"
+    ],
+    [
+     "Truth 17",
+     "sort and reverse-sort per column",
+     ""
+    ],
+    [
+     "Zero-shot",
+     "Verify that sorting a folder sorts each section separated by separators independently.",
+     "0,429"
+    ],
+    [
+     "GHL-F",
+     "Verify that sorting a folder with separators sorts each section independently.",
+     "0,454"
+    ],
+    [
+     "GHL+",
+     "Verify that sorting a folder containing separators sorts each section separately.",
+     "0,448"
+    ]
+   ]
+  },
+  "tekrar_ornek": {
+   "baslik": "1. koşuda anlamsal tekilleştirmenin elediği senaryolardan örnekler (benzerliğe göre aralıklı seçilmiştir)",
+   "sutunlar": [
+    "Benzerlik",
+    "Elenen senaryo",
+    "Korunan benzer senaryo"
+   ],
+   "genislik": [
+    1.2,
+    5,
+    5
+   ],
+   "satirlar": [
+    [
+     "1,000",
+     "Verify that profile://.. resolves to the parent folder of the profile folder. [Classification tree method]",
+     "Verify that profile://.. resolves to the parent folder of the profile folder. [Boundary value analysis]"
+    ],
+    [
+     "0,979",
+     "Verify that the Next unread button is disabled or indicates nothing when no unread items exist. [Scenario testing]",
+     "Verify that the Next Unread button shows zero or is disabled when no unread items exist. [Classification tree method]"
+    ],
+    [
+     "0,959",
+     "Verify that the Bookmark this page and Manage Bookmarks items stay fixed at the top of the Bookmarks menu when scrolling. [fonksiyon kombinasyonu]",
+     "Verify that the Bookmarks menu keeps Bookmark this page and Manage Bookmarks fixed at the top while scrolling. [Equivalence partitioning]"
+    ],
+    [
+     "0,945",
+     "Verify that a bookmark with a find: URL query produces a dynamic folder listing bookmarks whose name contains the given text. [fonksiyon kombinasyonu]",
+     "Verify that a find: URL returns a dynamic folder containing only bookmarks whose name contains the given text. [Classification tree method]"
+    ],
+    [
+     "0,930",
+     "Verify that accepting an offered update changes the bookmark location while declining keeps the original location. [Modified condition/decision coverage (MC/DC)]",
+     "Verify that declining the offer to update a moved bookmark keeps the original location. [Decision table testing]"
+    ],
+    [
+     "0,915",
+     "Verify that the bookmarks search result shows the folder path of each found bookmark. [Cause-effect graphing]",
+     "Verify that the search result view can show the full folder path of each matching bookmark. [Equivalence partitioning]"
+    ]
+   ]
+  },
+  "dayanak_ornek": {
+   "baslik": "1. koşuda dayanak kontrolünün elediği senaryolardan örnekler ve modelin gerekçesi",
+   "sutunlar": [
+    "Elenen senaryo",
+    "Modelin gerekçesi"
+   ],
+   "genislik": [
+    5,
+    5
+   ],
+   "satirlar": [
+    [
+     "Verify that pressing Alt+Enter with no bookmark selected does not open a properties dialog or cause an error.",
+     "The requirements do not describe what happens when no bookmark is selected, so the expected no-error, no-dialog behaviour is not supported."
+    ],
+    [
+     "Verify that one-touch backup creates a backup file and reports an error when the target location is not writable.",
+     "The requirements ask for a one-touch backup, but they do not specify an error report for an unwritable target location."
+    ],
+    [
+     "Verify that a linked folder that uses a relative file path resolves correctly relative to the bookmarks file.",
+     "The requirements only say bookmarks.html contains 'the path to that file'. They do not specify relative path resolution for linked folders."
+    ],
+    [
+     "Verify that the remote bookmark store is not reachable and the browser keeps local bookmarks and reports the sync failure.",
+     "The requirements do not specify behaviour when the remote store is unreachable, including keeping local bookmarks or reporting a sync failure."
+    ],
+    [
+     "Verify that changes made while offline are queued and synchronized when the server connection is restored.",
+     "Offline queuing and later synchronization are not described; the requirements only mention syncing and checking for server changes."
+    ],
+    [
+     "Verify that a tag string containing leading, trailing or repeated separators (e.g. ',,news,') is normalized without creating empty tags.",
+     "The requirements say nothing about tag separator normalization or empty-tag handling."
+    ],
+    [
+     "Verify that a find: URL with missing or malformed parameters is handled without crashing.",
+     "The find: URL is described only as a working example; handling of missing or malformed parameters is not specified."
+    ],
+    [
+     "Verify that a linked folder whose referenced file is missing shows an error and does not crash the browser.",
+     "Behaviour for a missing linked file, including the error message, is not specified in the requirements."
+    ]
+   ]
+  },
+  "esik_civari": {
+   "baslik": "Eşik civarındaki (0,65–0,75) eşleşmelerden örnekler (GHL+, 1. koşu) ve ekibin el kontrolü",
+   "sutunlar": [
+    "Benzerlik",
+    "Üretilen senaryo",
+    "En yakın truth senaryo",
+    "Aynı test mi? (ekip)"
+   ],
+   "genislik": [
+    1.5,
+    4.0,
+    4.0,
+    1.5
+   ],
+   "satirlar": [
+    [
+     "0,700",
+     "Verify that a desktop shortcut or URL can launch the Bookmarks Manager or open a specific webpage at startup.",
+     "Verify that double-clicking on a bookmark causes it to be launched in a browser window",
+     ""
+    ],
+    [
+     "0,701",
+     "Verify that the Bookmarks Manager can delete a bookmark using the Command key on Mac in addition to the Delete key.",
+     "Verify that several bookmarks are deleted at one time.",
+     ""
+    ],
+    [
+     "0,699",
+     "Verify that a bookmark shortcut reflects a change made to its target bookmark's URL.",
+     "Verify that double-clicking on a bookmark causes it to be launched in a browser window",
+     ""
+    ],
+    [
+     "0,702",
+     "Verify that a bookmark whose URL returns a 301 or 302 redirect prompts the user to update its location.",
+     "Verify that bookmarks appear at the standard(4) access points",
+     ""
+    ],
+    [
+     "0,702",
+     "Verify that automatic export of public bookmarks to a server succeeds when the server is reachable.",
+     "Verify new bookmarks can be created (not added).",
+     ""
+    ],
+    [
+     "0,698",
+     "Verify that the Bookmark Added Already check gives a warning when a bookmark with the same URL exists in any folder.",
+     "Verify new bookmarks can be created (not added).",
+     ""
+    ],
+    [
+     "0,703",
+     "Verify that a keyboard shortcut can be assigned to a bookmark.",
+     "Verify that double-clicking on a bookmark causes it to be launched in a browser window",
+     ""
+    ],
+    [
+     "0,697",
+     "Verify that public bookmarks can be exported automatically to a server.",
+     "Verify new bookmarks can be created (not added).",
+     ""
+    ],
+    [
+     "0,697",
+     "Verify that hovering over a bookmark shows its description.",
+     "Verify that double-clicking on a bookmark causes it to be launched in a browser window",
+     ""
+    ],
+    [
+     "0,697",
+     "Verify that the user can list bookmarks not visited or edited within a chosen period.",
+     "Verify new bookmarks can be created (not added).",
+     ""
+    ]
+   ]
+  }
+ },
+ "sekiller": {
+  "metrikler": {
+   "baslik": "Yöntemlerin precision, recall ve F1 değerleri (θ = 0,7; çubuklar 3 koşunun ortalaması, çizgiler standart sapma)",
+   "dosya": "sekiller/sonuc-metrikler.png",
+   "genislik_cm": 15.5
+  },
+  "esik": {
+   "baslik": "Eşleşme eşiğine (θ) göre recall ve precision (koşu ortalaması; kesikli çizgi ana eşik 0,7)",
+   "dosya": "sekiller/sonuc-esik.png",
+   "genislik_cm": 15.5
+  },
+  "sayilar": {
+   "baslik": "Yöntemlerin ürettiği ortalama senaryo sayısı (B)",
+   "dosya": "sekiller/sonuc-sayilar.png",
+   "genislik_cm": 14.5
+  },
+  "teknik_grafik": {
+   "baslik": "1. koşuda en çok senaryo üreten 15 kaynak ve tekilleştirmeden sonra kalan senaryolar",
+   "dosya": "sekiller/sonuc-teknikler.png",
+   "genislik_cm": 15.5
+  },
+  "dagilim": {
+   "baslik": "1. koşuda üretilen senaryoların en yakın truth senaryoya benzerlik dağılımı (kesikli çizgi θ = 0,7)",
+   "dosya": "sekiller/sonuc-dagilim.png",
+   "genislik_cm": 15
+  }
+ }
+}

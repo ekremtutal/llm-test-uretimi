@@ -1,0 +1,64 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify system behavior when opening a bookmark folder containing 0 bookmarks in tabs."
+    },
+    {
+      "aciklama": "Verify system behavior when opening a bookmark folder containing 1 bookmark in tabs."
+    },
+    {
+      "aciklama": "Verify system behavior when opening a bookmark folder containing the maximum limit of 500 bookmarks in tabs."
+    },
+    {
+      "aciklama": "Verify system behavior and warning prompts when attempting to open a bookmark folder containing 501 bookmarks in tabs."
+    },
+    {
+      "aciklama": "Verify Smart Folder search criteria matching when zero tags are specified."
+    },
+    {
+      "aciklama": "Verify Smart Folder search criteria matching when a bookmark has the maximum allowed number of tags."
+    },
+    {
+      "aciklama": "Verify page duration tracking threshold when spent time is exactly 0 minutes."
+    },
+    {
+      "aciklama": "Verify page duration tracking threshold when spent time is exactly at the 10-minute boundary."
+    },
+    {
+      "aciklama": "Verify automatic deletion of temporary bookmarks when the expiration time is set to 0 days."
+    },
+    {
+      "aciklama": "Verify automatic deletion of temporary bookmarks when the expiration time is set to 1 day."
+    },
+    {
+      "aciklama": "Verify automatic deletion of temporary bookmarks when the expiration time is set to the maximum allowed limit."
+    },
+    {
+      "aciklama": "Verify visual bookmark screenshot creation with the minimum allowable dimensions of 1x1 pixels."
+    },
+    {
+      "aciklama": "Verify visual bookmark screenshot creation with the boundary maximum dimensions of 3600x800 pixels."
+    },
+    {
+      "aciklama": "Verify system behavior when visual bookmark screenshot dimensions are set to invalid boundary values of 0x0 pixels."
+    },
+    {
+      "aciklama": "Verify bookmark search execution with an empty search query of 0 characters."
+    },
+    {
+      "aciklama": "Verify bookmark search execution with a single-character search query."
+    },
+    {
+      "aciklama": "Verify bookmark search execution with a query exceeding the maximum allowed character length."
+    },
+    {
+      "aciklama": "Verify system performance and stability when exporting an empty bookmarks file of 0 KB."
+    },
+    {
+      "aciklama": "Verify system performance and stability when importing a large bookmarks file at the 300 KB size limit."
+    },
+    {
+      "aciklama": "Verify Live Bookmarks aggregated smart folder rendering when there are 0 unread feed items."
+    }
+  ]
+}

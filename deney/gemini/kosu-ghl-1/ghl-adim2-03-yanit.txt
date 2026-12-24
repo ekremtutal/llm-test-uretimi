@@ -1,0 +1,79 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify that pressing Alt+Enter on a selected bookmark opens its properties dialog."
+    },
+    {
+      "aciklama": "Verify that pressing Alt+Enter when no bookmark is selected does not open any properties dialog."
+    },
+    {
+      "aciklama": "Verify that executing 'Bookmark This Group of Tabs' with multiple open tabs creates a designated tab group folder."
+    },
+    {
+      "aciklama": "Verify that executing 'Bookmark This Group of Tabs' when only a single tab is open creates a single bookmark entry instead of a group folder."
+    },
+    {
+      "aciklama": "Verify that a Smart Folder configured with combined tag criteria ('News' AND 'Ottawa') correctly populates with matching bookmarks."
+    },
+    {
+      "aciklama": "Verify that a Smart Folder configured with combined tag criteria displays no items when no bookmarks match all specified tags."
+    },
+    {
+      "aciklama": "Verify that entering valid tags and comments in the Add Bookmark dialog saves them and makes them searchable in the sidebar."
+    },
+    {
+      "aciklama": "Verify that entering excessively long text or invalid characters in the Add Bookmark tags field triggers appropriate validation errors."
+    },
+    {
+      "aciklama": "Verify that typing a valid folder keyword in the location bar opens all bookmarks in that folder as separate tabs."
+    },
+    {
+      "aciklama": "Verify that typing an invalid or unassigned folder keyword in the location bar does not trigger the open-in-tabs command."
+    },
+    {
+      "aciklama": "Verify that Live Bookmarks visually distinguish unread items from read items using proper visual styling."
+    },
+    {
+      "aciklama": "Verify that clicking the 'Next unread' button successfully navigates to the next unread Live Bookmark item when unread items exist."
+    },
+    {
+      "aciklama": "Verify that clicking the 'Next unread' button when all items are read keeps the user on the current page."
+    },
+    {
+      "aciklama": "Verify that clicking the parent folder of a Live Bookmark opens the feed's homepage URL."
+    },
+    {
+      "aciklama": "Verify that bookmark synchronization successfully updates local bookmarks when valid server updates are detected."
+    },
+    {
+      "aciklama": "Verify that bookmark synchronization gracefully handles network disconnection by preserving local bookmarks and logging an error."
+    },
+    {
+      "aciklama": "Verify that bookmarks marked as private are excluded during bookmark export or remote synchronization."
+    },
+    {
+      "aciklama": "Verify that relative path bookmarks using profile or portable protocols resolve correctly to the active profile location."
+    },
+    {
+      "aciklama": "Verify that relative path bookmarks referencing non-existent locations display an error message upon activation."
+    },
+    {
+      "aciklama": "Verify that attempting to add a duplicate URL triggers a warning prompt offering options to merge, copy, or cancel."
+    },
+    {
+      "aciklama": "Verify that selecting the merge option on a duplicate URL warning updates existing tags without creating a duplicate bookmark."
+    },
+    {
+      "aciklama": "Verify that temporary bookmarks automatically expire and are removed when their set expiration period completes."
+    },
+    {
+      "aciklama": "Verify that automated link checking flags 404 HTTP status responses and groups broken bookmarks into a dead-links folder."
+    },
+    {
+      "aciklama": "Verify that applying explicit folder sorting permanently saves the updated item order to disk."
+    },
+    {
+      "aciklama": "Verify that folders marked with 'No Sort' retain their manual ordering despite global sorting actions."
+    }
+  ]
+}

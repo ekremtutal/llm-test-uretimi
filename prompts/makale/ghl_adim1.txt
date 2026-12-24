@@ -1,0 +1,1 @@
+The attached file shows requirements of the system. Can you extract as much as possible candidate test design techniques in ISO/IEC/IEEE 29119-4:2021 for the requirements? If you can't extract the test design techniques, extract as much as possible popular test design techniques in the ISO/IEC/IEEE 29119-4:2021 in general.

@@ -1,0 +1,958 @@
+[
+  {
+    "aciklama": "Verify that pressing Alt+Enter on a selected bookmark opens its properties dialog.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that pressing Alt+Enter with no bookmark selected does nothing and raises no error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that pressing Alt+Enter on a bookmark folder opens the folder's properties dialog.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Bookmark This Group of Tabs action saves all open tabs as one group that opens with a single click.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a saved tab group is displayed with a visual style distinct from ordinary bookmark folders.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Bookmark This Group of Tabs dialog shows the folder tree expanded by default.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that opening a saved tab group restores every tab that was saved in it.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that saving a tab group when only one tab is open creates a group containing exactly one entry.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that attempting to save a tab group with no open tabs is rejected or handled gracefully with a message.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a user can assign one or more tags to a bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder defined as News AND Ottawa displays only bookmarks carrying both tags.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder defined as News alone displays all bookmarks tagged News, including those also tagged with other tags.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder containing all Live Bookmarks displays them regardless of their tags.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder with no matching bookmarks is displayed as empty without errors.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that removing a tag from a bookmark removes that bookmark from the results of Smart Folders filtered by that tag.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that tag names containing spaces, special characters, or very long text are stored and matched correctly.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a find: URL matching Name contains Mozilla returns a dynamically generated folder listing only bookmarks whose name contains Mozilla.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a find: URL matching no bookmarks produces an empty folder rather than an error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a find: URL with malformed or missing parameters is reported as an error without crashing the browser.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder can list all bookmarks visited within the last week based on their visit dates.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder can list the 10 most frequently visited bookmarks in descending order of visit count.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Top 10 Smart Folder shows all bookmarks when fewer than 10 bookmarks exist.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder based on time spent on a page includes only bookmarks whose recorded time exceeds 10 minutes.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder based on time spent handles pages with no recorded time without error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that when bookmarking, the browser queries del.icio.us and displays a dialog listing suggested tags with checkboxes.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that tags selected from the del.icio.us suggestions are added to the new bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that tags typed manually in the suggestion dialog are added together with the selected suggested tags.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarking still completes without suggestions when del.icio.us is unreachable or times out.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that core bookmarking works normally when no del.icio.us integration extension is installed.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Add Bookmark dialog displays a comment or tag field below the Create In dropdown.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a comment entered in the Add Bookmark dialog is saved with the bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that tags entered in the Add Bookmark dialog can be found by searching from the sidebar.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that comments containing HTML or script markup are stored and displayed as plain text without executing.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a very long comment of around 10,000 characters is either saved completely or rejected with a clear message.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the tag field accepts multiple tags separated by commas and stores each one separately.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that submitting the Add Bookmark dialog with empty comment and tag fields creates a bookmark with no annotations.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Add Bookmark form is available inside the sidebar.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the sidebar form shows the saved tags and description of the bookmark for the currently loaded website.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that editing tags or description in the sidebar form updates the bookmark without opening a separate dialog.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that changes made in the sidebar form persist after the browser is restarted.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the sidebar form for a page with no bookmark shows empty fields and offers to create a bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword can be assigned to a bookmark folder through its properties.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that typing a folder keyword in the location bar opens all bookmarks in that folder in tabs.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that using a folder keyword does not open the bookmarks sidebar unless it is needed.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a folder keyword does not unexpectedly open all bookmarks when a single letter is typed in the personal toolbar folder.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that assigning a keyword already used by another bookmark or folder is rejected or triggers a warning.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that opening an empty folder by its keyword does nothing harmful and shows an appropriate message.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that opening a folder with a large number of bookmarks, such as 500, requires user confirmation before opening all tabs.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that double-clicking a keyword shortcut in the sidebar places the shortcut into the location bar.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Locate in Bookmark Folders reveals the folder containing the selected keyword bookmark in the Bookmarks Manager.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword URL containing %S is replaced with the search text entered after the keyword.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword used without search text and with no alternative URL behaves as defined and does not send a literal %S.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that new unread Live Bookmark items are visually distinguishable from read items.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Live Bookmark item changes from unread to read once it has been opened.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Next unread toolbar button moves to the next unread Live Bookmark item.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Next unread toolbar button displays the correct count of unread items.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Next unread button shows zero or is disabled when there are no unread items.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the unread count updates when a new feed item arrives.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks styled with the CSS :visited pseudo-class change appearance after being visited.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that clicking a Live Bookmark folder opens the feed's homepage, for example http://www.mozilla.org/ for a feed at http://www.mozilla.org/rss.xml.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that clicking a Live Bookmark whose feed has no homepage link falls back to a sensible destination without error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder for Live Bookmarks displays the items of all Live Bookmarks together in one list.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the aggregated Live Bookmark Smart Folder can be limited to only unread items.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the aggregated Live Bookmark Smart Folder can be sorted by date, by site, or alphabetically.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the aggregated Live Bookmark Smart Folder is empty when no unread items exist and unread filtering is on.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark folder can reference an external file and render its contents like an ordinary folder.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that changes made to the external file of a linked folder appear in the folder after reload.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a linked folder whose external file is missing shows an error while keeping the folder label.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a linked file with invalid bookmark content is rejected without corrupting bookmarks.html.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a linked folder that references its own parent file is detected and prevented from causing infinite recursion.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that exporting a subtree or bookmarks with a given tag produces a portable XML file.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that importing an exported XML file recreates the same folders and bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that adding a bookmark in the Bookmarks Manager stores it on the configured remote server.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that deleting a bookmark removes it from the remote server.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that remote bookmarks become available when the user signs in from a different computer.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that changes made while offline are synchronized to the remote server when the connection is restored.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an unavailable remote server at startup does not prevent browsing and local bookmarks remain usable.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that invalid remote server credentials are rejected with a clear error message.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the remote bookmark server address can be changed in preferences.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks in a private folder are not published or exported to the remote server.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an RSS feed generated from shared bookmarks includes only public bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a profile:// bookmark opens the current profile folder.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a profile://.. bookmark navigates to the parent of the profile folder.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a profile://bookmarks.html bookmark opens the bookmarks file.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a cache:// bookmark resolves to the cache folder even when the cache location has been moved.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a presentation://%S keyword resolves to the portable presentation path and substitutes the search text.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark starting with c:/site can also be reached through the portable:// prefix on another drive letter.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a relative bookmark whose target does not exist shows a clear error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that relative bookmark prefixes do not conflict with keyword shortcuts that have a space after the colon.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a relative path with more parent-level references than exist is rejected safely.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the default description of a new bookmark is filled from the page's meta description tag.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarking a page without a meta description leaves the description field empty.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that hovering over a bookmark in a menu or list displays its description as a tooltip.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an existing user-entered description is not overwritten by the page's meta description.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a user can assign a named relationship type between two bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that relationships between bookmarks are stored in the bookmarks file and reloaded correctly.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a location-based bookmark moves to the top of the list when the user is within the specified distance.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a location-based bookmark is handled gracefully when location data is unavailable.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a website's xlink relationships allow navigating the site from a bookmark without loading the site.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that malformed xlink markup is ignored and the bookmark is still saved.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that both panes of the Bookmarks Manager can expand folders to show subfolders and bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks can be moved between two visible folders in the Bookmarks Manager by drag and drop without auto-scrolling.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that each bookmark can display its last edited date or last visited date.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks not visited within a chosen period can be listed for cleanup.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Bookmarks Synchronizer extension continues to work with the bookmarks file.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a global text replacement of a domain in the bookmarks file in an ASCII editor still produces working bookmarks after reload.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that right-clicking a bookmark folder shows a Bookmark current site here option.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that choosing Bookmark current site here opens the add dialog with the current page's name and location pre-filled.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Bookmark current site here behaves sensibly on pages such as about:blank or internal browser pages.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an external application can add a new bookmark through the bookmark synchronization API.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an external application can delete an existing bookmark through the bookmark synchronization API.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the API rejects adding a bookmark with an invalid URL.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the API returns an error without side effects when deleting a bookmark that does not exist.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an extension can observe click events on bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmark context menus can be extended through standard XUL overlays.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an extension can look up a bookmark node by its ID or URL.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that looking up a bookmark node with a nonexistent ID returns no result without error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a screenshot of the bookmarked page is captured when the bookmark is created.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the screenshot's inner viewport matches the configured dimensions such as 900x900 regardless of toolbars.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the screenshot history keeps only the configured number of older screenshots.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the screenshot update interval can be set globally and overridden per bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark's screenshot is shown when the bookmark is hovered over or in the Bookmarks Manager.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that saving a bookmarked page as HTML provides offline access to its text for copy and paste.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a screenshot capture failure for an unreachable page does not block bookmark creation.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a user can assign a color to a bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that colored bookmarks are displayed in their assigned color in the menu and manager.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an invalid color value is rejected.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that typing a bookmark tag in the address bar opens all bookmarks with that tag in tabs.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that typing a tag with no matching bookmarks opens no tabs and gives feedback.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the browser suggests a folder for a new bookmark based on how the user previously categorized similar bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that rejecting a suggested folder places the bookmark where the user chooses.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that automatic grouping does not move existing bookmarks without user consent.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Move, Properties, and Rename are enabled for bookmarks shown in search results.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that moving a bookmark from search results updates its folder location in the tree.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark search field outside the Bookmarks Manager, such as on the toolbar, returns matching bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an empty bookmark search query is handled without error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyboard shortcut opens the Manage Bookmarks window.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Manage Bookmarks shortcut does not conflict with the Ctrl+B bookmarks sidebar shortcut.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a desktop shortcut can open the Bookmarks Manager directly at startup.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a desktop shortcut with a URL opens the specified web page.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmark search supports AND logic for multiple search terms.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark search with terms matching nothing returns no results.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark search matches folder titles, bookmark names, locations, descriptions, and tags at the same time.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that folder title matching can be turned off so only bookmarks are returned.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that next and previous hit navigation moves through search results within the bookmark tree.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a shortcut to a bookmark follows changes made to the target bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that deleting the target of a shortcut leaves the shortcut visibly broken without crashing.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a shortcut to a folder appears on the Bookmarks Toolbar Folder without creating a duplicate copy.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a shortcut cannot point to itself or create a cyclic reference.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that an external program or document can be bookmarked and launched from the bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that importing MSIE Favorites preserves entries that point to programs or documents.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark returning HTTP 404 is flagged for the user.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark redirected with HTTP 301 or 302 offers to update its location.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that declining the location update leaves the original bookmark URL unchanged.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that automatic bookmark checking can be disabled in preferences.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that automatic bookmark checking times out on unreachable servers without freezing the browser.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks with non-200 status codes are automatically collected into a live folder by status.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks grouped by last access date appear in the correct date-based collection.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks with duplicate or redirect-equivalent addresses are identified as redundant.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that client-side metadata such as last access date can be shared between workstations when sharing is enabled.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks returning 404 are shown grayed out in the bookmarks menu.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that recently visited bookmarks are shown in bold in the bookmarks menu.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks with a specific tag display an associated small icon next to their favicon.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Bookmarks menu can be sorted by title, domain, or date.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a folder marked no-sort keeps its direct contents in their stored order.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a contents-only no-sort setting does not change the sorting of subfolders.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a sort preference persists after the browser is restarted.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that sorting a selection in the Bookmarks Manager saves the new order to the bookmarks file.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that sorting a folder sorts each section separated by separators independently.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that sorting a Ctrl-selected set of items within a folder sorts only those items.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that sorting an empty folder completes without error.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks with identical titles keep a stable order after sorting.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Command+Delete deletes the selected bookmark or folder in the Bookmarks Manager on Mac.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Command+Delete with no selection does nothing.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the keyword field accepts multiple keywords separated by commas or spaces.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that any one of several keywords assigned to a bookmark opens that bookmark.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that assigning a keyword already used by another bookmark triggers a warning.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark with keywords photos and winter appears in both the Photos and Winter index folders.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that editing a bookmark's title updates it in every index folder where it appears.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that deleting one index entry removes the bookmark from all index folders only after a warning is confirmed.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that cancelling the multi-folder removal warning keeps the bookmark in all folders.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Ctrl-selected bookmarks and folders can be opened in tabs through the context menu.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the open selected items in tabs option is available in the Bookmarks Manager.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that opening a large selection in tabs asks for confirmation above a set threshold.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Bookmark this page and Manage Bookmarks stay fixed at the top of the Bookmarks menu when it is scrolled.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark with an expiration date is removed or hidden after that date has passed.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark with an expiration date already in the past is rejected at creation.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that folder-based expiration removes bookmarks in that folder that are older than the configured age.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks below a usage threshold disappear from the most recently used display.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark tagged temp is removed after one or two days.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark tagged new is removed as soon as it is clicked.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that temporary bookmarks can be deleted in one step without opening the Bookmarks Manager.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark can store a POST request and be launched with a keyword.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a stored POST bookmark submits the correct form fields to the server.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a stored POST bookmark with malformed form data shows an error instead of failing silently.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the bookmark properties dialog offers an offline readable checkbox that stores a copy of the page.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that setting offline readable on a folder applies to all bookmarks it contains.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that offline-readable page content can be viewed when the network is unavailable.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that unchecking offline readable removes the stored offline copy.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a bookmark can hide its name on the personal toolbar while still showing the name in its tooltip.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that folders on the personal toolbar display their names without a folder icon.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that adjacent toolbar folder names with spaces remain visually distinguishable from each other and from single bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the bookmarks file can be set as the browser home page.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that line breaks in a bookmark description are displayed in the bookmark list.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a stylesheet can control the display format of the bookmarks file.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the bookmarks file is valid HTML and includes a DOCTYPE declaration.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the Bookmarks Manager restores its normal window size after being closed while maximized.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that adding a bookmark whose URL already exists shows a duplicate warning.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that choosing copy existing in the duplicate warning creates a second entry while cancel adds nothing.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that adding a duplicate merges new description or tags into the existing bookmark when that option is selected.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that manager search results show the folder path where each matching bookmark is located.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that clicking a project opens all its associated web pages, live feeds, and programs or documents.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a project reports any associated program or document that is missing.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Firefox bookmarks can be accessed from the Windows Start menu Favorites on older operating systems.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that copying a bookmark from the context menu places HTML markup with its link on the clipboard.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that copying a bookmark includes keywords and description when those options are enabled.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword used without search text opens the alternative URL when one is configured.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword with an option string uses the option string instead of marked page text.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword with no option string uses marked page text when that checkbox is enabled.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a keyword with no option string and no marked text substitutes an empty string when the checkbox is disabled.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a chrome Bookmarks Manager URL with a search parameter opens the filtered results.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a chrome Bookmarks Manager URL with an invalid search parameter shows empty results without crashing.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the quick-access favorites menu and the web index are presented as separate interfaces.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that tags can be used to categorize entries in the web index.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks are stored in an XML format that standard parsers can read.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that malformed XML in the bookmarks file is reported on load.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that private bookmarks are excluded from an export.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a private folder's contents are excluded from an export unless explicitly included.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that public bookmarks can be exported automatically to a server.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that exporting a folder for documentation removes timestamps, icons, and generated IDs.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that documentation export retains HREF, TITLE, and SHORTCUTURL attributes.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that exporting an empty folder produces valid output.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that bookmarks can be displayed in multiple columns side by side as an option.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that the multi-column display preserves the original order of bookmarks.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a one-click backup creates a copy of the bookmarks file.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a backup can restore bookmarks after a simulated failed update.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that a backup fails gracefully with a message when the target location is not writable.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that entries in a Live Bookmark can be sorted alphabetically instead of by time of addition.",
+    "kaynak": "zero_shot"
+  },
+  {
+    "aciklama": "Verify that Live Bookmark entries keep their default chronological order when alphabetical sorting is not selected.",
+    "kaynak": "zero_shot"
+  }
+]

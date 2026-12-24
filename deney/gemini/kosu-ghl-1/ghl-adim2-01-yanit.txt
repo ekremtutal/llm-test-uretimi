@@ -1,0 +1,64 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify that a Smart Folder successfully populates with bookmarks matching specified valid tag combinations."
+    },
+    {
+      "aciklama": "Verify that a Smart Folder displays an empty list when no bookmarks match the specified tag criteria."
+    },
+    {
+      "aciklama": "Verify that entering a folder keyword in the location bar opens all contained bookmarks in separate tabs."
+    },
+    {
+      "aciklama": "Verify that triggering a keyword assigned to an empty bookmark folder handles the request gracefully without opening any tabs."
+    },
+    {
+      "aciklama": "Verify that unread items within a Live Bookmark are visually distinguished from previously visited items."
+    },
+    {
+      "aciklama": "Verify that clicking a Live Bookmark folder opens the underlying feed homepage URL."
+    },
+    {
+      "aciklama": "Verify that attempting to navigate to a Live Bookmark folder homepage with an invalid feed URL displays an appropriate error."
+    },
+    {
+      "aciklama": "Verify that adding a bookmark with a URL that already exists triggers a duplicate warning with options to update or cancel."
+    },
+    {
+      "aciklama": "Verify that adding a bookmark with a unique URL creates a new entry without triggering a duplicate warning."
+    },
+    {
+      "aciklama": "Verify that temporary bookmarks automatically expire and are removed once the specified expiration date is reached."
+    },
+    {
+      "aciklama": "Verify that temporary bookmarks remain accessible prior to reaching their configured expiration date."
+    },
+    {
+      "aciklama": "Verify that relative bookmark paths using the profile prefix correctly resolve to the active profile directory."
+    },
+    {
+      "aciklama": "Verify that relative bookmark paths using invalid prefix syntax fail gracefully without pointing to invalid system paths."
+    },
+    {
+      "aciklama": "Verify that searching bookmarks using valid keywords retrieves matching items across titles, descriptions, tags, and folder names."
+    },
+    {
+      "aciklama": "Verify that searching bookmarks with a non-existent keyword returns an empty search result list."
+    },
+    {
+      "aciklama": "Verify that bookmarks marked as private are excluded during the bookmark export process."
+    },
+    {
+      "aciklama": "Verify that bookmarks marked as public are correctly included in exported bookmark files."
+    },
+    {
+      "aciklama": "Verify that enabling the offline readable property on a bookmark folder stores its contained pages for offline access."
+    },
+    {
+      "aciklama": "Verify that manually sorting a bookmark folder alphabetically permanently saves the updated order to disk."
+    },
+    {
+      "aciklama": "Verify that assigning multiple valid keywords to a single bookmark allows retrieval using any of those keywords."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Answer only with JSON that matches the given schema. Each item of "testler" is one high-level test case: put a single English sentence describing what is verified in its "aciklama" field.

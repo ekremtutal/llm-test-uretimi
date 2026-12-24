@@ -1,0 +1,918 @@
+[
+  {
+    "aciklama": "Verify that a Smart Folder successfully populates with bookmarks matching specified valid tag combinations.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder displays an empty list when no bookmarks match the specified tag criteria.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that entering a folder keyword in the location bar opens all contained bookmarks in separate tabs.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that triggering a keyword assigned to an empty bookmark folder handles the request gracefully without opening any tabs.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that unread items within a Live Bookmark are visually distinguished from previously visited items.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that clicking a Live Bookmark folder opens the underlying feed homepage URL.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that attempting to navigate to a Live Bookmark folder homepage with an invalid feed URL displays an appropriate error.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that adding a bookmark with a URL that already exists triggers a duplicate warning with options to update or cancel.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that adding a bookmark with a unique URL creates a new entry without triggering a duplicate warning.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that temporary bookmarks automatically expire and are removed once the specified expiration date is reached.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that temporary bookmarks remain accessible prior to reaching their configured expiration date.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that relative bookmark paths using the profile prefix correctly resolve to the active profile directory.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that relative bookmark paths using invalid prefix syntax fail gracefully without pointing to invalid system paths.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that searching bookmarks using valid keywords retrieves matching items across titles, descriptions, tags, and folder names.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that searching bookmarks with a non-existent keyword returns an empty search result list.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that bookmarks marked as private are excluded during the bookmark export process.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that bookmarks marked as public are correctly included in exported bookmark files.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that enabling the offline readable property on a bookmark folder stores its contained pages for offline access.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that manually sorting a bookmark folder alphabetically permanently saves the updated order to disk.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify that assigning multiple valid keywords to a single bookmark allows retrieval using any of those keywords.",
+    "kaynak": "Ekvivalenspartisjonering (Equivalence Partitioning)"
+  },
+  {
+    "aciklama": "Verify system behavior when opening a bookmark folder containing 0 bookmarks in tabs.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify system behavior when opening a bookmark folder containing 1 bookmark in tabs.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify system behavior when opening a bookmark folder containing the maximum limit of 500 bookmarks in tabs.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify system behavior and warning prompts when attempting to open a bookmark folder containing 501 bookmarks in tabs.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify Smart Folder search criteria matching when zero tags are specified.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify Smart Folder search criteria matching when a bookmark has the maximum allowed number of tags.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify page duration tracking threshold when spent time is exactly 0 minutes.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify page duration tracking threshold when spent time is exactly at the 10-minute boundary.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify automatic deletion of temporary bookmarks when the expiration time is set to 0 days.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify automatic deletion of temporary bookmarks when the expiration time is set to 1 day.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify automatic deletion of temporary bookmarks when the expiration time is set to the maximum allowed limit.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify visual bookmark screenshot creation with the minimum allowable dimensions of 1x1 pixels.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify visual bookmark screenshot creation with the boundary maximum dimensions of 3600x800 pixels.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify system behavior when visual bookmark screenshot dimensions are set to invalid boundary values of 0x0 pixels.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify bookmark search execution with an empty search query of 0 characters.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify bookmark search execution with a single-character search query.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify bookmark search execution with a query exceeding the maximum allowed character length.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify system performance and stability when exporting an empty bookmarks file of 0 KB.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify system performance and stability when importing a large bookmarks file at the 300 KB size limit.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify Live Bookmarks aggregated smart folder rendering when there are 0 unread feed items.",
+    "kaynak": "Grenseverdianalyse (Boundary Value Analysis)"
+  },
+  {
+    "aciklama": "Verify that pressing Alt+Enter on a selected bookmark opens its properties dialog.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that pressing Alt+Enter when no bookmark is selected does not open any properties dialog.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that executing 'Bookmark This Group of Tabs' with multiple open tabs creates a designated tab group folder.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that executing 'Bookmark This Group of Tabs' when only a single tab is open creates a single bookmark entry instead of a group folder.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder configured with combined tag criteria ('News' AND 'Ottawa') correctly populates with matching bookmarks.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder configured with combined tag criteria displays no items when no bookmarks match all specified tags.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that entering valid tags and comments in the Add Bookmark dialog saves them and makes them searchable in the sidebar.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that entering excessively long text or invalid characters in the Add Bookmark tags field triggers appropriate validation errors.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that typing a valid folder keyword in the location bar opens all bookmarks in that folder as separate tabs.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that typing an invalid or unassigned folder keyword in the location bar does not trigger the open-in-tabs command.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that Live Bookmarks visually distinguish unread items from read items using proper visual styling.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking the 'Next unread' button successfully navigates to the next unread Live Bookmark item when unread items exist.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking the 'Next unread' button when all items are read keeps the user on the current page.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking the parent folder of a Live Bookmark opens the feed's homepage URL.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmark synchronization successfully updates local bookmarks when valid server updates are detected.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmark synchronization gracefully handles network disconnection by preserving local bookmarks and logging an error.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmarks marked as private are excluded during bookmark export or remote synchronization.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that relative path bookmarks using profile or portable protocols resolve correctly to the active profile location.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that relative path bookmarks referencing non-existent locations display an error message upon activation.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that attempting to add a duplicate URL triggers a warning prompt offering options to merge, copy, or cancel.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that selecting the merge option on a duplicate URL warning updates existing tags without creating a duplicate bookmark.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that temporary bookmarks automatically expire and are removed when their set expiration period completes.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that automated link checking flags 404 HTTP status responses and groups broken bookmarks into a dead-links folder.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that applying explicit folder sorting permanently saves the updated item order to disk.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that folders marked with 'No Sort' retain their manual ordering despite global sorting actions.",
+    "kaynak": "Beslutningstabelltesting (Decision Table Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking an unread Live Bookmark item transitions its state from unread to read.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that selecting a read Live Bookmark item maintains its read state without unexpected status changes.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that reaching the specified expiration time transitions a temporary bookmark from active state to deleted state.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that triggering a synchronization operation while offline transitions the sync process state from idle to connection error state.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that successfully authenticating and syncing transitions local bookmark modifications to the remote server state.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that marking a bookmark folder as private transitions its export status from exportable to excluded during bookmark export.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that receiving an HTTP 404 status code during a link check transitions the bookmark status state from active to dead link.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that attempting to add an existing URL transitions the system from normal entry state to duplicate prompt state.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking a bookmark assigned with the self-destruct tag transitions it from visible state to removed state.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that applying an alphabetical sort command transitions the folder contents state from unsorted to sorted.",
+    "kaynak": "Tilstandsovergangstesting (State Transition Testing)"
+  },
+  {
+    "aciklama": "Verify that pressing Alt-Enter on a selected bookmark opens its properties dialog.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmarking a group of tabs creates a distinct folder that opens all contained tabs with a single click.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that a Smart Folder correctly filters and displays bookmarks matching multiple user-defined tags.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that Smart Folders automatically update dynamically when new matching bookmarks are created.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that user tags and comments added in the Add Bookmark dialog are searchable in the sidebar.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmark tags and descriptions can be edited directly in the sidebar for the currently open website.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that entering a keyword assigned to a bookmark folder opens all bookmarks within that folder in separate tabs.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that unread items in Live Bookmarks are visually differentiated from read items.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking the toolbar Next Unread button navigates to the next unread Live Bookmark item.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking a Live Bookmark folder navigates directly to the homepage URL of the feed.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that an aggregated Smart Folder displays unread items collected from multiple Live Bookmarks.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that external bookmark subtree files can be linked and integrated into the local bookmark folder tree.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that remote bookmark synchronization accurately updates changes made locally to a remote server.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmarks marked as private are excluded during bookmark export and synchronization processes.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that relative path bookmarks correctly resolve when launched from portable storage devices with variable drive letters.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that the bookmark description field is automatically pre-filled with the web page meta description.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that visual screenshot previews are displayed when hovering over or viewing visual bookmarks.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that Move, Properties, and Rename context menu options are active and usable within bookmark search results.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that searching in the Bookmarks Manager searches both bookmark properties and folder titles simultaneously.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that temporary bookmarks automatically expire and are removed after the specified expiration time.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that the system displays a duplicate warning when trying to add a URL that is already bookmarked.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that automatic bookmark checking flags dead links that return 404 HTTP status codes.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify that user-defined folder sorting applies alphabetically to specified folders without altering unsorted folders.",
+    "kaynak": "Brukstilfelletesting (Use Case Testing / Scenario Testing)"
+  },
+  {
+    "aciklama": "Verify pressing Alt+Enter on a selected bookmark successfully opens the bookmark properties window.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify pressing Alt+Enter when no bookmark is selected does not trigger the bookmark properties window.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify creating a Smart Folder with a valid syntax query URL dynamically generates the matching bookmark list.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify creating a Smart Folder with a malformed or invalid query string returns a syntax error or empty result list.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify assigning valid multiple tags separated by commas to a bookmark correctly parses and saves each individual tag.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify entering invalid control characters in the tag input field displays an input syntax validation error.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify resolving a relative bookmark URI with a valid profile scheme prefix correctly expands to the target profile path.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify entering an unsupported relative URI scheme prefix results in an invalid location syntax error.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify invoking a keyword shortcut with valid parameter syntax correctly substitutes the parameter placeholder in the URL.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify executing a keyword shortcut that requires parameters without providing any argument handles the missing input gracefully.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify exporting bookmarks produces a syntactically valid HTML file containing a DOCTYPE declaration.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify importing a syntactically malformed HTML bookmark file displays a parsing error.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify subscribing to a valid RSS feed URL correctly populates the Live Bookmark folder.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify subscribing to a malformed feed URL displays a feed syntax parsing error.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify adding a bookmark with a URL identical to an existing bookmark triggers a duplicate handling prompt.",
+    "kaynak": "Syntakstesting (Syntax Testing)"
+  },
+  {
+    "aciklama": "Verify creating and opening a bookmark group from a set of open tabs using a single click.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify accessing bookmark properties using the Alt-Enter keyboard shortcut.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify creating a Smart Folder based on user-defined tags such as News and Ottawa.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify Smart Folder dynamically updates when bookmarks matching criteria are added or removed.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify Smart Folder behavior when no bookmarks match the specified tag combinations.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify adding and editing tags and comments directly within the Add Bookmark dialog.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify editing bookmark tags and descriptions dynamically in the sidebar while viewing the target website.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify assigning a keyword to a bookmark folder and triggering the open in tabs command via the search bar.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify error handling when entering an invalid or unassigned keyword in the address bar.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify visual differentiation between read and unread items within Live Bookmarks.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify navigating between unread Live Bookmark items using the Next Unread toolbar button.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify clicking a Live Bookmark folder directly opens the source feed homepage URL.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify aggregating unread items from multiple Live Bookmarks into a single Smart Folder.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify combining bookmark subtrees from separate local XML or HTML files using linked folders.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify silent remote bookmark synchronization with an online server upon browser startup and closure.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify bookmark synchronization handling when the remote server is offline or returns an authentication error.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify resolving relative bookmark protocol URIs such as profile and cache on portable storage devices.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify automatic population of default bookmark description using the webpage meta description tag.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify displaying bookmark descriptions as tooltips when hovering over bookmarks in the toolbar.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify duplicate URL detection displaying a warning prompt with options to merge tags or cancel.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify automatic deletion of temporary bookmarks after reaching their configured expiration date.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify detecting broken links returning HTTP 404 and grouping them into a maintenance folder.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify automatic updating of bookmark URLs when HTTP 301 or 302 redirects are detected.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify exporting bookmarks to HTML while excluding bookmarks marked as private.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify user-defined permanent alphabetical sorting of selected bookmarks within a folder.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify designated no-sort folders preserve custom manual bookmark ordering despite global sort settings.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify one-touch bookmark backup generation and successful restoration from a backup file.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify attempting to restore bookmarks from a corrupted backup file triggers appropriate error notifications.",
+    "kaynak": "Klassifikasjonstre-metoden (Classification Tree Method)"
+  },
+  {
+    "aciklama": "Verify that accessing bookmark properties via Alt-Enter works correctly for normal single bookmarks, bookmark folders, and tab groups.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify bookmarking a group of open tabs creates a designated tab group folder with open-in-tabs capability across different tab counts.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify creating a Smart Folder with pairwise combinations of multiple tags displays only bookmarks matching all specified criteria.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify creating a Smart Folder with non-existent tag combinations displays an empty list without throwing errors.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify dynamic RDF search query bookmark URLs populate dynamically for valid search syntax and handle invalid query parameters gracefully.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify Smart Folders filtered by visit history criteria accurately group bookmarks visited within specified timeframes.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify fetching external tag suggestions in the Add Bookmark dialog operates correctly when connected online and fails gracefully when offline.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify adding comments and tags in the Add Bookmark dialog updates sidebar search indexes for standard text and special characters.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify sidebar flat editing of tags and annotations updates bookmark properties dynamically when switching between open web pages.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify typing a folder keyword in the location bar opens all contained bookmarks in separate tabs for normal folders and handles empty folders without errors.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify keyword parameter substitution handles keyword-only input, option strings, and highlighted web page text correctly.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify Live Bookmarks differentiate unread items from read items using visual cues across various RSS feed sizes.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify the Next Unread toolbar button jumps to unread Live Bookmark items when present and remains disabled when all items are read.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify clicking a Live Bookmark root folder opens the root website for valid URLs and handles malformed homepage URLs gracefully.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify aggregated Live Bookmark Smart Folders aggregate items from multiple feeds sorted pairwise by date, site, and title.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify combining local bookmarks with external linked subtree files loads subtree items for valid paths and flags missing files.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify remote bookmark synchronization over WebDAV succeeds under normal connection conditions and flags invalid credentials or connection failures.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify exporting bookmarks excludes items marked as private while exporting all public items in selected subtrees.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify relative bookmark URI paths resolve correctly across changing drive letters and report errors for non-existent target paths.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify automatic HTTP status checks categorize bookmarks correctly into 200 OK, 301/302 Redirected, and 404 Not Found live folders.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify automatic HTTP status checks offer update prompts for 301/302 moved bookmarks and flag 404 dead links for deletion.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify duplicate URL detection on bookmark addition prompts options to merge tags, create duplicates, or cancel.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify pairwise sorting of bookmark folders by name, date visited, and domain updates menu display order while preserving persistent no-sort settings.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify temporary time-based bookmarks auto-delete when exceeding specified expiration dates or per-folder age thresholds.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify hover tooltips on Bookmarks Toolbar items display site titles when item text is hidden and display full URLs when item text is shown.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify visual bookmark previews capture page screenshots for valid visited pages and display fallback icons when capture fails.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify searching bookmarks by keyword or description simultaneously matches folder names and individual bookmark titles across valid and special-character search queries.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify POST request bookmarks save required POST payload data and resubmit form data accurately upon activation.",
+    "kaynak": "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)"
+  },
+  {
+    "aciklama": "Verify that pressing Alt-Enter on a selected bookmark opens its properties window.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that 'Bookmark This Group of Tabs' creates a visually distinct tab group folder that opens all contained tabs in a single click.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that Smart Folders dynamically group bookmarks based on user-defined tag combinations such as News and Ottawa.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that Smart Folders can filter bookmarks based on visit history metrics like visited within the last week or visit duration.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that the Add Bookmark dialog allows users to enter tags and comments that are immediately searchable from the sidebar.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that editing bookmark tags and descriptions directly in the sidebar updates the opened website info without launching an extra dialog.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that assigning a keyword to a bookmark folder triggers the open in tabs command when entered into the address bar.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify system behavior when triggering a folder keyword containing a very large number of bookmarks to prevent excessive tab opening.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that unread items in Live Bookmarks are visually differentiated from read items and updated via a Next Unread navigation button.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that clicking a Live Bookmark root folder navigates to the underlying feed homepage URL.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that an aggregated Smart Folder displays unread items from multiple Live Bookmarks sorted by user-selected criteria.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmark subtrees stored in separate local files can be linked and rendered seamlessly within the main bookmarks file.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that remote bookmark synchronization via WebDAV or online servers accurately reflects additions, edits, and deletions across clients.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that relative path bookmarks using profile, cache, and portable drive protocols resolve correctly across different host devices.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that the default description for a new bookmark is automatically populated from the HTML page meta description tag.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that hovering over a bookmark displays its description as a tooltip text outside of the Bookmarks Manager.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that both left and right panes in the Bookmark Manager can expand folders simultaneously for smooth drag-and-drop operations.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that global search and replace in the Bookmark Manager can update domain URLs across all stored bookmarks.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that right-clicking a bookmark folder offers a 'Bookmark current site here' context menu option pre-filled with page details.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that visual bookmarks generate thumbnail screenshots of web pages and update them according to user-defined intervals.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that custom color coding can be applied to individual bookmarks or folders to distinguish categories visually.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that automatic grouping uses historical bookmarking patterns to suggest appropriate destination folders for newly added sites.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmarks returned in filtered search results allow direct editing, moving, and renaming operations.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that a dedicated keyboard shortcut opens the Bookmarks Manager directly.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that dead links returning 404 errors and redirected links returning 301 or 302 statuses are flagged in maintenance smart folders.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that manually applying alphabetical sorting to a bookmark selection permanently saves the ordering to disk.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that assigning multiple comma- or space-separated keywords to a single bookmark allows retrieval using any of those keywords.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that temporary time-based bookmarks automatically expire and are removed after reaching a specified date or tag threshold.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmarks configured for POST HTTP requests successfully send form payloads when activated.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that shortcut symlinks pointing to target bookmarks automatically reflect updates made to the original target bookmark.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that enabling the offline readable option on a bookmark folder saves all target pages for offline browsing.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that hiding item names on the Bookmarks Toolbar shows the site name as a tooltip when hovering over the favicon.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that adding a duplicate URL prompts a warning offering options to merge tags, copy, or cancel.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that bookmarks marked as private are excluded when exporting bookmarks to external HTML or XML files.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that an automated background backup feature creates accessible restoration points for user bookmarks.",
+    "kaynak": "Utforskende testing (Exploratory Testing)"
+  },
+  {
+    "aciklama": "Verify that pressing Alt-Enter on a selected bookmark opens its properties dialog.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that the Bookmark This Group of Tabs feature creates a distinct tab group folder that opens all tabs on a single click.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that Smart Folders correctly filter bookmarks based on single or combined user-defined tags.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that an invalid or malformed search query syntax in a Smart Folder displays a graceful error message without crashing.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that tags and comments added in the Add Bookmark dialog are searchable from the sidebar.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that assigning a keyword to a bookmark folder triggers the open in tabs command when the keyword is entered.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify system behavior and stability when executing a folder keyword for a folder containing an extremely large number of bookmarks.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that unread items in Live Bookmarks are visually differentiated from read items.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that clicking a Live Bookmark folder opens the underlying feed homepage URL.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that Smart Folders can aggregate and display unread Live Bookmark items across multiple feeds with custom sorting.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that combining external bookmark subtrees accurately merges linked folders into the main bookmarks structure.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify system error handling when a linked external bookmark file is corrupted or missing.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that local bookmark changes synchronize correctly with a remote server while retaining folder hierarchy.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that remote bookmark synchronization handles network failure or timeout gracefully without data corruption.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that relative protocol paths such as profile:// resolve accurately across different execution environments.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that the default bookmark description is automatically populated from the webpage meta description tag.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that a global search and replace operation on bookmark domains works correctly in the Bookmarks Manager.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that selecting Bookmark Current Site Here from a folder context menu pre-fills current page metadata.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that Visual Bookmarks accurately capture and refresh screenshot previews according to user configurations.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that adding a duplicate bookmark URL triggers a warning prompt with options to merge tags or cancel.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that multiple keywords separated by spaces or commas can be assigned to a single bookmark.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that temporary bookmarks automatically expire and disappear after reaching specified time thresholds.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that POST request bookmarks store parameters accurately and execute POST form submissions.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that bookmark export operations exclude items flagged as private.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  },
+  {
+    "aciklama": "Verify that automated background link checks flag 404 dead links and 301/302 redirects accurately.",
+    "kaynak": "Feilguessing (Error Guessing)"
+  }
+]

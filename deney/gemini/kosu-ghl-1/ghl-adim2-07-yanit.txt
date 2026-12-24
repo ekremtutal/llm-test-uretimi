@@ -1,0 +1,88 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify creating and opening a bookmark group from a set of open tabs using a single click."
+    },
+    {
+      "aciklama": "Verify accessing bookmark properties using the Alt-Enter keyboard shortcut."
+    },
+    {
+      "aciklama": "Verify creating a Smart Folder based on user-defined tags such as News and Ottawa."
+    },
+    {
+      "aciklama": "Verify Smart Folder dynamically updates when bookmarks matching criteria are added or removed."
+    },
+    {
+      "aciklama": "Verify Smart Folder behavior when no bookmarks match the specified tag combinations."
+    },
+    {
+      "aciklama": "Verify adding and editing tags and comments directly within the Add Bookmark dialog."
+    },
+    {
+      "aciklama": "Verify editing bookmark tags and descriptions dynamically in the sidebar while viewing the target website."
+    },
+    {
+      "aciklama": "Verify assigning a keyword to a bookmark folder and triggering the open in tabs command via the search bar."
+    },
+    {
+      "aciklama": "Verify error handling when entering an invalid or unassigned keyword in the address bar."
+    },
+    {
+      "aciklama": "Verify visual differentiation between read and unread items within Live Bookmarks."
+    },
+    {
+      "aciklama": "Verify navigating between unread Live Bookmark items using the Next Unread toolbar button."
+    },
+    {
+      "aciklama": "Verify clicking a Live Bookmark folder directly opens the source feed homepage URL."
+    },
+    {
+      "aciklama": "Verify aggregating unread items from multiple Live Bookmarks into a single Smart Folder."
+    },
+    {
+      "aciklama": "Verify combining bookmark subtrees from separate local XML or HTML files using linked folders."
+    },
+    {
+      "aciklama": "Verify silent remote bookmark synchronization with an online server upon browser startup and closure."
+    },
+    {
+      "aciklama": "Verify bookmark synchronization handling when the remote server is offline or returns an authentication error."
+    },
+    {
+      "aciklama": "Verify resolving relative bookmark protocol URIs such as profile and cache on portable storage devices."
+    },
+    {
+      "aciklama": "Verify automatic population of default bookmark description using the webpage meta description tag."
+    },
+    {
+      "aciklama": "Verify displaying bookmark descriptions as tooltips when hovering over bookmarks in the toolbar."
+    },
+    {
+      "aciklama": "Verify duplicate URL detection displaying a warning prompt with options to merge tags or cancel."
+    },
+    {
+      "aciklama": "Verify automatic deletion of temporary bookmarks after reaching their configured expiration date."
+    },
+    {
+      "aciklama": "Verify detecting broken links returning HTTP 404 and grouping them into a maintenance folder."
+    },
+    {
+      "aciklama": "Verify automatic updating of bookmark URLs when HTTP 301 or 302 redirects are detected."
+    },
+    {
+      "aciklama": "Verify exporting bookmarks to HTML while excluding bookmarks marked as private."
+    },
+    {
+      "aciklama": "Verify user-defined permanent alphabetical sorting of selected bookmarks within a folder."
+    },
+    {
+      "aciklama": "Verify designated no-sort folders preserve custom manual bookmark ordering despite global sort settings."
+    },
+    {
+      "aciklama": "Verify one-touch bookmark backup generation and successful restoration from a backup file."
+    },
+    {
+      "aciklama": "Verify attempting to restore bookmarks from a corrupted backup file triggers appropriate error notifications."
+    }
+  ]
+}

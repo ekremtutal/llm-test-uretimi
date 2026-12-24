@@ -1,0 +1,88 @@
+{
+  "testler": [
+    {
+      "aciklama": "Verify that accessing bookmark properties via Alt-Enter works correctly for normal single bookmarks, bookmark folders, and tab groups."
+    },
+    {
+      "aciklama": "Verify bookmarking a group of open tabs creates a designated tab group folder with open-in-tabs capability across different tab counts."
+    },
+    {
+      "aciklama": "Verify creating a Smart Folder with pairwise combinations of multiple tags displays only bookmarks matching all specified criteria."
+    },
+    {
+      "aciklama": "Verify creating a Smart Folder with non-existent tag combinations displays an empty list without throwing errors."
+    },
+    {
+      "aciklama": "Verify dynamic RDF search query bookmark URLs populate dynamically for valid search syntax and handle invalid query parameters gracefully."
+    },
+    {
+      "aciklama": "Verify Smart Folders filtered by visit history criteria accurately group bookmarks visited within specified timeframes."
+    },
+    {
+      "aciklama": "Verify fetching external tag suggestions in the Add Bookmark dialog operates correctly when connected online and fails gracefully when offline."
+    },
+    {
+      "aciklama": "Verify adding comments and tags in the Add Bookmark dialog updates sidebar search indexes for standard text and special characters."
+    },
+    {
+      "aciklama": "Verify sidebar flat editing of tags and annotations updates bookmark properties dynamically when switching between open web pages."
+    },
+    {
+      "aciklama": "Verify typing a folder keyword in the location bar opens all contained bookmarks in separate tabs for normal folders and handles empty folders without errors."
+    },
+    {
+      "aciklama": "Verify keyword parameter substitution handles keyword-only input, option strings, and highlighted web page text correctly."
+    },
+    {
+      "aciklama": "Verify Live Bookmarks differentiate unread items from read items using visual cues across various RSS feed sizes."
+    },
+    {
+      "aciklama": "Verify the Next Unread toolbar button jumps to unread Live Bookmark items when present and remains disabled when all items are read."
+    },
+    {
+      "aciklama": "Verify clicking a Live Bookmark root folder opens the root website for valid URLs and handles malformed homepage URLs gracefully."
+    },
+    {
+      "aciklama": "Verify aggregated Live Bookmark Smart Folders aggregate items from multiple feeds sorted pairwise by date, site, and title."
+    },
+    {
+      "aciklama": "Verify combining local bookmarks with external linked subtree files loads subtree items for valid paths and flags missing files."
+    },
+    {
+      "aciklama": "Verify remote bookmark synchronization over WebDAV succeeds under normal connection conditions and flags invalid credentials or connection failures."
+    },
+    {
+      "aciklama": "Verify exporting bookmarks excludes items marked as private while exporting all public items in selected subtrees."
+    },
+    {
+      "aciklama": "Verify relative bookmark URI paths resolve correctly across changing drive letters and report errors for non-existent target paths."
+    },
+    {
+      "aciklama": "Verify automatic HTTP status checks categorize bookmarks correctly into 200 OK, 301/302 Redirected, and 404 Not Found live folders."
+    },
+    {
+      "aciklama": "Verify automatic HTTP status checks offer update prompts for 301/302 moved bookmarks and flag 404 dead links for deletion."
+    },
+    {
+      "aciklama": "Verify duplicate URL detection on bookmark addition prompts options to merge tags, create duplicates, or cancel."
+    },
+    {
+      "aciklama": "Verify pairwise sorting of bookmark folders by name, date visited, and domain updates menu display order while preserving persistent no-sort settings."
+    },
+    {
+      "aciklama": "Verify temporary time-based bookmarks auto-delete when exceeding specified expiration dates or per-folder age thresholds."
+    },
+    {
+      "aciklama": "Verify hover tooltips on Bookmarks Toolbar items display site titles when item text is hidden and display full URLs when item text is shown."
+    },
+    {
+      "aciklama": "Verify visual bookmark previews capture page screenshots for valid visited pages and display fallback icons when capture fails."
+    },
+    {
+      "aciklama": "Verify searching bookmarks by keyword or description simultaneously matches folder names and individual bookmark titles across valid and special-character search queries."
+    },
+    {
+      "aciklama": "Verify POST request bookmarks save required POST payload data and resubmit form data accurately upon activation."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "teknikler": [
+    "Ekvivalenspartisjonering (Equivalence Partitioning)",
+    "Grenseverdianalyse (Boundary Value Analysis)",
+    "Beslutningstabelltesting (Decision Table Testing)",
+    "Tilstandsovergangstesting (State Transition Testing)",
+    "Brukstilfelletesting (Use Case Testing / Scenario Testing)",
+    "Syntakstesting (Syntax Testing)",
+    "Klassifikasjonstre-metoden (Classification Tree Method)",
+    "Kombinatorisk testing / Parvis testing (Combinatorial Testing / Pairwise Testing)",
+    "Utforskende testing (Exploratory Testing)",
+    "Feilguessing (Error Guessing)"
+  ]
+}

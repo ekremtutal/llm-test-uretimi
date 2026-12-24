@@ -1,0 +1,151 @@
+{
+  "kaynak_url": "https://www-archive.mozilla.org/quality/browser/front-end/testcases/bookmarks/",
+  "gereksinim_url": "https://wiki.mozilla.org/Bookmarks_Use_Cases",
+  "indirme_tarihi": "2026-12-20",
+  "kural": "Test matrisindeki her veri satırı bir truth testidir; Description hücresi boşsa veya alt işlev adında 'not implemented' geçiyorsa satır dışlanır. Makale bu özellik için 22 truth testi bildirir; sayım farkı ayıklama kuralından kaynaklanabilir ve raporda belirtilir.",
+  "testler": [
+    {
+      "ad": "view-bookmarks",
+      "ozellik": "View Bookmarks",
+      "aciklama": "Verify that bookmarks appear at the standard(4) access points"
+    },
+    {
+      "ad": "add-bookmark",
+      "ozellik": "Add Bookmark",
+      "aciklama": "Verify that bookmarks are properly added to bookmarks file and appear in all access points."
+    },
+    {
+      "ad": "file-bookmark",
+      "ozellik": "File Bookmark",
+      "aciklama": "Add a new bookmark into a specific location within the bookmarks hierarchy."
+    },
+    {
+      "ad": "create-bookmark",
+      "ozellik": "Create new bookmark",
+      "aciklama": "Verify new bookmarks can be created (not added)."
+    },
+    {
+      "ad": "delete-bookmark",
+      "ozellik": "Delete Bookmark",
+      "aciklama": "Verify that bookmarks are properly deleted from bookmarks file and disappear from all access points."
+    },
+    {
+      "ad": "add-delete-ptoolbar-bmark",
+      "ozellik": "Add/Delete Personal Toolbar bookmark",
+      "aciklama": "Verify that items from the personal toolbar folder are properly added/deleted."
+    },
+    {
+      "ad": "create-folder",
+      "ozellik": "Create Folder",
+      "aciklama": "Verify new folder creation and nesting of new folders."
+    },
+    {
+      "ad": "surf-bookmark",
+      "ozellik": "Surf Bookmark",
+      "aciklama": "Verify that double-clicking on a bookmark causes it to be launched in a browser window"
+    },
+    {
+      "ad": "surf-all-bookmarks",
+      "ozellik": "Surf All Bookmarks",
+      "aciklama": "Verify that there are no 'dead' default links."
+    },
+    {
+      "ad": "edit-properties",
+      "ozellik": "Edit item properties",
+      "aciklama": "Verify that changes to an item are saved without loss of item integrity."
+    },
+    {
+      "ad": "delete-folder",
+      "ozellik": "Delete Folder",
+      "aciklama": "Verify folder(s) are correctly deleted."
+    },
+    {
+      "ad": "show-hide-folder",
+      "ozellik": "Show/Hide Folder",
+      "aciklama": "Verify that disclosure triangles/folder icons are in sync."
+    },
+    {
+      "ad": "create-delete-separator",
+      "ozellik": "Create/Delete separator",
+      "aciklama": "Verify separators are properly added/deleted."
+    },
+    {
+      "ad": "save-state",
+      "ozellik": "Save State",
+      "aciklama": "Verify that changes are saved over restart/crash"
+    },
+    {
+      "ad": "view-properties",
+      "ozellik": "View item properties",
+      "aciklama": "Verify that view properties works as appropriate for bookmarks, folders, and separators(negative)"
+    },
+    {
+      "ad": "custom-keywords",
+      "ozellik": "Custom Keywords",
+      "aciklama": "surf using user-defined 'custom keyword'."
+    },
+    {
+      "ad": "sort-columns",
+      "ozellik": "Sort by columns",
+      "aciklama": "sort and reverse-sort per column"
+    },
+    {
+      "ad": "resize-columns",
+      "ozellik": "Resize columns",
+      "aciklama": "Verify that columns are resizable to show/hide more of entries"
+    },
+    {
+      "ad": "show-hide-columns",
+      "ozellik": "Show/Hide columns",
+      "aciklama": "Show and hide columns."
+    },
+    {
+      "ad": "delete-multiple-bookmarks",
+      "ozellik": "Delete multiple bookmarks",
+      "aciklama": "Verify that several bookmarks are deleted at one time."
+    },
+    {
+      "ad": "self-drop",
+      "ozellik": "Prevent bad drops",
+      "aciklama": "Verify that it is NOT possible to drop an item onto itself or its immediate parent or child"
+    }
+  ],
+  "dislanan": [
+    {
+      "ad": "rename-bookmark",
+      "neden": "not implemented"
+    },
+    {
+      "ad": "reorder-columns",
+      "neden": "not implemented"
+    },
+    {
+      "ad": "reorder-item",
+      "neden": "açıklama boş"
+    },
+    {
+      "ad": "reorder-hierarchy",
+      "neden": "açıklama boş"
+    },
+    {
+      "ad": "cut-undo-redo-items",
+      "neden": "açıklama boş"
+    },
+    {
+      "ad": "copy-paste-items",
+      "neden": "açıklama boş"
+    },
+    {
+      "ad": "paste-into-folder",
+      "neden": "açıklama boş"
+    },
+    {
+      "ad": "import-bookmarks",
+      "neden": "açıklama boş"
+    },
+    {
+      "ad": "export-bookmarks",
+      "neden": "açıklama boş"
+    }
+  ]
+}
