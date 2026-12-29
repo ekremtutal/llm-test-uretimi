@@ -4,7 +4,7 @@
 Hocanın verdiği makaledeki yöntemi (GHL / GHL-F) temel alıp **kendi iyileştirdiğimiz yöntemle** çalışan bir uygulama yapmak ve bunu 6 bölümlük bir raporla teslim etmek. Hocanın isteği: `docs/hoca-maili.md`. Makale: `docs/makale.pdf`.
 
 Teslim tarihi: 29.12.2026
-Ekip: Eren Yığmatepe, Ekrem Tutal, Abdulsamet Çapar (Fırat Üniversitesi, Bilgisayar Mühendisliği). Proje danışmanı: Mehmet Karaköse.
+Ekip: Eren Yığmatepe, Ekrem Tutal, Abdulsamet Çapar (Fırat Üniversitesi, Bilgisayar Mühendisliği). Proje danışmanı: Prof. Dr. Mehmet Karaköse.
 
 ## Makalenin özeti (kısa)
 - Problem: Gereksinim dokümanından yüksek seviyeli (high-level) test senaryolarını elle yazmak yavaş ve eksik kalıyor. RAG kurmak ise her alan için emek istiyor.
